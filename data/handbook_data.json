@@ -1,0 +1,3362 @@
+{
+  "meta": {
+    "title_ko": "보는 안전, 지키는 안전 : 세이프티 포켓북",
+    "title_en": "Visual Safety, Smart Pocket book — 전 공종 핵심 안전가이드",
+    "slogan": "「작업은 순서대로 안전은 원칙대로」 '26년 포스코타워-송도 안전TF 슬로건 공모전 수상作",
+    "creator": "포스코인터내셔널 이길종",
+    "tower": "POSCO TOWER SONGDO",
+    "version": "2026.11.24 Final",
+    "total_parts": 15,
+    "total_items": 120,
+    "total_pages": 136
+  },
+  "parts": [
+    {
+      "id": "01",
+      "name": "일반 안전 / 보호구 / 절차",
+      "count": 10,
+      "icon": "🛡️",
+      "desc": "모든 공종에 공통으로 적용되는 필수 기초 안전수칙"
+    },
+    {
+      "id": "02",
+      "name": "공통 고위험 작업",
+      "count": 12,
+      "icon": "⚠️",
+      "desc": "밀폐공간, 고소, 화기 등 중대재해 빈출 고위험 작업"
+    },
+    {
+      "id": "03",
+      "name": "기계 설비 작업",
+      "count": 12,
+      "icon": "⚙️",
+      "desc": "냉난방, 공조, 펌프, 배관 등 기계 시스템 전반"
+    },
+    {
+      "id": "04",
+      "name": "전기 설비 작업",
+      "count": 10,
+      "icon": "⚡",
+      "desc": "수변전, 배전, 조명, 발전기 등 전기 시스템 전반"
+    },
+    {
+      "id": "05",
+      "name": "소방 설비 작업",
+      "count": 10,
+      "icon": "🧯",
+      "desc": "화재 예방 및 진압 시스템, 소방 관련 설비 전반"
+    },
+    {
+      "id": "06",
+      "name": "건축 / 영선 작업",
+      "count": 10,
+      "icon": "🏗️",
+      "desc": "건물 구조체, 마감, 방수, 보수 등 건축물 본체 작업"
+    },
+    {
+      "id": "07",
+      "name": "급배수 / 위생 설비",
+      "count": 8,
+      "icon": "🚰",
+      "desc": "상하수도, 배관, 수조, 정화조 등 물 관련 설비"
+    },
+    {
+      "id": "08",
+      "name": "승강기 / 에스컬레이터",
+      "count": 6,
+      "icon": "🛗",
+      "desc": "수직·수평 이동 승강 설비 안전 점검 및 구출"
+    },
+    {
+      "id": "09",
+      "name": "미화 / 환경 관리",
+      "count": 8,
+      "icon": "🧹",
+      "desc": "청소, 유해화학물질, 위생, 폐기물 처리 작업"
+    },
+    {
+      "id": "10",
+      "name": "조경 / 외곽 관리",
+      "count": 5,
+      "icon": "🌳",
+      "desc": "수목, 외곽 시설, 제초/예초, 옥외 환경 작업"
+    },
+    {
+      "id": "11",
+      "name": "주차 / 교통 관리",
+      "count": 5,
+      "icon": "🅿️",
+      "desc": "주차장 설비, 차량 동선, 기계식 주차 안전 관리"
+    },
+    {
+      "id": "12",
+      "name": "보안 / 방범 설비",
+      "count": 5,
+      "icon": "📹",
+      "desc": "경비, CCTV, 출입통제, 야간 순찰 보안 시스템"
+    },
+    {
+      "id": "13",
+      "name": "통신 / IT / 자동제어",
+      "count": 5,
+      "icon": "💻",
+      "desc": "MDF, 서버룸, 네트워크, BAS 자동제어 인프라"
+    },
+    {
+      "id": "14",
+      "name": "비상 대응 / 골든타임",
+      "count": 10,
+      "icon": "🚨",
+      "desc": "사고 발생 시 4분 골든타임 즉각 대응 시나리오"
+    },
+    {
+      "id": "15",
+      "name": "법정 점검 / 행정 관리",
+      "count": 4,
+      "icon": "📋",
+      "desc": "정기 법정 의무 점검, 비상연락망, 교육 이력 관리"
+    }
+  ],
+  "items": [
+    {
+      "id": "01-01",
+      "partId": "01",
+      "title_ko": "개인보호구 착용",
+      "title_en": "PPE Usage",
+      "summary_ko": "안전모, 안전화 등 필수 착용",
+      "summary_en": "Required items : Hard hat, Boots",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "작업 성격에 맞는 KCs 인증 개인보호구 사전 지급 및 점검",
+          "en": "Provide & inspect task-appropriate KCs certified PPE before work"
+        },
+        {
+          "ko": "안전모 : 머리 크기에 맞게 리어 밴드 조절 및 턱끈 완전 체결",
+          "en": "Hard hat : Adjust rear headband to head size & fasten chin strap securely"
+        },
+        {
+          "ko": "안전화 : 발가락 보호용 토캡 파손 여부 확인 및 미끄럼 방지창 점검",
+          "en": "Safety boots : Inspect protective toe cap and check anti-slip sole condition"
+        },
+        {
+          "ko": "보안경/장갑 : 비산물·화학물질 위험 시 전용 보안경 및 절연/화학장갑 착용",
+          "en": "Goggles/Gloves : Wear safety goggles & chemical/insulated gloves for splash hazards"
+        }
+      ]
+    },
+    {
+      "id": "01-02",
+      "partId": "01",
+      "title_ko": "안전모 올바른 착용법",
+      "title_en": "Proper Hard Hat Usage",
+      "summary_ko": "턱끈 체결, 내피 조절, 유효기간 확인",
+      "summary_en": "Fasten chin strap, adjust suspension, check expiry",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "착용 전 충격 흡수 내피 및 머리끈 결속 상태 이상 무 확인",
+          "en": "Inspect shock-absorbing suspension and headband connection before use"
+        },
+        {
+          "ko": "안전모 머리둘레 조절장치를 조여 흔들림 없이 밀착 되도록 조정",
+          "en": "Tighten the helmet circumference adjuster to fit snugly without shaking"
+        },
+        {
+          "ko": "턱끈은 헐겁지 않게 손가락 1개 들어갈 정도로 바짝 체결",
+          "en": "Fasten the chin strap tightly, leaving room for one finger"
+        },
+        {
+          "ko": "사용 연한(보통 2년) 경과 또는 충격받은 안전모 즉시 폐기 및 교체",
+          "en": "Immediately discard and replace hard hats that have expired (usually 2 years) or sustained impact"
+        }
+      ]
+    },
+    {
+      "id": "01-03",
+      "partId": "01",
+      "title_ko": "안전대(하네스) 착용 및 체결법",
+      "title_en": "Safety Harness Wearing and Fastening",
+      "summary_ko": "D-ring 위치, 랜야드 선택, 훅 걸기",
+      "summary_en": "D-ring position, lanyard selection, hooking",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "전신식 안전하네스를 가슴, 허벅지 끈 틀어짐 없이 밀착 착용",
+          "en": "Wear the full-body harness tightly, ensuring chest and thigh straps are not twisted"
+        },
+        {
+          "ko": "구명줄 연결용 등 뒤 D-ring 위치는 등 중앙(날개뼈 사이)에 배치",
+          "en": "Position the back D-ring for the lifeline in the center of the back (between shoulder blades)"
+        },
+        {
+          "ko": "2m 이상 고소작업 시 수직/수평 구명줄에 2중 훅 체결",
+          "en": "Fasten double hooks to a vertical/horizontal lifeline when working at heights of 2m or more"
+        },
+        {
+          "ko": "체결지점은 작업자 어깨 높이 이상 높은 곳의 견고한 구조물에 수평 체결",
+          "en": "Fasten horizontally to a solid structure above the worker's shoulder height"
+        }
+      ]
+    },
+    {
+      "id": "01-04",
+      "partId": "01",
+      "title_ko": "절연용 보호구 착용법",
+      "title_en": "Insulating PPE Usage",
+      "summary_ko": "절연장갑 등급(00~4), 절연화, 절연복",
+      "summary_en": "Insulated glove class (00-4), shoes, clothing",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "작업 전압(00등급 : 500V ~ 4등급 : 36,000V)에 적합한 절연장갑 선정",
+          "en": "Select insulating gloves suitable for the working voltage (Class 00 : 500V ~ Class 4 : 36,000V)"
+        },
+        {
+          "ko": "절연장갑 착용 전 공기 주입(누설) 시험으로 핀홀 확인",
+          "en": "Check for pinholes using an air inflation (leak) test before wearing insulating gloves"
+        },
+        {
+          "ko": "절연 고무장갑 겉면에 기계적 손상 방지용 가죽 보호장갑 덧착용",
+          "en": "Wear leather protector gloves over rubber insulating gloves to prevent mechanical damage"
+        },
+        {
+          "ko": "특고압/고압 근접 작업 시 절연화, 절연모, 절연복 완전 착용",
+          "en": "Fully wear insulating shoes, helmet, and clothing when working near extra-high/high voltage"
+        }
+      ]
+    },
+    {
+      "id": "01-05",
+      "partId": "01",
+      "title_ko": "호흡용 보호구 착용법",
+      "title_en": "Respiratory PPE Usage",
+      "summary_ko": "방진마스크, 방독마스크, SCBA 구분",
+      "summary_en": "Dust mask, gas mask, SCBA distinction",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "분진/석면 : 방진마스크(특급/1급), 유기화합물/가스 : 방독마스크 정화통 적용",
+          "en": "Dust/Asbestos : Dust mask (Special/Class 1), Organic compounds/Gas : Gas mask with appropriate cartridge"
+        },
+        {
+          "ko": "밀폐공간/산소부족(18% 미만) : 송기마스크 또는 공기호흡기(SCBA) 필수 사용",
+          "en": "Confined space/Oxygen deficiency (< 18%) : Supplied-air respirator or SCBA required"
+        },
+        {
+          "ko": "착용 후 양압/음압 안면 밀착도 검사로 유해가스 유입 차단 확인",
+          "en": "Perform positive/negative pressure fit test after donning to ensure no toxic gas entry"
+        },
+        {
+          "ko": "정화통 유효기간 및 파손 여부 점검, 냄새 감지 시 즉시 작업 중단 후 교체",
+          "en": "Check cartridge expiry and damage; stop work and replace immediately if smell is detected"
+        }
+      ]
+    },
+    {
+      "id": "01-06",
+      "partId": "01",
+      "title_ko": "안전보건표지 읽는 법",
+      "title_en": "Reading Safety Signs",
+      "summary_ko": "금지/경고/지시/안내 표지 4종류",
+      "summary_en": "4 types : Prohibition, Warning, Mandatory, Information",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "🚫 금지표지(빨간색 원형/사선) : 화기금지, 출입금지, 사용금지 등 금지 행동 엄수",
+          "en": "Prohibition (red circle/diagonal) : Strictly observe no fire, no entry, do not use"
+        },
+        {
+          "ko": "⚠️ 경고표지(노란색 삼각형) : 감전경고, 고온경고, 낙하물경고 주의 경계",
+          "en": "Warning (yellow triangle) : Be alert to electric shock, high temp, falling objects"
+        },
+        {
+          "ko": "🔵 지시표지(파란색 원형) : 안전모 착용, 보안경 착용, 가스마스크 착용 의무",
+          "en": "Mandatory (blue circle) : Obligation to wear hard hat, safety glasses, gas mask"
+        },
+        {
+          "ko": "🟩 안내표지(초록색 사각형) : 비상구, 구급함, AED, 소화기 위치 사전 숙지",
+          "en": "Information (green square) : Familiarize yourself with emergency exit, first aid, AED, extinguisher locations"
+        }
+      ]
+    },
+    {
+      "id": "01-07",
+      "partId": "01",
+      "title_ko": "작업 전 TBM (Tool Box Meeting)",
+      "title_en": "Pre-work TBM (Tool Box Meeting)",
+      "summary_ko": "위험 예지 훈련, 구호, 3분 미팅 절차",
+      "summary_en": "Hazard prediction, safety chants, 3-min meeting process",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "당일 작업 개시 전 작업장 현장에서 5~10분간 전 팀원 미팅 실시",
+          "en": "Hold a 5-10 minute meeting with all team members on-site before starting work"
+        },
+        {
+          "ko": "작업 내용, 당일 현장 위험요인, 관리 대책 공유 및 서명",
+          "en": "Share work details, daily hazards, and control measures, then sign"
+        },
+        {
+          "ko": "작업자 건강 상태(음주, 피로, 고혈압) 및 개인보호구 착용 상태 상호 확인",
+          "en": "Mutually check worker health (alcohol, fatigue, BP) and PPE status"
+        },
+        {
+          "ko": "작업 안전 구호 복창 및 긴급 연락망 점검 후 작업 개시",
+          "en": "Chant safety slogans and check emergency contacts before starting"
+        }
+      ]
+    },
+    {
+      "id": "01-08",
+      "partId": "01",
+      "title_ko": "위험성 평가(JSA) 작성법",
+      "title_en": "JSA (Job Safety Analysis) Preparation",
+      "summary_ko": "4단계 : 작업세분화→위험파악→대책→승인",
+      "summary_en": "4 steps : Task breakdown → Hazard ID → Countermeasure → Approval",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "1단계 : 단위 작업별 단위 공정을 작업 순서대로 세분화",
+          "en": "Step 1 : Breakdown each unit process in sequence for each task"
+        },
+        {
+          "ko": "2단계 : 각 단계별 인적/물적/환경적 유해·위험요인 빠짐없이 발굴",
+          "en": "Step 2 : Thoroughly identify human/material/environmental hazards for each step"
+        },
+        {
+          "ko": "3단계 : 위험성 크기(빈도x강도) 평가 및 상/중/하 위험등급 산정",
+          "en": "Step 3 : Evaluate risk level (frequency x severity) and assign High/Medium/Low rating"
+        },
+        {
+          "ko": "4단계 : 감소대책 수립(본질적 안전제거 → 공학적 대책 → 관리적 대책 → PPE)",
+          "en": "Step 4 : Establish mitigation measures (Elimination → Engineering → Admin → PPE)"
+        }
+      ]
+    },
+    {
+      "id": "01-09",
+      "partId": "01",
+      "title_ko": "작업허가서(PTW) 발급 절차",
+      "title_en": "PTW (Permit to Work) Issuance Process",
+      "summary_ko": "화기/밀폐/고소 등 허가 대상 작업 분류",
+      "summary_en": "Classification of permitted works like hot work, confined space, high place",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "고위험 8대 작업(화기, 밀폐, 고소, 중량물, 정전, 굴착, 방사선, 붕괴) 전 사전 신청",
+          "en": "Apply in advance before 8 high-risk works (Hot, Confined, Height, Lifting, Outage, Excavation, Radiation, Collapse)"
+        },
+        {
+          "ko": "안전관리자 현장 조회 및 안전 조치 이행 여부 체크리스트 현장 확인",
+          "en": "Safety manager inspects site and verifies safety measures via checklist"
+        },
+        {
+          "ko": "안전조건 충족 시 한정 시간(당일 유효) 작업허가서(PTW) 승인 발급",
+          "en": "Issue PTW valid for a limited time (same day) if safety conditions are met"
+        },
+        {
+          "ko": "작업장 입구 허가서 게시, 작업 완료 후 현장 원상복구 점검 및 최종 반납",
+          "en": "Post permit at entrance, check site restoration after completion, and return permit"
+        }
+      ]
+    },
+    {
+      "id": "01-10",
+      "partId": "01",
+      "title_ko": "안전수칙 위반 시 처벌 기준",
+      "title_en": "Penalties for Safety Violations",
+      "summary_ko": "산업안전보건법 주요 벌칙 및 과태료 요약",
+      "summary_en": "Summary of major OSHA penalties and fines",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "산업안전보건법 : 안전조치 미이행 중대재해 발생 시 7년 이하 징역 / 1억원 이하 벌금",
+          "en": "OSHA : Up to 7 years in prison / 100M KRW fine for severe accidents due to missing safety measures"
+        },
+        {
+          "ko": "중대재해처벌법 : 경영책임자 1년 이상 징역 또는 10억원 이하 벌금 부과",
+          "en": "SAPA : 1+ year prison or up to 1B KRW fine for managing directors"
+        },
+        {
+          "ko": "작업자 개인보호구 미착용 적발 시 : 1차 5만원, 2차 10만원, 3차 이상 15만원 과태료",
+          "en": "Worker caught without PPE : 50k (1st), 100k (2nd), 150k KRW fine (3rd+ offense)"
+        },
+        {
+          "ko": "위험작업 허가 없이 무단 진행 시 작업 중지 명령 및 수당 차등 불이익",
+          "en": "Stop work order and allowance penalty for unauthorized high-risk work"
+        }
+      ]
+    },
+    {
+      "id": "02-01",
+      "partId": "02",
+      "title_ko": "밀폐공간 작업 (질식 예방)",
+      "title_en": "Confined Space Work (Asphyxiation Prevention)",
+      "summary_ko": "산소/유해가스 측정, 환기, 감시인 배치",
+      "summary_en": "O2/Toxic gas measurement, ventilation, watchman placement",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "산소 18~23.5%, 일산화탄소 30ppm 미만, 황화수소 10ppm 미만, 가연성가스 폭발하한계 10% 미만 사전 측정",
+          "en": "Measure O2 (18-23.5%), CO ("
+        },
+        {
+          "ko": "송풍기 가동 지속 강제 환기 필수 (환기 중단 시 즉시 작업 중단 및 퇴출)",
+          "en": "Continuous forced ventilation required; exit immediately if ventilation stops"
+        },
+        {
+          "ko": "입구 외부 전담 감시인 상주 및 무전기/구명줄 비상연락 상태 유지",
+          "en": "Station dedicated watchman at entrance; maintain radio & lifeline contact"
+        },
+        {
+          "ko": "질식 재해자 발생 시 무방비 진입 절대 금지! 공기호흡기(SCBA) 착용 후 구조",
+          "en": "Never enter unprotected during emergency! Wear SCBA before rescue"
+        }
+      ]
+    },
+    {
+      "id": "02-02",
+      "partId": "02",
+      "title_ko": "고소작업 - 이동식 비계/발판",
+      "title_en": "Work at Height - Mobile Scaffold/Platform",
+      "summary_ko": "2m↑ 추락 방지, 안전대 체결, 발판 고정",
+      "summary_en": "Fall prevention for 2m+, harness fastening, platform securing",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "비계 4각 아웃트리거 완전 인출 바닥 지지 및 바퀴 고정장치(스토퍼/브레이크) 잠금 확인",
+          "en": "Fully extend 4 outriggers to floor and verify wheel locking devices (stoppers/brakes) are locked"
+        },
+        {
+          "ko": "작업발판 틈새 3cm 이하 밀착 설치, 4면 안전난간대 및 폭목(발판막이판 10cm↑) 필수",
+          "en": "Install work platform gap ≤3cm, full 4-sided guardrails, and toe boards (≥10cm)"
+        },
+        {
+          "ko": "비계 위 작업자 탑승 상태에서 이동 절대 금지(이동 시 전원 하차)",
+          "en": "Strictly prohibited to move scaffold while workers are on it (all must dismount before moving)"
+        },
+        {
+          "ko": "안전모 턱끈 체결 및 상부 난간/구조물에 안전대 2중 훅 체결 완료 후 작업",
+          "en": "Fasten hard hat chin strap and double-hook harness lanyard to top guardrail before work"
+        }
+      ]
+    },
+    {
+      "id": "02-03",
+      "partId": "02",
+      "title_ko": "고소작업 - A형 사다리 사용",
+      "title_en": "Work at Height - A-frame Ladder Use",
+      "summary_ko": "아웃트리거(전도방지대), 2인 1조, 3점 지지",
+      "summary_en": "Outrigger stabilizers, 2-person team, 3-point contact",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "A형 사다리 최상부 디딤판 작업 절대 금지, 2인 1조(1인 승강, 1인 하부 지지) 필수",
+          "en": "Never stand on top step/cap of A-frame ladder; 2-person team required (1 climbing, 1 holding base)"
+        },
+        {
+          "ko": "사다리 4방향 전도방지대(아웃트리거) 설치 및 벌림 방지 힌지 고정 필수",
+          "en": "Must deploy 4-way diagonal outrigger stabilizers and lock spread-prevention hinges firmly"
+        },
+        {
+          "ko": "오르내릴 때 3점 지지(양손1발 또는 양발1손) 수칙 준수",
+          "en": "Observe 3-point contact rule (2 hands+1 foot or 2 feet+1 hand) when climbing"
+        },
+        {
+          "ko": "디딤판 높이 2m 이상에서는 A형 사다리 위 작업 자제 및 비계 사용 권장",
+          "en": "Refrain from A-frame ladder work above 2m tread height; use scaffold instead"
+        }
+      ]
+    },
+    {
+      "id": "02-04",
+      "partId": "02",
+      "title_ko": "고소작업 - 달비계/곤돌라",
+      "title_en": "Work at Height - Suspended Scaffold/Gondola",
+      "summary_ko": "와이어 상태 점검, 2인1조, 풍속 제한",
+      "summary_en": "Wire inspection, 2-person team, wind limit",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "주 와이어로프 외 별도의 구명줄에 구속형 추락방지대 2중 체결",
+          "en": "Double-fasten a guided type fall arrester to a separate lifeline besides the main wire rope"
+        },
+        {
+          "ko": "와이어로프 소선 단선, 부식, 변형 및 클립 체결 상태 꼼꼼히 점검",
+          "en": "Meticulously check wire rope for broken strands, corrosion, deformation, and clip fastening"
+        },
+        {
+          "ko": "순간 풍속 10m/s 이상, 강우·강설 시 작업 즉시 중지 및 곤돌라 하강",
+          "en": "Stop work and lower gondola immediately if wind gust ≥10m/s, rain, or snow"
+        },
+        {
+          "ko": "작업대 과적 금지(정격하중 표기 준수) 및 2인 1조 상호 감시",
+          "en": "Do not overload platform (observe rated load) and maintain 2-person mutual monitoring"
+        }
+      ]
+    },
+    {
+      "id": "02-05",
+      "partId": "02",
+      "title_ko": "고소작업 - 고소작업대(차)",
+      "title_en": "Work at Height - Aerial Work Platform (AWP)",
+      "summary_ko": "과상승방지장치, 아웃트리거, 안전하네스",
+      "summary_en": "Anti-entrapment device, outriggers, safety harness",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "지반 침하 방지 받침목 설치 및 아웃트리거 최대 인출 수평 유지",
+          "en": "Place ground pads to prevent sinking, fully extend outriggers, and level base"
+        },
+        {
+          "ko": "작업대 전용 앵커에 안전대 체결 필수, 난간 위 발판 놓고 작업 절대 금지",
+          "en": "Must hook harness to designated platform anchor; never place a step on rails to work"
+        },
+        {
+          "ko": "과상승 방지장치(협착방지 안전바), 비상하강장치, 과부하 방지장치 사전 시운전",
+          "en": "Pre-test anti-entrapment safety bar, emergency lowering, and overload limiter"
+        },
+        {
+          "ko": "주행 이동 시 작업대 최하강 위치로 낮추고 서행(이동 중 작업 금지)",
+          "en": "Lower platform fully and drive slowly when moving (no working while moving)"
+        }
+      ]
+    },
+    {
+      "id": "02-06",
+      "partId": "02",
+      "title_ko": "화기작업 (용접/용단)",
+      "title_en": "Hot Work (Welding/Cutting)",
+      "summary_ko": "화기허가서, 5m 이내 소화기 비치, 불꽃 방지망 설치",
+      "summary_en": "Hot work permit, place extinguisher within 5m, install spark arrestor screen",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "화기작업허가서(PTW) 승인 확인 및 불꽃 비산 방지포(방염포) 360도 전개",
+          "en": "Confirm PTW approval and deploy 360-degree fire-retardant welding blankets"
+        },
+        {
+          "ko": "반경 11m 이내 가연물/위험물 이동 조치 및 배수구 불티 유입 차단",
+          "en": "Move combustibles/hazmats within 11m radius and block sparks from entering drains"
+        },
+        {
+          "ko": "작업 현장 5m 이내 ABC 소화기 2대 이상 및 수조/모래 배치",
+          "en": "Place 2+ ABC extinguishers and water tank/sand within 5m of the worksite"
+        },
+        {
+          "ko": "전담 화재감시자 배치(완장 착용) 및 작업 종료 후 1시간 이상 잔불 감시",
+          "en": "Station dedicated Fire Watch (with armband) and monitor for residual embers for 1+ hour"
+        }
+      ]
+    },
+    {
+      "id": "02-07",
+      "partId": "02",
+      "title_ko": "화기작업 - 가스 용접/절단",
+      "title_en": "Hot Work - Gas Welding/Cutting",
+      "summary_ko": "역화 방지기, 호스 점검, 밸브 순서",
+      "summary_en": "Flashback arrestor, hose check, valve sequence",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "산소 및 토치 가스 용기 조절기 직후에 역화방지기 필착",
+          "en": "Must attach flashback arrestor right after the oxygen and torch gas cylinder regulators"
+        },
+        {
+          "ko": "가스 호스 균열, 손상, 노후화 여부 비눗물로 가스 누설 점검",
+          "en": "Check gas hoses for cracks, damage, and aging; test for gas leaks using soapy water"
+        },
+        {
+          "ko": "가스 용기는 넘어짐 방지 체인 2중 고정 및 직사광선 차단 보호 캡 체결 및 보관",
+          "en": "Secure gas cylinders with double chains to prevent tipping and keep valve protective caps on"
+        },
+        {
+          "ko": "점화 순서 : 가스 밸브 살짝 열고 점화 후 산소 공급 / 소화 순서 : 산소 차단 후 가스 차단",
+          "en": "Ignition : crack gas valve, ignite, supply O2 / Extinguish : shut off O2 first, then gas"
+        }
+      ]
+    },
+    {
+      "id": "02-08",
+      "partId": "02",
+      "title_ko": "중량물 취급/운반",
+      "title_en": "Heavy Object Handling/Transport",
+      "summary_ko": "1인 25kg 한도, 무릎 굽혀 들기",
+      "summary_en": "Max 25kg per person, bend knees to lift",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "1인 인력 운반 기준 : 남성 25kg 이하, 여성 15kg 이하 준수 (초과 시 2인/운반구)",
+          "en": "1-person manual transport limit : Male ≤25kg, Female ≤15kg (use 2 people/cart if exceeded)"
+        },
+        {
+          "ko": "물건 들 때 : 무릎을 굽히고 물체에 몸을 밀착시킨 후 허리가 아닌 다리 힘으로 상승",
+          "en": "When lifting : bend knees, keep object close to body, and lift with leg power, not the back"
+        },
+        {
+          "ko": "운반 시 시야를 가리지 않도록 높이 조절 및 미끄럼 방지 장갑 착용",
+          "en": "Adjust height to not block vision during transport and wear anti-slip gloves"
+        },
+        {
+          "ko": "대형 중량물 이동 동선 상 바닥 장애물 사전 제거 및 통로 확보",
+          "en": "Pre-clear floor obstacles and secure pathways along the large heavy object's moving route"
+        }
+      ]
+    },
+    {
+      "id": "02-09",
+      "partId": "02",
+      "title_ko": "양중작업 (크레인/호이스트)",
+      "title_en": "Lifting Work (Crane/Hoist)",
+      "summary_ko": "정격하중 준수, 신호수 배치, 줄걸이",
+      "summary_en": "Observe SWL, place signalman, slinging",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "양중기 정격하중(SWL) 초과 과적 양중 절대 금지 및 훅 해지장치 동작 확인",
+          "en": "Never lift loads exceeding Safe Working Load (SWL) and check hook latch operation"
+        },
+        {
+          "ko": "와이어로프 2줄 걸이 샤클 결속, 중량물 균형 중심 및 수평 확인 후 서서히 양중",
+          "en": "Use 2-leg wire rope sling with shackle, check balance/level of load, then lift slowly"
+        },
+        {
+          "ko": "전담 신호수 배치 및 표준 수신호/무전기로 유일한 신호 체계 유지",
+          "en": "Assign a dedicated signalman and maintain a single signal system via standard hand signals/radio"
+        },
+        {
+          "ko": "양중물 하부 출입 통제선 설치 및 인양물 회전 방지용 보조 로프(유도로프) 사용",
+          "en": "Strictly restrict access under lifted loads (install barrier) and use tag lines to prevent rotation"
+        }
+      ]
+    },
+    {
+      "id": "02-10",
+      "partId": "02",
+      "title_ko": "LOTO (잠금/태그아웃)",
+      "title_en": "LOTO (Lockout/Tagout)",
+      "summary_ko": "정지·차단 → 잔류에너지 방출(검전) → 잠금 → 표지",
+      "summary_en": "Stop/Isolate → Release residual energy (Zero test) → Lockout → Tagout",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "1단계 : 설비 운전 정지 및 주 전원·유체 밸브 차단 (차단기 개방)",
+          "en": "Step 1 : Stop equipment operation and shut off main power/fluid valve (flip breaker)"
+        },
+        {
+          "ko": "2단계 : 배관 잔압 방출, 콘덴서 방전 확인(검전) 후 무전압 확인",
+          "en": "Step 2 : Release residual pressure, verify capacitor discharge (test voltage) & zero energy"
+        },
+        {
+          "ko": "3단계 : 차단 장치에 개인 전용 잠금장치 체결 및 열쇠 작업자 소지",
+          "en": "Step 3 : Attach personal padlock to isolation device and keep key with worker"
+        },
+        {
+          "ko": "4단계 : '작업 중 조작 금지' 위험 표지판 성명/연락처 기재 부착",
+          "en": "Step 4 : Attach Tagout sign 'Do Not Operate' with name/contact info"
+        }
+      ]
+    },
+    {
+      "id": "02-11",
+      "partId": "02",
+      "title_ko": "굴착/터파기 작업",
+      "title_en": "Excavation/Trenching Work",
+      "summary_ko": "지하 매설물 확인, 토사 붕괴 방지",
+      "summary_en": "Check underground utilities, prevent soil collapse",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "굴착 전 지하매설물(배관, 전선관, 가스관) 도면 조사 및 매설물 탐지기 사전 확인",
+          "en": "Review drawings and use detectors to check underground utilities (pipes, conduits, gas lines) before digging"
+        },
+        {
+          "ko": "굴착 깊이 1.5m 이상 시 흙막이 지주 설치 또는 안전 기울기(1:1 ~ 1:1.5) 준수",
+          "en": "Install shoring or follow safe slope ratio (1:1 - 1:1.5) if excavation depth ≥1.5m"
+        },
+        {
+          "ko": "굴착 토사 및 중장비는 굴착 단부 끝에서 1m 이상 이격 배치",
+          "en": "Place excavated soil and heavy equipment at least 1m away from the trench edge"
+        },
+        {
+          "ko": "굴착 내부 용수 배수 펌프 설치 및 매일 전 수형 균열/토사 붕괴 징후 점검",
+          "en": "Install drainage pumps inside and check daily for signs of cracking/soil collapse"
+        }
+      ]
+    },
+    {
+      "id": "02-12",
+      "partId": "02",
+      "title_ko": "석면/유해물질 해체 작업",
+      "title_en": "Asbestos/Hazmat Dismantling Work",
+      "summary_ko": "석면 조사, 습식 공법, 전용 보호구",
+      "summary_en": "Asbestos survey, wet method, dedicated PPE",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "사전 석면 함유 조사 완료 후 노동부 신고 및 전문 해체 업체 진행",
+          "en": "Complete prior asbestos survey, report to the Ministry of Labor, and use a specialized dismantling company"
+        },
+        {
+          "ko": "작업구역 밀폐 보양, 음압기 가동 및 특급 방진마스크/전신 분진보호복 착용",
+          "en": "Seal work area, operate negative pressure machine, wear special dust mask/full-body protective suit"
+        },
+        {
+          "ko": "비산 방지를 위한 습윤제 뿜칠(습식 작업) 및 석면 폐기물 이중 전용 비닐 봉투 밀봉",
+          "en": "Spray wetting agent (wet work) to prevent scattering and double-bag asbestos waste in dedicated vinyl bags"
+        },
+        {
+          "ko": "작업자 샤워장/탈의실 거쳐 퇴장 및 주변 석면 농도 측정 준수",
+          "en": "Workers must exit via shower/locker room, and monitor surrounding asbestos concentration"
+        }
+      ]
+    },
+    {
+      "id": "03-01",
+      "partId": "03",
+      "title_ko": "펌프류 점검/보수 (급수·배수·냉온수)",
+      "title_en": "Pump Inspection/Repair (Water Supply/Drain/HVAC)",
+      "summary_ko": "회전체 방호덮개, 커플링 점검",
+      "summary_en": "Rotating part guard, coupling inspection",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "점검 전 전원 차단 및 LOTO 잠금장치/표지 부착, 무전압/무동력 확인",
+          "en": "Shut off power, attach LOTO lock/tag, and verify zero voltage/energy before inspection"
+        },
+        {
+          "ko": "모터-펌프 연동 커플링 및 회전축(회전체) 방호 덮개 탈거 상태 시 운전 절대 금지",
+          "en": "Never operate when rotating shaft/part guards or motor-pump couplings are removed"
+        },
+        {
+          "ko": "메카니컬 씰 누수 점검 시 유체 고온/고압 여부 확인 및 보호경/보호장갑 착용",
+          "en": "Check if fluid is high temp/pressure during mechanical seal leak check; wear goggles/gloves"
+        },
+        {
+          "ko": "배관 내 잔류 수압(잔압) 방출 밸브 개방 후 보수 작업 실시",
+          "en": "Perform repair work only after opening relief valve to release residual water pressure"
+        }
+      ]
+    },
+    {
+      "id": "03-02",
+      "partId": "03",
+      "title_ko": "공조기(AHU) 점검/보수",
+      "title_en": "AHU (Air Handling Unit) Inspection/Repair",
+      "summary_ko": "벨트 교체, 코일 세척, 필터 교환",
+      "summary_en": "Belt replacement, coil cleaning, filter change",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "공조기 팬 정지 및 팬 차단기 LOTO 실행 후 공조기 출입문 고임목 설치",
+          "en": "Stop AHU fan, apply LOTO to breaker, and install door chocks on AHU chamber doors"
+        },
+        {
+          "ko": "V벨트 장력 점검 시 장력 측정기 및 교체 시 천대장치 사용",
+          "en": "Use tension meter for V-belt inspection and belt replacement tool to prevent pinch/entanglement"
+        },
+        {
+          "ko": "필터 교체 및 내부 청소 시 분진 흡입 방지용 방진마스크 착용",
+          "en": "Wear a dust mask to prevent dust inhalation during filter replacement and internal cleaning"
+        },
+        {
+          "ko": "스팀/냉온수 코일 세척 시 고압 세척기 감전 주의 및 약품 보호구 착용",
+          "en": "Beware of electric shock from high-pressure washer during coil cleaning; wear chemical PPE"
+        }
+      ]
+    },
+    {
+      "id": "03-03",
+      "partId": "03",
+      "title_ko": "팬코일유닛(FCU) 점검",
+      "title_en": "FCU (Fan Coil Unit) Inspection",
+      "summary_ko": "필터 청소, 드레인 점검, 밸브 교체",
+      "summary_en": "Filter cleaning, drain check, valve replacement",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "천장형 FCU 점검 시 안전인증 A형 사다리 또는 이동식 발판 안전 고정 후 사용",
+          "en": "Use certified A-frame ladder or mobile platform securely fixed for ceiling FCU inspection"
+        },
+        {
+          "ko": "FCU 팬 작동 점검 및 밸브 누수 점검 시 전원 스위치 OFF 상태 확인 후 작업",
+          "en": "Verify power switch is OFF before inspecting FCU fan operation and valve leakage"
+        },
+        {
+          "ko": "필터 분리 세척 시 비산 먼지 보안경 및 마스크 착용",
+          "en": "Wear safety goggles and mask against scattering dust when removing and washing filters"
+        },
+        {
+          "ko": "냉온수 밸브 조작 및 공기빼기(Air vent) 작업 시 고온으로 인한 화상 주의(안전장갑 착용)",
+          "en": "Beware of high-temperature burns during valve operation/air venting (wear safety gloves)"
+        }
+      ]
+    },
+    {
+      "id": "03-04",
+      "partId": "03",
+      "title_ko": "냉동기 점검/보수",
+      "title_en": "Chiller Inspection/Repair",
+      "summary_ko": "냉매 누출 점검, 고압 경고, 환기",
+      "summary_en": "Refrigerant leak check, high-pressure warning, ventilation",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "냉매(물 또는 지정 냉매) 및 흡수액 누출 여부를 감지기를 활용한 정밀 점검",
+          "en": "Inspect for refrigerant (water or designated) and absorbent leaks using precision gas detectors"
+        },
+        {
+          "ko": "냉매 누출 시 질식 및 동상 위험! 대피 후 강제 배기 환기팬 즉시 가동",
+          "en": "Asphyxiation & frostbite risk on refrigerant leak! Evacuate and immediately run forced exhaust fans"
+        },
+        {
+          "ko": "고압 압축기 보수 시 냉매 회수기로 완전 회수 후 압력 0 bar 확인",
+          "en": "Fully recover refrigerant using a recovery unit and confirm 0 bar pressure before compressor repair"
+        },
+        {
+          "ko": "오일 교체 및 수액기 점검 시 눈/피부 보호구 착용",
+          "en": "Wear eye/skin PPE when replacing oil and inspecting the receiver"
+        }
+      ]
+    },
+    {
+      "id": "03-05",
+      "partId": "03",
+      "title_ko": "보일러 점검/보수",
+      "title_en": "Boiler Inspection/Repair",
+      "summary_ko": "안전밸브 시험, 수위 확인, 연소 점검",
+      "summary_en": "Safety valve test, water level check, combustion inspection",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "보일러 가동 전 수위계 정상 수위 확인",
+          "en": "Verify normal water level on the water gauge before operating the boiler"
+        },
+        {
+          "ko": "증기 안전밸브 수동 분출 시험으로 고착 확인 및 고온 증기 화상 방지 조치",
+          "en": "Perform regular manual pop tests on steam safety valves to prevent sticking (beware of burns)"
+        },
+        {
+          "ko": "버너 가스/유류 연료 배관 누설 여부 가스탐지기로 필수 확인",
+          "en": "Must check burner gas/oil fuel pipes for leaks using a gas detector"
+        },
+        {
+          "ko": "보일러 연도(배기관) 배기가스 누출 점검 및 CO 감지기 작동 상태 확인",
+          "en": "Detect exhaust gas leaks in the flue and check CO detector operational status"
+        }
+      ]
+    },
+    {
+      "id": "03-06",
+      "partId": "03",
+      "title_ko": "열교환기/팽창탱크 점검",
+      "title_en": "Heat Exchanger/Expansion Tank Inspection",
+      "summary_ko": "고온·고압 배관 작업, 화상 주의",
+      "summary_en": "High-temp/pressure pipe work, burn warning",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "열교환기 분해 보수 전 차단 밸브 완전히 잠금 후 50℃ 이하 냉각 대기",
+          "en": "Fully close isolation valves and wait for cooling below 50℃ before disassembling heat exchanger"
+        },
+        {
+          "ko": "드레인 밸브 천천히 열어 잔압 및 고온수(열수) 완전히 배출 후 분해",
+          "en": "Slowly open drain valve to completely discharge residual pressure & hot water before disassembly"
+        },
+        {
+          "ko": "팽창탱크 내부 공기 주입 및 질소가스 충전(봉입) 시 과압 파열 주의",
+          "en": "Beware of overpressure rupture when injecting air or charging nitrogen into expansion tanks"
+        },
+        {
+          "ko": "가스켓 교체 시 플랜지 면 이물질 제거 및 대각선 순서 토크 체결",
+          "en": "Remove debris from flange face and tighten bolts in a crisscross pattern with proper torque during gasket replacement"
+        }
+      ]
+    },
+    {
+      "id": "03-07",
+      "partId": "03",
+      "title_ko": "쿨링타워 점검/세척",
+      "title_en": "Cooling Tower Inspection/Cleaning",
+      "summary_ko": "레지오넬라 예방, 추락 방지, 세척제",
+      "summary_en": "Legionella prevention, fall protection, cleaning agents",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "쿨링타워 상부 점검판 이동 및 작업 시 추락 방지 안전대 필수 체결 및 팬 모터 차단기 LOTO 적용",
+          "en": "Fasten safety harness against falls on top inspection plates and apply LOTO to fan motor breaker"
+        },
+        {
+          "ko": "송풍 팬 회전 중 상부 접근 절대 금지 및 제어반 전원 차단 확인",
+          "en": "Never access the top while the cooling fan is rotating (confirm fan switch is OFF)"
+        },
+        {
+          "ko": "약품 투입/취급 시 유해가스·비산 방지용 보안경, 마스크 및 내화학장갑 착용",
+          "en": "Wear goggles, respirator, and chemical-resistant gloves against toxic gas/splashes when handling chemicals"
+        },
+        {
+          "ko": "수조 내부 이물질·슬러지 세척 시 미끄러짐 주의 및 드레인 밸브 개방 상태 유지",
+          "en": "Beware of slips when cleaning sludge/debris inside basin and maintain drain valve open"
+        }
+      ]
+    },
+    {
+      "id": "03-08",
+      "partId": "03",
+      "title_ko": "배관 용접/플랜지 작업",
+      "title_en": "Pipe Welding/Flange Work",
+      "summary_ko": "잔압 확인, 화기허가, 가스 누출 점검",
+      "summary_en": "Check residual pressure, hot work permit, gas leak test",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "배관 용접 전 내부 유체(가스/기름/스팀) 배출 및 세척 퍼지 완료",
+          "en": "Drain internal fluids (gas/oil/steam) and complete purging/cleaning before pipe welding"
+        },
+        {
+          "ko": "화기작업 허가서 발급 및 불티 방지포 설치, 소화기 비치 준수",
+          "en": "Obtain hot work permit, install fire blankets, and place fire extinguishers nearby"
+        },
+        {
+          "ko": "플랜지 볼트 풀 때 본인 반대 방향 볼트부터 천천히 완화하여 잔압 분사 예방",
+          "en": "When loosening flange bolts, start with the opposite side and loosen slowly to prevent residual pressure spray"
+        },
+        {
+          "ko": "용접 완료 후 비파괴 검사(NDT) 및 기밀 압력 시험 실시",
+          "en": "Perform Non-Destructive Testing (NDT) and airtight pressure test after welding completion"
+        }
+      ]
+    },
+    {
+      "id": "03-09",
+      "partId": "03",
+      "title_ko": "밸브 교체/보수",
+      "title_en": "Valve Replacement/Repair",
+      "summary_ko": "라인 차단 확인, 잔류압력 방출",
+      "summary_en": "Verify line isolation, release residual pressure",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "교체 대상 밸브 전/후단 차단 밸브 완전 잠금 및 LOTO 표지 설치",
+          "en": "Fully close isolation valves upstream/downstream of the target valve and install LOTO tags"
+        },
+        {
+          "ko": "드레인 코크 열어 배관 내부 수압/유압 잔압 완전 방출 확인",
+          "en": "Open drain cocks to verify complete release of internal water/hydraulic residual pressure"
+        },
+        {
+          "ko": "대형 배관 밸브 교체 시 체인블럭 등 양중 장구로 밸브 자재 고정",
+          "en": "Secure valve materials with lifting gear like chain blocks when replacing large pipe valves"
+        },
+        {
+          "ko": "신규 밸브 교체 후 가압 시 천천히 바이패스 밸브 열어 수격작용(워터해머) 예방",
+          "en": "Slowly open bypass valve when pressurizing after valve replacement to prevent water hammer"
+        }
+      ]
+    },
+    {
+      "id": "03-10",
+      "partId": "03",
+      "title_ko": "덕트 청소/보수",
+      "title_en": "Duct Cleaning/Repair",
+      "summary_ko": "밀폐공간 준용, 분진 마스크, 환기",
+      "summary_en": "Apply confined space rules, dust mask, ventilation",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "대형 공조 덕트 내부 진입 시 밀폐공간 작업 절차(산소측정/환기) 준용",
+          "en": "Apply confined space procedures (O2 check/ventilation) when entering large HVAC ducts"
+        },
+        {
+          "ko": "덕트 내부 날카로운 철판 단면에 베임 방지용 절단방지 장갑 착용",
+          "en": "Wear cut-resistant gloves to prevent cuts from sharp sheet metal edges inside the duct"
+        },
+        {
+          "ko": "덕트 청소 시 집진기 가동 및 방진마스크, 보안경 착용",
+          "en": "Operate dust collector and wear dust mask and safety goggles during duct cleaning"
+        },
+        {
+          "ko": "천장 내부 덕트 작업 시 천장 텍스 붕괴 주의, 캣워크/발판 이동",
+          "en": "Beware of ceiling tile collapse during above-ceiling duct work; move only on catwalks/platforms"
+        }
+      ]
+    },
+    {
+      "id": "03-11",
+      "partId": "03",
+      "title_ko": "컴프레서(공기압축기) 점검",
+      "title_en": "Air Compressor Inspection",
+      "summary_ko": "고압 경고, 드레인 밸브, 안전밸브",
+      "summary_en": "High pressure warning, drain valve, safety valve",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "공기탱크(리시버탱크) 내 응축수(수분) 매일 드레인 밸브 열어 완전 배출",
+          "en": "Open drain valve daily to completely discharge condensate water from air receiver tank"
+        },
+        {
+          "ko": "수액탱크 정기 압력용기 검사 이행 및 안전밸브 작동 상태 수시 점검",
+          "en": "Comply with regular pressure vessel inspections and frequently check safety valve operation"
+        },
+        {
+          "ko": "벨트 방호망 설치 유무 및 벨트 장력, 모터 고온 과열 여부 확인",
+          "en": "Check belt guard installation, belt tension, and motor for high-temp overheating"
+        },
+        {
+          "ko": "배관 보수 시 압축공기 완전 방출(0 bar 확인) 후 분해 작업 실시",
+          "en": "Completely bleed compressed air (0 bar) before disassembling for pipe repairs"
+        }
+      ]
+    },
+    {
+      "id": "03-12",
+      "partId": "03",
+      "title_ko": "가습기/제습기 점검",
+      "title_en": "Humidifier/Dehumidifier Inspection",
+      "summary_ko": "전기 접촉 주의, 물기 관리, 세균",
+      "summary_en": "Electric contact warning, moisture control, bacteria",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "전기식 가습기 히터 및 전극봉 점검 전 메인 전원 완전 차단(감전 방지)",
+          "en": "Completely shut off power when inspecting electric humidifier heaters and electrodes (beware of leakage)"
+        },
+        {
+          "ko": "수조 세척 시 바이오사이드 살균제 안전 사용법(MSDS) 준수",
+          "en": "Follow MSDS safety instructions for biocide disinfectants when cleaning the water tank"
+        },
+        {
+          "ko": "제습기 드레인 배수관 막힘 점검 및 기계실 바닥 물고임 제거",
+          "en": "Check dehumidifier drain pipes for clogs and remove any puddles on the mechanical room floor"
+        },
+        {
+          "ko": "전기 배선 수분 침투 유무 및 절연저항 측정",
+          "en": "Check for moisture intrusion in electrical wiring and measure insulation resistance"
+        }
+      ]
+    },
+    {
+      "id": "04-01",
+      "partId": "04",
+      "title_ko": "수배전반(고압) 점검",
+      "title_en": "Switchgear (High Voltage) Inspection",
+      "summary_ko": "LOTO 필수, 검전기 확인, 절연보호구",
+      "summary_en": "LOTO mandatory, voltage tester check, insulating PPE",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "22.9kV 고압 수배전반 정전 작업 전 정전 작업 허가서 승인 및 LOTO 체결",
+          "en": "Get outage work permit approved and apply LOTO before 22.9kV switchgear outage work"
+        },
+        {
+          "ko": "특고압용 검전기(AC 22.9kV용)로 각 상(L1, L2, L3) 완전 무전압(0V) 재확인",
+          "en": "Reconfirm zero voltage (0V) on each phase (L1, L2, L3) using extra-high voltage tester (22.9kV)"
+        },
+        {
+          "ko": "잔류 전하 방전을 위한 단락접지기(접지용구) 선로 3상 일괄 단락 접지 체결",
+          "en": "Attach short-circuit grounder across all 3 phases to discharge residual electrical charges"
+        },
+        {
+          "ko": "작업자 절연모, 절연장갑(등급 2 이상), 절연화, 아크 방호복(방염복) 완전 착용",
+          "en": "Workers must fully wear insulating helmet, gloves (Class 2+), shoes, and arc flash suit"
+        }
+      ]
+    },
+    {
+      "id": "04-02",
+      "partId": "04",
+      "title_ko": "분전반(저압) 점검",
+      "title_en": "Distribution Board (Low Voltage) Inspection",
+      "summary_ko": "차단기 트립 점검, 과부하 확인",
+      "summary_en": "Breaker trip check, overload verification",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "분전반 내 메인 차단기 차단 후 정전 확인 (멀티미터 측정)",
+          "en": "Shut off main breaker in the distribution board and verify outage (multimeter measurement)"
+        },
+        {
+          "ko": "부스바 및 차단기 단자 볼트 열화상카메라로 / 토크드라이버로 정기 점검",
+          "en": "Regularly check busbars and breaker terminals with thermal camera and torque driver"
+        },
+        {
+          "ko": "열화상카메라로 차단기 및 부스바 과열 부위 측정",
+          "en": "Measure overheated areas of breakers and busbars using a thermal imaging camera"
+        },
+        {
+          "ko": "누전차단기(ELB) 시험 버튼 눌러 정상 트립 동작 확인",
+          "en": "Press Earth Leakage Breaker (ELB) test button to confirm normal trip operation"
+        }
+      ]
+    },
+    {
+      "id": "04-03",
+      "partId": "04",
+      "title_ko": "변압기 점검/절연유 교체",
+      "title_en": "Transformer Inspection/Oil Change",
+      "summary_ko": "절연유 누출, PCB 확인, 온도 점검",
+      "summary_en": "Insulating oil leak, PCB check, temp inspection",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "몰드 변압기 : 코일 먼지 에어건 청소 시 정전 상태 및 절연저항 측정",
+          "en": "Mold Transformer : Ensure outage and measure insulation resistance when cleaning coil dust with an air gun"
+        },
+        {
+          "ko": "유입 변압기 : 절연유 누유 유무, 유면계 수위, 유온계(85℃ 이하) 확인",
+          "en": "Oil Transformer : Check for oil leaks, oil level gauge, and oil temp gauge (below 85℃)"
+        },
+        {
+          "ko": "절연유 시료(샘플) 채취 시 고압 활선 부위 접근 금지 및 PCB 함유량 검사",
+          "en": "Keep distance from live high-voltage parts during insulating oil sampling; inspect PCB content"
+        },
+        {
+          "ko": "변압기 권선 온도계 연동 경보장치 작동 상태 테스트",
+          "en": "Test operational status of transformer winding thermometer interlocked alarm"
+        }
+      ]
+    },
+    {
+      "id": "04-04",
+      "partId": "04",
+      "title_ko": "차단기 교체 및 시험",
+      "title_en": "Breaker Replacement and Testing",
+      "summary_ko": "트립 시험, 접점 소손 점검, 정격 확인",
+      "summary_en": "Trip test, contact wear check, rating verification",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "ACB(기중차단기), VCB(진공차단기) 교체 시 차단기 인출 랙 장치 LOTO 체결",
+          "en": "Apply LOTO to draw-out rack mechanism when replacing ACB (Air Breaker) or VCB (Vacuum Breaker)"
+        },
+        {
+          "ko": "차단기 차단 용량 및 정격 전류(A) 일치 여부 사전 확인",
+          "en": "Verify breaker interrupting capacity matches the rated current (A) beforehand"
+        },
+        {
+          "ko": "투입/트립 코일 특성 시험 및 접점 소손 유무 마이크로옴미터 측정",
+          "en": "Test close/trip coil characteristics and measure contact wear using a micro-ohmmeter"
+        },
+        {
+          "ko": "인출 작업 시 중량물(100kg 이상) 낙하 주의, 전용 리프트 운반",
+          "en": "Beware of falling heavy loads (100kg+) during draw-out; transport using a dedicated lift"
+        }
+      ]
+    },
+    {
+      "id": "04-05",
+      "partId": "04",
+      "title_ko": "케이블 트레이/배선 작업",
+      "title_en": "Cable Tray/Wiring Work",
+      "summary_ko": "활선 근접 주의, 정리 결속, 라벨링",
+      "summary_en": "Live wire proximity warning, tie organizing, labeling",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "천장 케이블 트레이 작업 시 사다리/비계 안전 수칙 준수",
+          "en": "Observe ladder and scaffolding safety rules strictly during ceiling cable tray work"
+        },
+        {
+          "ko": "인접 활선 케이블에 절연 시트(방호 덮개) 설치 후 포설 작업",
+          "en": "Install insulating sheets (protective covers) over adjacent live cables before laying cables"
+        },
+        {
+          "ko": "케이블 입선 작업 시 손가락 끼임 및 단면 베임 방지를 위해 보호장갑 착용",
+          "en": "Wear gloves to prevent finger pinching in conduits and cuts from cable ends during pulling"
+        },
+        {
+          "ko": "케이블 결속 및 회로명 명판 라벨링 빠짐없이 이행",
+          "en": "Thoroughly execute cable tie binding and circuit name plate labeling without omission"
+        }
+      ]
+    },
+    {
+      "id": "04-06",
+      "partId": "04",
+      "title_ko": "비상 발전기 점검/시운전",
+      "title_en": "Emergency Generator Inspection/Test Run",
+      "summary_ko": "배기가스 환기, 연료 누출, 부하 시험",
+      "summary_en": "Exhaust ventilation, fuel leak, load test",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "시운전 전 엔진오일, 냉각수, 연료(경유) 탱크 수위 점검",
+          "en": "Inspect engine oil, coolant, and fuel (diesel) tank levels before generator test run"
+        },
+        {
+          "ko": "발전기실 환기 루버 열림 확인 및 일산화탄소 배기가스 외부 배출 체계 점검",
+          "en": "Confirm generator room ventilation louvers are open and check CO exhaust gas outward discharge system"
+        },
+        {
+          "ko": "무부하/부하 시운전 시 회전 팬/벨트 근접 출입 통제",
+          "en": "Restrict access near rotating fans/belts during no-load/load test runs"
+        },
+        {
+          "ko": "ATS(자동부하전환스위치) 연동 시험 시 주요 정전 구역 사전 공지",
+          "en": "Notify key outage zones in advance when testing ATS (Auto Transfer Switch) interlock"
+        }
+      ]
+    },
+    {
+      "id": "04-07",
+      "partId": "04",
+      "title_ko": "UPS/축전지 교체",
+      "title_en": "UPS/Battery Replacement",
+      "summary_ko": "황산 누출, 단락 주의, 중량물 취급",
+      "summary_en": "Sulfuric acid leak, short circuit warning, heavy handling",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "축전지 직렬 연결 단자 작업 시 절연 공구 전용 사용",
+          "en": "Use dedicated insulated tools when working on series-connected battery terminals"
+        },
+        {
+          "ko": "배터리 단자 단락 시 폭발 위험! 금속 시계 반지 제거 및 절연장갑 착용 후 작업",
+          "en": "Explosion hazard from short circuit! Remove metal watches/rings and wear insulating gloves"
+        },
+        {
+          "ko": "축전지 전해액(황산) 누출 대비 보안경, 고무장갑 착용 및 중화제 준비",
+          "en": "Wear goggles/rubber gloves and prepare neutralizer against battery electrolyte (sulfuric acid) leaks"
+        },
+        {
+          "ko": "납축전지 1개당 20~30kg 중량물이므로 2인 1조 운반",
+          "en": "Transport in pairs as lead-acid batteries weigh 20-30kg each"
+        }
+      ]
+    },
+    {
+      "id": "04-08",
+      "partId": "04",
+      "title_ko": "조명기구 교체/보수",
+      "title_en": "Lighting Fixture Replacement/Repair",
+      "summary_ko": "전원 차단 후 작업, 사다리 안전",
+      "summary_en": "Work after power off, ladder safety",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "해당 조명 회로 분전반 스위치 OFF 및 검전기로 전원 무전압 확인",
+          "en": "Turn OFF corresponding lighting circuit breaker and verify zero voltage with a tester"
+        },
+        {
+          "ko": "높이 2m 이상 등기구 교체 시 A형 사다리 2인 1조 작업 필수",
+          "en": "Must use a 2-person team on A-frame ladder for fixture replacements at 2m+ height"
+        },
+        {
+          "ko": "등기구 유리 갓 파손 비산 주의 및 잔여 전선 캡 절연 처리",
+          "en": "Beware of glass shade shattering and properly insulate leftover wire ends with wire nuts"
+        },
+        {
+          "ko": "LED 안정기 교체 시 감전 방지용 절연장갑 착용",
+          "en": "Wear insulating gloves to prevent electric shock when replacing LED ballasts"
+        }
+      ]
+    },
+    {
+      "id": "04-09",
+      "partId": "04",
+      "title_ko": "접지 시스템/피뢰설비 점검",
+      "title_en": "Grounding System/Lightning Arrester Inspection",
+      "summary_ko": "접지저항 측정, 단선 점검",
+      "summary_en": "Ground resistance measurement, disconnection check",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "접지저항 측정기로 종별 접지저항치(1종 10Ω 이하 등) 측정",
+          "en": "Measure ground resistance by class (e.g., Class 1 ≤10Ω) using an earth tester"
+        },
+        {
+          "ko": "피뢰침 옥상 인하도선(접지선) 단선유무 및 접속부 부식 결속 점검",
+          "en": "Inspect roof down-conductors (grounding wires) for breaks, corrosion, and terminal tightness"
+        },
+        {
+          "ko": "서지보호장치(SPD) 동작 표시창(녹색 : 정상, 적색 : 교체) 확인",
+          "en": "Check Surge Protective Device (SPD) indicator (Green : Normal, Red : Replace)"
+        },
+        {
+          "ko": "옥상 피뢰 설비 점검 중 뇌우/낙뢰 우려 시 작업 즉시 중단",
+          "en": "Stop work immediately during roof lightning arrester inspection if thunderstorms/lightning are expected"
+        }
+      ]
+    },
+    {
+      "id": "04-10",
+      "partId": "04",
+      "title_ko": "전동기 점검/교체",
+      "title_en": "Motor Inspection/Replacement",
+      "summary_ko": "회전체 정지 확인, LOTO, 커플링",
+      "summary_en": "Verify rotating part stop, LOTO, coupling",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "모터 정지 후 차단기 LOTO 잠금 및 절연저항계로 코일 절연 측정",
+          "en": "Apply LOTO after motor stops and measure coil insulation with a megohmmeter"
+        },
+        {
+          "ko": "모터 축 회전 멈춤 확인 후 커플링 풀리 분해",
+          "en": "Disassemble coupling pulley only after confirming the motor shaft has stopped rotating"
+        },
+        {
+          "ko": "삼상 모터 결선 시 결선도(Y-델타) 확인 및 접지선 필수 연결",
+          "en": "Verify wiring diagram (Y-Delta) and essentially connect ground wire when wiring 3-phase motor"
+        },
+        {
+          "ko": "교체 후 회전 방향(정역) 시험 가동 시 주변 출입 통제",
+          "en": "Restrict access nearby during rotational direction (forward/reverse) test run after replacement"
+        }
+      ]
+    },
+    {
+      "id": "05-01",
+      "partId": "05",
+      "title_ko": "소화펌프 점검/시운전",
+      "title_en": "Fire Pump Inspection/Test Run",
+      "summary_ko": "기동 압력, 성능 시험, 밸브 상태",
+      "summary_en": "Starting pressure, performance test, valve status",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "충압펌프/주펌프/보조펌프 압력스위치 기동·정지 압력 설정치 점검",
+          "en": "Check start/stop pressure settings of pressure switches for jockey/main/standby pumps"
+        },
+        {
+          "ko": "성능시험 배관 밸브 조작 시 체류 수압 분출 안전 확보 및 방수 주의",
+          "en": "Ensure safety against pressurized water burst and beware of splashing when operating performance test pipe valves"
+        },
+        {
+          "ko": "정격 토출량 유량계 파이프 배수 처리 상태 확인",
+          "en": "Confirm drainage condition of the rated discharge flow meter pipe"
+        },
+        {
+          "ko": "소화전/스프링클러 주 밸브(게이트밸브) 탬퍼스위치 개방 고정 확인",
+          "en": "Check that hydrant/sprinkler main valves (gate valves) and tamper switches are fixed open"
+        }
+      ]
+    },
+    {
+      "id": "05-02",
+      "partId": "05",
+      "title_ko": "스프링클러 헤드 점검/교체",
+      "title_en": "Sprinkler Head Inspection/Replacement",
+      "summary_ko": "헤드 파손 주의, 알람밸브 연동",
+      "summary_en": "Head damage warning, alarm valve interlock",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "헤드 교체 전 알람밸브 차단 및 배수 밸브 열어 잔여 배관 수압 완전 해소(또는 방출)",
+          "en": "Shut alarm valve and open drain valve to completely relieve residual pipe water pressure before head replacement"
+        },
+        {
+          "ko": "스프링클러 헤드 교체 시 전용 렌치를 사용하고, 감열체(유리벌브)에 충격이 가해지지 않도록 주의",
+          "en": "Use dedicated sprinkler wrench and avoid applying impact to thermal glass bulb during replacement"
+        },
+        {
+          "ko": "헤드 하부 장애물 살수 장애 거리(45cm 이상) 확보 여부 확인",
+          "en": "Check if there is at least 45cm of clearance below the head to prevent spray obstruction"
+        },
+        {
+          "ko": "교체 후 배수 밸브 닫고 압력 서서히 충진하여 누수 시험",
+          "en": "Close drain valve and slowly pressurize to perform a leak test after replacement"
+        }
+      ]
+    },
+    {
+      "id": "05-03",
+      "partId": "05",
+      "title_ko": "소화기 점검/교체",
+      "title_en": "Fire Extinguisher Inspection/Replacement",
+      "summary_ko": "압력 게이지, 유효기간, 비치 위치",
+      "summary_en": "Pressure gauge, expiry date, placement location",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "축압식 소화기 노즐 상태 및 지시압력계 녹색 범위(0.7~0.98 MPa) 확인",
+          "en": "Check nozzle status and confirm pressure gauge is in the green zone (0.7-0.98 MPa)"
+        },
+        {
+          "ko": "분말소화기 제조일자 기준 내용연수 10년 경과 시 즉시 교체/폐기 또는 성능확인검사 후 연장",
+          "en": "Immediately replace/discard dry chemical extinguishers at 10-year limit or extend after performance test"
+        },
+        {
+          "ko": "소화기 위치 표지판 부착 및 통로 눈에 잘 띄는 곳 비치 (바닥 1.5m 이하)",
+          "en": "Attach location signs and place in visible areas along corridors (below 1.5m from floor)"
+        },
+        {
+          "ko": "CO2 소화기 점검 시 좁은 공간 방출 테스트 절대 금지 (질식 위험)",
+          "en": "Never perform discharge tests in confined spaces during CO2 extinguisher inspection (asphyxiation risk)"
+        }
+      ]
+    },
+    {
+      "id": "05-04",
+      "partId": "05",
+      "title_ko": "옥내소화전 점검",
+      "title_en": "Indoor Fire Hydrant Inspection",
+      "summary_ko": "호스 상태, 방수압 시험, 표시등",
+      "summary_en": "Hose condition, water pressure test, indicator light",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "소화전함 위치 표시등(적색) 및 위치 표지판 이상 유무 점검",
+          "en": "Check hydrant cabinet location indicator light (red) and signage for anomalies"
+        },
+        {
+          "ko": "소화 호스(40mm) 꺾임·접힘·노후 손상 여부 및 관창(방수 노즐) 결속 확인",
+          "en": "Check 40mm fire hose for kinks, folds, wear, and verify nozzle connection"
+        },
+        {
+          "ko": "방수압력 측정기(피토관)로 직사 관창 최단부 방수압 0.17~0.7 MPa 측정",
+          "en": "Measure discharge pressure at the nozzle tip (0.17-0.7 MPa) using a pitot gauge"
+        },
+        {
+          "ko": "소화전함 내부 사용 설명서(한글/외국어 병기) 부착 여부 확인",
+          "en": "Verify that instructions (Korean/foreign languages) are posted inside the cabinet"
+        }
+      ]
+    },
+    {
+      "id": "05-05",
+      "partId": "05",
+      "title_ko": "화재수신기(R형) 점검",
+      "title_en": "Fire Alarm Control Panel (R-Type) Inspection",
+      "summary_ko": "회로 단선, 감지기 연동, 비화재보",
+      "summary_en": "Circuit disconnection, detector interlock, false alarm",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "수신기 주경종 및 지구경종, 사이렌 연동 정지 여부 사전 공지 후 점검",
+          "en": "Notify in advance, then check if main/local bells and sirens can be stopped via interlock"
+        },
+        {
+          "ko": "통신선 연결 상태, 회로 단선 및 비상전원 축전지 전압 점검",
+          "en": "Check communication line connections, circuit breaks, and emergency battery standby voltage"
+        },
+        {
+          "ko": "비화재보(오작동) 발생 시 원인 회로 복구 및 릴레이 접점 원상복구",
+          "en": "In case of false alarm, restore the cause circuit and reset relay contacts"
+        },
+        {
+          "ko": "소방서 자동화재속보설비 연동 오보 방지 조치 후 시험",
+          "en": "Test auto fire reporting system to fire station only after preventing false transmissions"
+        }
+      ]
+    },
+    {
+      "id": "05-06",
+      "partId": "05",
+      "title_ko": "감지기 점검/교체 (열/연기/불꽃)",
+      "title_en": "Detector Inspection/Replacement (Heat/Smoke/Flame)",
+      "summary_ko": "가열시험, 감도시험, 높이별 설치 기준",
+      "summary_en": "Heating test, sensitivity test, height-specific installation standards",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "차동식/정온식 열감지기 : 가열 시험기로 동작 시간 측정",
+          "en": "Rate-of-rise/Fixed temp heat detector : Measure response time with a heat tester"
+        },
+        {
+          "ko": "광전식 연기감지기 : 연기 시험 스프레이로 응답 반응 테스트",
+          "en": "Photoelectric smoke detector : Test response with a smoke test spray"
+        },
+        {
+          "ko": "감지기 교체 시 사다리 안전 수칙 준수 및 회로 전압(DC 24V) 확인",
+          "en": "Observe ladder safety rules and verify loop circuit voltage (DC 24V) during detector replacement"
+        },
+        {
+          "ko": "주방/보일러실 : 정온식/가스감지기, 지하주차장 : 레이저/불꽃감지기 적정 설치",
+          "en": "Properly install Fixed Temp/Gas in Kitchens/Boilers; Laser/Flame in Underground Parking"
+        }
+      ]
+    },
+    {
+      "id": "05-07",
+      "partId": "05",
+      "title_ko": "방화댐퍼/방화문/방화셔터 점검",
+      "title_en": "Fire Damper/Door/Shutter Inspection",
+      "summary_ko": "연동 시험, 폐쇄 확인, 장애물",
+      "summary_en": "Interlock test, closure confirmation, obstacles",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "방화문 하부 고임목(도어스토퍼) 제거 및 자동 폐쇄장치(도어클로저) 밀착 확인",
+          "en": "Remove door stoppers and confirm auto-closer seals the fire door tightly"
+        },
+        {
+          "ko": "방화셔터 연동 시험(수신기 신호 투입) 전 하강 경로 장애물 사전 제거",
+          "en": "Remove obstacles along the descent path prior to fire shutter interlock test (signal input)"
+        },
+        {
+          "ko": "셔터 2단계 하강(1차 일시정지 → 2차 완전 폐쇄) 정상 작동 시험",
+          "en": "Test 2-stage descent (1st pause → 2nd full closure) for normal operation"
+        },
+        {
+          "ko": "방화댐퍼 퓨즈 용융/솔레노이드 동작 시 방화 구획 덕트 차단 확인",
+          "en": "Confirm duct sealing when fire damper fuse melts or solenoid operates"
+        }
+      ]
+    },
+    {
+      "id": "05-08",
+      "partId": "05",
+      "title_ko": "제연설비 점검 (배연창/제연팬)",
+      "title_en": "Smoke Control System Inspection",
+      "summary_ko": "작동 시험, 풍량 측정, 댐퍼 연동",
+      "summary_en": "Operation test, airflow measurement, damper interlock",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "제연구역 차압 및 기동 수신반 신호 시 제연 송풍기/배풍기 기동 점검",
+          "en": "Check smoke zone diff pressure and fan startup upon panel signal"
+        },
+        {
+          "ko": "특별피난계단 부속실 차압 측정기(40~50 Pa 유지) 확인",
+          "en": "Confirm vestibule differential pressure gauge maintains 40-50 Pa"
+        },
+        {
+          "ko": "배연창 수동 개방 스위치 및 감지기 연동 자동 열림 작동 테스트",
+          "en": "Test smoke exhaust window manual switch and auto-open interlocked with detectors"
+        },
+        {
+          "ko": "제연팬 회전체 보호망 및 덕트 댐퍼 개폐 상태 점검",
+          "en": "Check smoke fan rotating guard and duct damper open/close status"
+        }
+      ]
+    },
+    {
+      "id": "05-09",
+      "partId": "05",
+      "title_ko": "가스소화설비 점검 (CO₂/청정)",
+      "title_en": "Gas Extinguishing System Inspection (CO2/Clean Agent)",
+      "summary_ko": "방출 시 질식 위험, 대피 확인",
+      "summary_en": "Asphyxiation risk upon discharge, verify evacuation",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "점검 전 가스 방출 선택밸브 및 솔레노이드 밸브 안전핀 결합(방출 차단)",
+          "en": "Insert safety pins in selector and solenoid valves (block discharge) before inspection"
+        },
+        {
+          "ko": "CO2 소화약제 방출 구역 점검 시 미방출 보장 및 약제실 출입 통제",
+          "en": "Guarantee non-discharge and restrict cylinder room access when inspecting CO2 zones"
+        },
+        {
+          "ko": "가스 방출 경보(사이렌/지연타이머 30초) 및 피난 지연 안전장치 테스트",
+          "en": "Test discharge alarm (siren/30-sec delay timer) and evacuation safety devices"
+        },
+        {
+          "ko": "오방출 발생 시 즉시 감시반 스위치 오프 및 해당 구역 수동 대피 안내",
+          "en": "If false discharge occurs, instantly switch off panel and manually guide evacuation"
+        }
+      ]
+    },
+    {
+      "id": "05-10",
+      "partId": "05",
+      "title_ko": "유도등/비상조명/완강기 점검",
+      "title_en": "Exit Light/Emergency Light/Descending Lifeline Inspection",
+      "summary_ko": "비상전원 전환 시험, 설치 위치",
+      "summary_en": "Emergency power switch test, installation location",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "피난구/통로유도등 점등 상태 및 점검 스위치 눌러 비상전원(20분) 점등 확인",
+          "en": "Check exit/aisle light illumination and press test switch for emergency power (20 min)"
+        },
+        {
+          "ko": "비상조명등 내장 축전지 성능 저하(노후/수명) 점검 및 예비전원 교체",
+          "en": "Inspect built-in battery degradation (aging/lifespan) of emergency lights and replace backup power"
+        },
+        {
+          "ko": "완강기 설치 지지대 앵커 볼트 흔들림 결속 상태 및 지지 하중 점검",
+          "en": "Check descending lifeline support anchor bolts for looseness and verify load capacity"
+        },
+        {
+          "ko": "완강기 로프 꼬임, 벨트 파손 여부 및 조속기 작동 이상 무 확인",
+          "en": "Inspect rope for twists, belt for damage, and confirm normal governor operation"
+        }
+      ]
+    },
+    {
+      "id": "06-01",
+      "partId": "06",
+      "title_ko": "외벽 보수/방수 작업",
+      "title_en": "Exterior Wall Repair/Waterproofing",
+      "summary_ko": "달비계/곤돌라, 추락 방지, 방수재",
+      "summary_en": "Suspended scaffold/gondola, fall prevention, waterproofing material",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "외벽 달비계 로프 2중 매듭 체결 및 독립 구명줄에 안전대 수직 추락방지대 연결",
+          "en": "Tie suspended scaffold ropes with double knots and connect harness fall arrester to independent lifeline"
+        },
+        {
+          "ko": "로프 마찰 부위(옥상 난간 파라펫 단부) 코너 보호대(보호패드) 필수 설치",
+          "en": "Must use corner protectors at rope friction points (roof parapet edges)"
+        },
+        {
+          "ko": "하부 낙하물 방지 구역 설정 및 통제 요원 배치 (하부 출입금지)",
+          "en": "Set up drop zone below and post control personnel (restrict lower access)"
+        },
+        {
+          "ko": "에폭시/우레탄 방수제 유기용제 취급 시 방독마스크 및 화기금지",
+          "en": "Wear gas mask and ban open flames when handling epoxy/urethane waterproofing solvents"
+        }
+      ]
+    },
+    {
+      "id": "06-02",
+      "partId": "06",
+      "title_ko": "옥상 방수/보수 작업",
+      "title_en": "Roof Waterproofing/Repair",
+      "summary_ko": "추락 방지, 유기용제 환기, 화기 주의",
+      "summary_en": "Fall prevention, solvent ventilation, fire warning",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "옥상 파라펫 난간 높이 90cm 미만 구간 작업 시 추락 방지 안전대 착용",
+          "en": "Wear safety harness for fall prevention when working near parapets under 90cm"
+        },
+        {
+          "ko": "우레탄 프라이머 및 방수재 도포 시 유기용제 증기에 의한 화재·폭발 유의",
+          "en": "Beware of fire/explosion hazard from organic solvent vapors during primer and waterproofing application"
+        },
+        {
+          "ko": "토치 가스 옥상 방수 시 가스용기 넘어짐 방지 및 소화기 현장 비치",
+          "en": "Prevent gas cylinder tipping and keep fire extinguishers on site during torch waterproofing"
+        },
+        {
+          "ko": "옥상 환기구/드레인 막힘 사전 청소 및 옥상 출입문 비상 개방 작동 여부(이상 유무) 점검",
+          "en": "Clean roof vents/drains and inspect emergency exit door operation (check for anomalies)"
+        }
+      ]
+    },
+    {
+      "id": "06-03",
+      "partId": "06",
+      "title_ko": "지하 누수 보수 작업",
+      "title_en": "Underground Leak Repair",
+      "summary_ko": "감전 주의(수중 전기), 펌프 배수",
+      "summary_en": "Electric shock warning (underwater power), pump drainage",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "지하 누수 고임 바닥 전동 공구 사용 시 누전차단기(ELB) 연동 전원 연결",
+          "en": "Connect power via ELB when using power tools on flooded basement floors"
+        },
+        {
+          "ko": "수중 배수 펌프 및 전기 단선 케이블 피복 손상 여부(감전 위험) 사전 확인",
+          "en": "Check submersible pumps and power cables for damaged insulation (shock risk)"
+        },
+        {
+          "ko": "지하 피트/지하층 누수 보수 시 질식 및 환기 상태 확인 후 작업",
+          "en": "Verify ventilation and asphyxiation risks before working in underground pits/floors"
+        },
+        {
+          "ko": "주입식 인젝션 방수 작업 시 고압에 의한 우레탄 비산으로 보안경 착용",
+          "en": "Wear safety goggles against high-pressure urethane resin splashing during injection waterproofing"
+        }
+      ]
+    },
+    {
+      "id": "06-04",
+      "partId": "06",
+      "title_ko": "유리/창호 교체 작업",
+      "title_en": "Glass/Window Replacement Work",
+      "summary_ko": "파손 위험, 절단 주의, 낙하 방지",
+      "summary_en": "Breakage risk, cut warning, fall prevention",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "대형 유리 운반 시 전용 흡착기 및 절단 방지 장갑/토시 착용",
+          "en": "Use suction cups and wear cut-resistant gloves/sleeves when handling large glass"
+        },
+        {
+          "ko": "고층 창호 탈부착 작업 시 내부/외부 낙하 방지망 설치 및 하부 통제",
+          "en": "Install safety nets inside/outside and restrict the area below during high-rise window work"
+        },
+        {
+          "ko": "2인 1조 유리 흡착 운반 시 보폭 일치 및 이동 경로 장애물 사전 제거",
+          "en": "Coordinate pace in 2-person suction carrying and clear transport pathway beforehand"
+        },
+        {
+          "ko": "파손 유리는 전용 마대 자루 수거 및 날카로운 파편 즉시 청소",
+          "en": "Collect broken glass in dedicated sacks and clean up sharp fragments immediately"
+        }
+      ]
+    },
+    {
+      "id": "06-05",
+      "partId": "06",
+      "title_ko": "도장(페인팅) 작업",
+      "title_en": "Painting Work",
+      "summary_ko": "유기용제 환기, 방독마스크, 화기 금지",
+      "summary_en": "Solvent ventilation, gas mask, no open flames",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "밀폐 실내 유성 페인트 도장 시 방독마스크 착용 및 국소배기장치/송풍기 강제 환기",
+          "en": "Wear a gas mask and force ventilate with blowers/local exhaust during indoor oil painting"
+        },
+        {
+          "ko": "도장 작업 구역 반경 10m 이내 금연 및 화기/스파크 작업 엄격 금지",
+          "en": "Strictly prohibit smoking and fire/spark work within 10m of the painting area"
+        },
+        {
+          "ko": "페인트 및 희석제(신너)는 지정 위험물 보관소에 보관",
+          "en": "Store paints and thinners in designated hazardous material storage areas"
+        },
+        {
+          "ko": "고압 뿜칠 에어리스(Airless)스프레이 사용 시 노즐 안전 방향 지향",
+          "en": "Direct nozzle in a safe direction at all times when using high-pressure airless spray"
+        }
+      ]
+    },
+    {
+      "id": "06-06",
+      "partId": "06",
+      "title_ko": "타일/석재/미장 보수",
+      "title_en": "Tile/Stone/Plaster Repair",
+      "summary_ko": "분진 흡입 방지, 습윤 작업, 절단기",
+      "summary_en": "Dust inhalation prevention, wet work, cutter",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "타일/석재 핸드 그라인더 절단 시 보안경, 방진마스크, 귀마개 착용",
+          "en": "Wear goggles, dust mask, and earplugs when cutting tiles/stone with a hand grinder"
+        },
+        {
+          "ko": "석재 컷팅 작업 시 분진 비산 방지를 위한 습식 절단기 사용 권장",
+          "en": "Recommend using a wet cutter to prevent dust scattering during stone cutting"
+        },
+        {
+          "ko": "대리석 등 무거운 석재 중량물 보수 시 발가락 안전화 착용",
+          "en": "Wear safety boots with toe caps when repairing heavy stone materials like marble"
+        },
+        {
+          "ko": "타일 압착 시멘트 혼합 시 안구 비산 방지용 보안경 착용 및 세척수 구비",
+          "en": "Beware of getting tile cement mix in the eyes (rinse with water if it happens)"
+        }
+      ]
+    },
+    {
+      "id": "06-07",
+      "partId": "06",
+      "title_ko": "천장 보수/텍스 교체",
+      "title_en": "Ceiling Repair/Tile Replacement",
+      "summary_ko": "고소작업, 석면 여부 사전 확인",
+      "summary_en": "Work at height, check for asbestos beforehand",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "천장 텍스 해체 전 기존 석면조사 결과 및 해당 구역의 석면 함유 여부 확인, 미조사 구역은 석면조사 실시",
+          "en": "Review existing asbestos surveys and confirm asbestos content before removing ceiling tiles; survey unsurveyed areas"
+        },
+        {
+          "ko": "천장 작업용 발판/사다리 설치 및 상부 낙하 먼지 방지 방진안경 착용",
+          "en": "Install work platforms/ladders and wear dust goggles against falling dust"
+        },
+        {
+          "ko": "천장 구조틀 단면 절단부 베임 주의 및 천장 내 전선 피복 손상 유의",
+          "en": "Beware of cuts from cut edges of ceiling framing and avoid damaging wire insulation in ceiling"
+        },
+        {
+          "ko": "작업 후 천장 내부 이물질 및 잔여 타카 핀 말끔히 제거",
+          "en": "Thoroughly remove debris and leftover staple pins from inside the ceiling after work"
+        }
+      ]
+    },
+    {
+      "id": "06-08",
+      "partId": "06",
+      "title_ko": "칸막이/파티션 설치·해체",
+      "title_en": "Partition Installation/Dismantling",
+      "summary_ko": "중량물, 끼임 주의, 분진 관리",
+      "summary_en": "Heavy materials, pinch warning, dust control",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "경량 칸막이(석고보드) 해체 시 벽체 전도 방지 보조 고정 후 철거",
+          "en": "Use auxiliary supports to prevent wall tipping before dismantling lightweight (gypsum) partitions"
+        },
+        {
+          "ko": "전동 임팩 드라이버 및 힐티 총 사용 시 파편 비산 보안경 착용",
+          "en": "Wear safety goggles against flying debris when using impact drivers and powder-actuated tools"
+        },
+        {
+          "ko": "유리 파티션 운반 시 2인 1조 이동 및 코너 충격 보호대 적용",
+          "en": "Move glass partitions in pairs and apply corner impact protectors"
+        },
+        {
+          "ko": "해체 자재 통로 적재 금지 및 즉시 반출 처리",
+          "en": "Do not stack dismantled materials in walkways; remove them immediately"
+        }
+      ]
+    },
+    {
+      "id": "06-09",
+      "partId": "06",
+      "title_ko": "바닥재 교체 (에폭시/타일/목재)",
+      "title_en": "Flooring Replacement (Epoxy/Tile/Wood)",
+      "summary_ko": "유기용제 냄새, 미끄러짐, 환기",
+      "summary_en": "Solvent odor, slipping, ventilation",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "바닥 에폭시/데코타일 접착제 작업 시 환기팬 연속 가동",
+          "en": "Continuously run ventilation fans during floor epoxy and vinyl tile adhesive applications"
+        },
+        {
+          "ko": "바닥 시공 중 작업 구역 통행금지 표지판 설치 및 미끄러짐 주의",
+          "en": "Install no-entry signs in work areas during floor installation and watch out for slips"
+        },
+        {
+          "ko": "바닥 연삭기 가동 시 고성능 집진기 연동 분진 차단",
+          "en": "Block dust by linking with a high-performance dust collector when operating floor grinders"
+        },
+        {
+          "ko": "접착제 용기 폐기 시 밀폐 처리하여 가스 비산 방지",
+          "en": "Seal adhesive containers when disposing of them to prevent gas scattering"
+        }
+      ]
+    },
+    {
+      "id": "06-10",
+      "partId": "06",
+      "title_ko": "철거/목공 작업",
+      "title_en": "Demolition/Carpentry Work",
+      "summary_ko": "비산먼지, 날카로운 파편, 소음",
+      "summary_en": "Scattering dust, sharp fragments, noise",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "철거 작업 시 구조체 붕괴 위험 사전 진단 및 안전대/보호구 완전 착용",
+          "en": "Diagnose structural collapse risks beforehand and fully wear harnesses/PPE during demolition"
+        },
+        {
+          "ko": "못·날카로운 파편 철거목재 즉시 정리 및 찔림 방지 안전화(내답판 내장) 착용",
+          "en": "Promptly clean up nail-studded debris and wear puncture-resistant safety boots (steel midsole)"
+        },
+        {
+          "ko": "목공 테이블톱(원형톱) 사용 시 톱날 방호장치 및 반동 방지 장치 적용",
+          "en": "Apply blade guards and anti-kickback devices when using woodworking table saws (circular saws)"
+        },
+        {
+          "ko": "소음 85dB 이상 철거 현장 귀마개/귀덮개 착용",
+          "en": "Wear earplugs/earmuffs at demolition sites with noise ≥85dB"
+        }
+      ]
+    },
+    {
+      "id": "07-01",
+      "partId": "07",
+      "title_ko": "급수배관 보수/교체",
+      "title_en": "Water Supply Pipe Repair/Replacement",
+      "summary_ko": "수압 차단, 잔압 방출, 동결 방지",
+      "summary_en": "Water pressure block, residual pressure release, freezing prevention",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "작업 구간 상류 메인 차단 밸브 완전히 잠금 후 퇴수 밸브로 수압 배출",
+          "en": "Fully close upstream main valve and release water pressure via drain valve"
+        },
+        {
+          "ko": "배관 동파 해빙 작업 시 급격한 토치 가열 금지 (스팀/온수 해빙기 사용)",
+          "en": "Do not heat rapidly with a torch when thawing frozen pipes (use steam/hot water thawers)"
+        },
+        {
+          "ko": "동관/스텐관 절단 시 절단기 휠 베임 주의 및 파이프 렌치 손끼임 주의",
+          "en": "Beware of cutter wheel cuts and pipe wrench pinches when cutting copper/stainless pipes"
+        },
+        {
+          "ko": "통수 재개 시 천장/벽체 누수 확인 및 수압 감시 인원 배치 후 서서히 개방",
+          "en": "Open slowly and assign personnel to monitor ceiling/wall leaks when resuming water supply"
+        }
+      ]
+    },
+    {
+      "id": "07-02",
+      "partId": "07",
+      "title_ko": "배수배관 보수/준설",
+      "title_en": "Drain Pipe Repair/Dredging",
+      "summary_ko": "유해가스 주의, 세균 감염 예방",
+      "summary_en": "Toxic gas warning, bacterial infection prevention",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "오배수 배관 분해 시 유해가스(황화수소, 암모니아) 배출용 환기팬 가동",
+          "en": "Operate vent fans for toxic gas (H2S, ammonia) release when dismantling sewage pipes"
+        },
+        {
+          "ko": "배수 오염물 접촉 차단 고무장갑, 방수복, 감염 예방 보안경 착용",
+          "en": "Wear rubber gloves, waterproof suits, and goggles to prevent infection from drain contaminants"
+        },
+        {
+          "ko": "배관 세척 고압 세척기 노즐 분사 시 반발력으로 인한 노즐 튀김 주의",
+          "en": "Beware of nozzle recoil when using high-pressure washers for pipe cleaning"
+        },
+        {
+          "ko": "작업 후 손 세척 및 피부 소독 의무화",
+          "en": "Mandatory hand washing and skin disinfection after work"
+        }
+      ]
+    },
+    {
+      "id": "07-03",
+      "partId": "07",
+      "title_ko": "저수조/고가수조 내부 청소",
+      "title_en": "Water Tank/Elevated Tank Cleaning",
+      "summary_ko": "강제 환기, 전담 감시인, 24V 안전전압",
+      "summary_en": "Forced ventilation, dedicated watchman, 24V safe lights",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "작업 전 산소·유해가스 측정 및 송풍기를 통한 지속적 강제 환기",
+          "en": "Measure O2/toxic gases and maintain continuous forced ventilation with a blower"
+        },
+        {
+          "ko": "맨홀 외부 전담 감시인 상주 배치 및 인양용 구조 삼각대·구명줄 체결",
+          "en": "Station dedicated watchman outside manhole and attach rescue tripod retrieval lifeline"
+        },
+        {
+          "ko": "내부 작업자 안전모(턱끈 체결), 방독마스크, 전신하네스 및 24V 안전전압 조명 사용",
+          "en": "Workers must wear chin-strapped hard hat, respirator, full harness, and use ≤24V safe lights"
+        },
+        {
+          "ko": "소독제 취급 시 피부 접촉 차단 및 청소 후 잔여 세제 완전 배수 세척",
+          "en": "Prevent skin contact with disinfectants and completely flush out residual detergents after cleaning"
+        }
+      ]
+    },
+    {
+      "id": "07-04",
+      "partId": "07",
+      "title_ko": "정화조 점검/준설",
+      "title_en": "Septic Tank Inspection/Dredging",
+      "summary_ko": "질식 위험(H₂S), 밀폐공간 작업",
+      "summary_en": "Asphyxiation risk (H2S), confined space work",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "정화조 뚜껑 개방 시 폭발성 가스(메탄) 체류 가능! 화기/담배 엄금",
+          "en": "Explosive gas (methane) may be present when opening septic tank! Strictly prohibit fire/smoking"
+        },
+        {
+          "ko": "정화조 내부 진입 시 송기마스크 또는 공기호흡기 착용 필수 (질식 사고 최다)",
+          "en": "Must wear supplied-air respirator or SCBA when entering septic tank (highest asphyxiation rate)"
+        },
+        {
+          "ko": "외부 감시인 2인 배치 및 구명줄 체결 후 진입",
+          "en": "Deploy 2 outside watchers and enter only with a lifeline attached"
+        },
+        {
+          "ko": "바닥 슬러지 준설 시 진공 흡입(버큠) 호스 결속 점검",
+          "en": "Check vacuum suction hose connections firmly when dredging bottom sludge"
+        }
+      ]
+    },
+    {
+      "id": "07-05",
+      "partId": "07",
+      "title_ko": "그리스트랩 청소",
+      "title_en": "Grease Trap Cleaning",
+      "summary_ko": "미끄러짐, 유해가스, 위생 관리",
+      "summary_en": "Slipping, toxic gas, hygiene management",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "주방 그리스트랩 청소 시 주변 바닥 기름기 미끄럼 방지 장화 착용",
+          "en": "Wear anti-slip boots for greasy floors when cleaning kitchen grease traps"
+        },
+        {
+          "ko": "악취 및 유해가스 방지를 위한 마스크 및 고무장갑 착용",
+          "en": "Wear masks and rubber gloves to prevent odor and toxic gas exposure"
+        },
+        {
+          "ko": "트랩 바닥 잔재물 수거 후 지정 유기 폐기물 용기 봉인",
+          "en": "Collect trap bottom residues and seal in designated organic waste containers"
+        },
+        {
+          "ko": "청소 후 트랩 덮개 평탄 결합하여 발 빠짐 사고 예방",
+          "en": "Reinstall the trap cover flatly after cleaning to prevent stepping accidents"
+        }
+      ]
+    },
+    {
+      "id": "07-06",
+      "partId": "07",
+      "title_ko": "위생기구(변기/세면대) 교체",
+      "title_en": "Sanitary Fixture (Toilet/Sink) Replacement",
+      "summary_ko": "도자기 파손, 급수 차단, 배수 확인",
+      "summary_en": "Ceramic breakage, water shutoff, drain check",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "위생기구 해체 시 도자기 파손 단면 베임 방지용 내절단 코팅장갑 착용",
+          "en": "Beware of cuts from sharp broken edges when dismantling ceramic fixtures (wear coated gloves)"
+        },
+        {
+          "ko": "앵글 밸브 급수 차단 후 잔여 수분 수건 흡수 처리",
+          "en": "Absorb residual water with a towel after shutting off the angle valve"
+        },
+        {
+          "ko": "무거운 대변기·양변기 운반 시 무릎을 굽혀 허리 부담 최소화, 2인 1조로 운반",
+          "en": "Use knees and a 2-person team to carry heavy toilets"
+        },
+        {
+          "ko": "설치 후 수평계로 정밀 수평 맞춤 (실리콘 코킹 마감)",
+          "en": "Level accurately with a spirit level after installation (finish with silicone caulking)"
+        }
+      ]
+    },
+    {
+      "id": "07-07",
+      "partId": "07",
+      "title_ko": "온수기/급탕 보일러 점검",
+      "title_en": "Water Heater/Boiler Inspection",
+      "summary_ko": "화상 위험, 가스 누출, 배기 환기",
+      "summary_en": "Burn risk, gas leak, exhaust ventilation",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "급탕 온수 60℃ 이상 고온 배관 점검 시 화상 방지 내열장갑 착용",
+          "en": "Wear heat-resistant gloves against burns when inspecting high-temp hot water pipes (≥60℃)"
+        },
+        {
+          "ko": "가스 온수기 배기통(연도)의 연결 상태 및 배기가스 실내 누출 여부 점검",
+          "en": "Check for disconnected gas heater exhaust flues and indoor exhaust gas leakage"
+        },
+        {
+          "ko": "온수 탱크 안전 릴리프 밸브 압력 배출 상태 작동 테스트",
+          "en": "Test operation of the hot water tank safety relief valve's pressure discharge"
+        },
+        {
+          "ko": "전기 온수기 전원선 과열 유무 및 접지선 체결 확인",
+          "en": "Check electric water heater power cords for overheating and ensure ground wire connection"
+        }
+      ]
+    },
+    {
+      "id": "07-08",
+      "partId": "07",
+      "title_ko": "오·폐수 처리설비 점검",
+      "title_en": "Wastewater Treatment Facility Inspection",
+      "summary_ko": "유해가스, 약품 취급, 생물학적 위험",
+      "summary_en": "Toxic gas, chemical handling, biological hazard",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "오폐수 폭기조/응집조 점검 시 추락 방지 안전 난간대 점검",
+          "en": "Check safety railings for fall prevention when inspecting wastewater aeration/coagulation tanks"
+        },
+        {
+          "ko": "응집제(PAC), 고분자 응집제 약품 취급 시 보안경 및 내화학 장갑 착용",
+          "en": "Wear goggles and chemical-resistant gloves when handling coagulants (PAC) and polymer chemicals"
+        },
+        {
+          "ko": "교반기 모터 회전체 방호망 체결 및 LOTO 점검",
+          "en": "Secure agitator motor rotating guards and verify LOTO"
+        },
+        {
+          "ko": "수중 모터 펌프 인출 시 양중 쇠사슬 고리 정격 하중 점검",
+          "en": "Check the rated load of lifting chain hooks when hoisting submersible motor pumps"
+        }
+      ]
+    },
+    {
+      "id": "08-01",
+      "partId": "08",
+      "title_ko": "승강기 고장 시 갇힘 구출",
+      "title_en": "Elevator Entrapment Rescue",
+      "summary_ko": "수동 개문, 침착 안내, 119 연계",
+      "summary_en": "Manual opening, calm guidance, 119 contact",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "1단계 : 인터폰으로 승객 안심 유도 (카 내부는 질식 위험 없음을 안내)",
+          "en": "Step 1 : Reassure passengers via intercom (explain that air inside is safe)"
+        },
+        {
+          "ko": "2단계 : 권상기 기계실 메인 전원 차단 후 카 위치 층 표지 수동 확인",
+          "en": "Step 2 : Shut off main power in machine room and check car floor indicator"
+        },
+        {
+          "ko": "3단계 : 수동 제동개방 레버로 착상 레벨 맞춘 후 비상키로 승강장 문 개방",
+          "en": "Step 3 : Level car using manual brake release, then open landing doors"
+        },
+        {
+          "ko": "4단계 : 문 개방 시 승강로 틈새 추락 위험 주의하며 승객 안전 구출",
+          "en": "Step 4 : Guide passengers safely out, preventing falls through hoistway gap"
+        }
+      ]
+    },
+    {
+      "id": "08-02",
+      "partId": "08",
+      "title_ko": "승강기 피트(지하) 점검",
+      "title_en": "Elevator Pit (Basement) Inspection",
+      "summary_ko": "추락, 끼임, 전원 차단, LOTO",
+      "summary_en": "Fall, pinch, power shutoff, LOTO",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "피트 진입 전 최하층 승강장 문 비상키 개문 후 피트 비상정지 스위치 즉시 작동",
+          "en": "Open lowest landing door with emergency key and immediately trigger pit STOP switch before entering"
+        },
+        {
+          "ko": "피트 사다리 안전 하강 및 피트 조명등 점등 확인",
+          "en": "Descend safely using the pit ladder and ensure pit lighting is on"
+        },
+        {
+          "ko": "카 하부 점검 중 카 오작동 하강 대비 안전 지주 세움",
+          "en": "Set up pit stop blocks to guard against accidental car descent during under-car inspection"
+        },
+        {
+          "ko": "피트 내부 바닥 배수 펌프 누수 및 오일 고임 청소",
+          "en": "Clean up accumulated oil and check floor drainage pumps for leaks inside the pit"
+        }
+      ]
+    },
+    {
+      "id": "08-03",
+      "partId": "08",
+      "title_ko": "승강기 기계실/제어반 점검",
+      "title_en": "Elevator Machine Room/Control Panel Check",
+      "summary_ko": "감전, 회전체, 환기, 출입 통제",
+      "summary_en": "Electric shock, rotating parts, ventilation, access control",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "기계실 전용 열쇠 관리 및 관계자 외 출입 엄격 통제",
+          "en": "Manage dedicated machine room keys and strictly restrict unauthorized access"
+        },
+        {
+          "ko": "권상기 쉬브 회전 휠 및 와이어로프 회전체 손 대기 금지",
+          "en": "Do not touch traction machine sheave wheels and moving wire ropes"
+        },
+        {
+          "ko": "제어반 내부 고전압 충전부 감전 주의 및 인버터 먼지 제거",
+          "en": "Beware of high-voltage live parts inside the control panel and remove inverter dust"
+        },
+        {
+          "ko": "기계실 실내 온도 40℃ 이하 유지용 환기팬/에어컨 가동",
+          "en": "Operate ventilation fans/AC to keep machine room temperature below 40℃"
+        }
+      ]
+    },
+    {
+      "id": "08-04",
+      "partId": "08",
+      "title_ko": "승강기 로프/브레이크 교체",
+      "title_en": "Elevator Rope/Brake Replacement",
+      "summary_ko": "전문 업체 필수, 추락 방지",
+      "summary_en": "Professional required, fall prevention",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "승강기 전문 유지관리 자격업체 전담 작업 (승강기 안전관리법 준수)",
+          "en": "Must be performed by certified elevator maintenance contractors (comply with Elevator Safety Act)"
+        },
+        {
+          "ko": "주 와이어로프 교체 시 카 안전장치 고정 및 클램프 체결",
+          "en": "Lock safety gears and secure clamps when replacing main wire ropes"
+        },
+        {
+          "ko": "브레이크 라이닝 마모 점검 및 제동력 권상 시험 이행",
+          "en": "Inspect brake lining wear and conduct traction braking force tests"
+        },
+        {
+          "ko": "작업 중 전 층 승강장 '점검 중 출입금지' 차단막 설치",
+          "en": "Install 'Inspection in Progress - No Entry' barricades at landing doors on all floors"
+        }
+      ]
+    },
+    {
+      "id": "08-05",
+      "partId": "08",
+      "title_ko": "에스컬레이터/무빙워크 점검",
+      "title_en": "Escalator/Moving Walkway Inspection",
+      "summary_ko": "끼임 위험, 비상정지, 체인 점검",
+      "summary_en": "Pinch risk, emergency stop, chain inspection",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "점검 시작 시 상/하부 진입로에 전용 출입 차단 안전 바리케이드 설치",
+          "en": "Install dedicated safety barricades at top/bottom entrances before starting inspection"
+        },
+        {
+          "ko": "스텝 데크 틈새 및 콤 플레이트 손상/이물질 끼임 점검",
+          "en": "Check step deck gaps and comb plates for damage/trapped debris"
+        },
+        {
+          "ko": "구동 체인 및 구동 모터 점검 시 비상정지 스위치 눌림 상태 점검",
+          "en": "Ensure emergency stop switch is depressed when inspecting drive chains and motors"
+        },
+        {
+          "ko": "핸드레일 유기적 속도 동기화 및 역행 방지 장치 검사",
+          "en": "Test handrail speed synchronization and anti-reversal devices"
+        }
+      ]
+    },
+    {
+      "id": "08-06",
+      "partId": "08",
+      "title_ko": "리프트/덤웨이터 점검",
+      "title_en": "Lift/Dumbwaiter Inspection",
+      "summary_ko": "협소 공간, 끼임, 과적 금지",
+      "summary_en": "Confined space, pinch, no overload",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "식당/화물용 덤웨이터 승강로 내부 머리/손 내밀기 절대 금지",
+          "en": "Strictly prohibit sticking head/hands inside restaurant/freight dumbwaiter hoistways"
+        },
+        {
+          "ko": "화물 리프트 정격 하중 초과 과적 운행 엄금",
+          "en": "Strictly prohibit operating freight lifts above rated load capacity"
+        },
+        {
+          "ko": "문 개방 시 도어 인터록(문 닫힘 안전스위치) 장치 점검",
+          "en": "Inspect door interlocks (door closure safety switches) that prevent operation when open"
+        },
+        {
+          "ko": "리프트 승강로 청소 시 LOTO 차단 후 작업",
+          "en": "Perform LOTO isolation before cleaning lift hoistways"
+        }
+      ]
+    },
+    {
+      "id": "09-01",
+      "partId": "09",
+      "title_ko": "유해 화학물질(세제) 취급",
+      "title_en": "Hazardous Chemicals (Detergent) Handling",
+      "summary_ko": "MSDS, 보안경, 마스크, 혼합 금지",
+      "summary_en": "MSDS, safety goggles, mask, no mixing",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "작업장 내 취급 세제별 물질안전보건자료(MSDS) 비치 및 교육 이행",
+          "en": "Provide Material Safety Data Sheets (MSDS) and training for detergents handled in the workplace"
+        },
+        {
+          "ko": "염소계 세제(락스)와 산성·암모니아계 세제 혼합 절대 금지 (유독가스 발생)",
+          "en": "Strictly avoid mixing acid cleaners with chlorine/ammonia cleaners (toxic gas generation!)"
+        },
+        {
+          "ko": "세제 희석 분무 시 눈 비산 방지용 보안경 및 고무장갑 필수 착용",
+          "en": "Must wear goggles and rubber gloves to prevent eye splashes when spraying diluted detergent"
+        },
+        {
+          "ko": "소분 용기 사용 시 물질명 및 경고 표지 스티커 필히 부착",
+          "en": "Must attach substance name and warning labels when using sub-divided containers"
+        }
+      ]
+    },
+    {
+      "id": "09-02",
+      "partId": "09",
+      "title_ko": "습윤 바닥 청소 (미끄러짐 방지)",
+      "title_en": "Wet Floor Cleaning (Slip Prevention)",
+      "summary_ko": "미끄럼 주의 표지, 안전화, 모핑",
+      "summary_en": "Slip warning sign, safety boots, mopping",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "바닥 물청소/모핑 작업 구역 앞뒤로 '미끄럼 주의' 삼각 표지판 배치",
+          "en": "Place 'Caution Wet Floor' tripods at both ends of the water cleaning/mopping area"
+        },
+        {
+          "ko": "미끄럼 방지 고무창 미화 전용 안전화 착용",
+          "en": "Wear dedicated cleaning safety boots with anti-slip rubber soles"
+        },
+        {
+          "ko": "세제 세척 후 잔여 수분을 고무밀대(바닥 스퀴지)로 완벽히 제거하여 즉시 건조",
+          "en": "Completely remove residual water with a squeegee after washing with detergent to dry immediately"
+        },
+        {
+          "ko": "보행자 통행량이 많은 로비/복도는 분할 구역 청소 실시",
+          "en": "Clean in divided sections for lobbies/corridors with heavy pedestrian traffic"
+        }
+      ]
+    },
+    {
+      "id": "09-03",
+      "partId": "09",
+      "title_ko": "유리 외벽 청소 (고소)",
+      "title_en": "Glass Exterior Cleaning (High Place)",
+      "summary_ko": "달비계 안전, 추락 방지, 2인 1조",
+      "summary_en": "Suspended scaffold safety, fall prevention, 2-person team",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "외벽 청소 달비계 로프 2중 결속 및 옥상 구명줄 독립 체결 준수",
+          "en": "Observe double-tying of suspended scaffold ropes and independent lifeline attachment on the roof"
+        },
+        {
+          "ko": "강풍(풍속 10m/s 이상) 및 우천 시 외벽 유리 청소 전면 중단",
+          "en": "Completely suspend exterior glass cleaning during high winds (≥10m/s) and rain"
+        },
+        {
+          "ko": "하부 스퀴지/세척 도구 낙하 방지용 손목 스트랩 고정",
+          "en": "Secure squeegees/cleaning tools with wrist straps to prevent dropping them below"
+        },
+        {
+          "ko": "옥상 상부 감시인 및 하부 통제 요원 2인 1조 배치",
+          "en": "Assign a 2-person team with a roof watchman and a ground control personnel"
+        }
+      ]
+    },
+    {
+      "id": "09-04",
+      "partId": "09",
+      "title_ko": "화장실 청소 (감염 예방)",
+      "title_en": "Restroom Cleaning (Infection Prevention)",
+      "summary_ko": "고무장갑, 환기, 감염성 폐기물",
+      "summary_en": "Rubber gloves, ventilation, infectious waste",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "변기/세면대 청소 시 개인 위생 고무장갑 및 마스크 착용",
+          "en": "Wear personal hygiene rubber gloves and masks when cleaning toilet bowls and washbasins"
+        },
+        {
+          "ko": "화장실 청소 중 환기 팬 상시 가동 및 문 개방 환기",
+          "en": "Run ventilation fans constantly and keep doors open during restroom cleaning"
+        },
+        {
+          "ko": "위생용품 수거함 및 폐기물 처리 시 찔림/베임 주의 및 소독 스프레이 분사",
+          "en": "Beware of cuts/punctures and spray disinfectant when handling sanitary bins and waste"
+        },
+        {
+          "ko": "청소 완료 후 손 씻기 및 청소 도구 정기 소독 건조",
+          "en": "Wash hands after cleaning and regularly disinfect and dry cleaning tools"
+        }
+      ]
+    },
+    {
+      "id": "09-05",
+      "partId": "09",
+      "title_ko": "폐기물 분리수거/반출",
+      "title_en": "Waste Segregation/Disposal",
+      "summary_ko": "찔림·베임 방지, 중량물 취급, 이동 동선 관리",
+      "summary_en": "Puncture/cut prevention, heavy materials handling, moving route management",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "폐기물 마대 수거 시 깨진 유리, 캔, 주사기 찔림 방지용 베임방지 장갑 착용",
+          "en": "Wear cut-resistant gloves against punctures from broken glass, cans, and needles when handling waste bags"
+        },
+        {
+          "ko": "대형 폐기물 마대(20kg 초과) 이동 시 2인 1조 또는 수레/대차 활용",
+          "en": "Use a 2-person team or carts/hand trucks when moving large waste sacks (over 20kg)"
+        },
+        {
+          "ko": "폐기물 수거 지점의 압축기/파쇄기 투입 시 손 말림/협착 유의",
+          "en": "Beware of hand pinching/entanglement when feeding compactors/shredders at waste collection points"
+        },
+        {
+          "ko": "운반 대차 미끄러짐 방지 스토퍼 확인 및 엘리베이터 동선 확보",
+          "en": "Check transport cart anti-slip stoppers and secure elevator paths"
+        }
+      ]
+    },
+    {
+      "id": "09-06",
+      "partId": "09",
+      "title_ko": "카펫/바닥 왁싱 작업",
+      "title_en": "Carpet/Floor Waxing Work",
+      "summary_ko": "유기용제, 미끄러짐, 환기",
+      "summary_en": "Solvents, slipping, ventilation",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "바닥 광택기 사용 시 전선 꼬임 및 장비 튕김(반동) 주의",
+          "en": "Beware of power cord entanglements and equipment kickback/recoil when operating floor polishers"
+        },
+        {
+          "ko": "왁스 박리제 도포 바닥 미끄럼 전도를 유의한 작업자 이동 주의",
+          "en": "Exercise high vigilance for slip-and-fall hazards when moving across wax-stripper coated floors"
+        },
+        {
+          "ko": "왁스 박리 화학 냄새 방출 대형 송풍기 가동 환기",
+          "en": "Operate large blowers to ventilate wax stripper chemical odors"
+        },
+        {
+          "ko": "작업 후 미끄럼 전도 위험 제거 확인 후 안내판 철거",
+          "en": "Remove warning signs only after confirming slip/fall risks are eliminated post-work"
+        }
+      ]
+    },
+    {
+      "id": "09-07",
+      "partId": "09",
+      "title_ko": "외부 청소/제설 작업",
+      "title_en": "Exterior Cleaning/Snow Removal",
+      "summary_ko": "동상 예방, 제설제 취급, 미끄러짐",
+      "summary_en": "Frostbite prevention, de-icer handling, slipping",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "겨울철 제설 작업 시 방한복, 방한장갑, 넥워머 착용으로 한랭질환 예방",
+          "en": "Wear winter clothing, gloves, and neck warmers to prevent cold-related illnesses during winter snow removal"
+        },
+        {
+          "ko": "염화칼슘/제설제 살포 시 보안경 및 장갑 착용",
+          "en": "Wear protective goggles and gloves when applying calcium chloride or snow de-icer"
+        },
+        {
+          "ko": "빙판길 제설 작업 시 아이젠 안전화 착용",
+          "en": "Wear crampon safety boots when clearing snow on icy roads"
+        },
+        {
+          "ko": "차도변 외부 청소 시 야간/새벽 형광 안전조끼 필수 착용",
+          "en": "Must wear fluorescent safety vests during night/dawn exterior cleaning along roadsides"
+        }
+      ]
+    },
+    {
+      "id": "09-08",
+      "partId": "09",
+      "title_ko": "해충 방제/소독 작업",
+      "title_en": "Pest Control/Disinfection Work",
+      "summary_ko": "살충제 독성, 방독마스크, 사전 고지",
+      "summary_en": "Insecticide toxicity, gas mask, advance notice",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "실내 ULV 연무/분무 소독 전 재실자 대피 및 사전 방송 공지",
+          "en": "Evacuate occupants and announce in advance via broadcast before indoor ULV fogging/spraying"
+        },
+        {
+          "ko": "방제 작업자 전신 방역복, 방독마스크, 보안경 완벽 착용",
+          "en": "Pest control workers must fully wear protective suits, gas masks, and safety goggles"
+        },
+        {
+          "ko": "소독 약품 비산에 의한 음식물·식기류 직접 접촉 차단 덮개 씌움",
+          "en": "Cover all food and tableware to prevent direct contact with dispersed disinfectant chemicals"
+        },
+        {
+          "ko": "소독 후 충분한 환기(최소 2시간) 완료 후 입실 조치",
+          "en": "Allow room entry only after completing sufficient ventilation (at least 2 hours) post-disinfection"
+        }
+      ]
+    },
+    {
+      "id": "10-01",
+      "partId": "10",
+      "title_ko": "수목 전정/벌목 작업",
+      "title_en": "Tree Trimming/Logging Work",
+      "summary_ko": "전기톱 안전, 고소작업차(바스켓), 가지 낙하 방지",
+      "summary_en": "Chainsaw safety, aerial lift bucket, branch fall prevention",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "체인톱(동력절단기) 사용 시 방진/안전모, 귀마개, 체인톱 전용 방호 바지 착용",
+          "en": "Wear dust mask/hard hat, earplugs, and chainsaw protective pants when using chainsaws"
+        },
+        {
+          "ko": "고목 수목 전정 시 고소작업차(바스켓) 탑승 및 전체식 안전대(안전벨트) 난간 체결",
+          "en": "Operate from aerial lift bucket for tall tree pruning and clip harness lanyard to guardrail"
+        },
+        {
+          "ko": "전정 가지 낙하 구역 하부 통제선 설치 및 신호수 배치",
+          "en": "Set up control lines below the falling branch zone and assign a signalman"
+        },
+        {
+          "ko": "체인톱 시동 전 반동 방지 브레이크 테스트",
+          "en": "Test the anti-kickback brake before starting the chainsaw"
+        }
+      ]
+    },
+    {
+      "id": "10-02",
+      "partId": "10",
+      "title_ko": "예초기/잔디 관리",
+      "title_en": "Brush Cutter/Lawn Maintenance",
+      "summary_ko": "비산 돌·파편, 보안경, 진동 장해",
+      "summary_en": "Flying stones/debris, goggles, vibration syndrome",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "예초기 작업 시 비산 돌/파편 차단용 안면보호구(보안면) 및 안전화 착용",
+          "en": "Wear face shield (protective visor) and safety boots to deflect flying stones/debris during brush cutting"
+        },
+        {
+          "ko": "예초기 날 안전 덮개 필수 장착 및 무릎 보호대 착용",
+          "en": "Must install the cutter blade safety guard and wear knee pads"
+        },
+        {
+          "ko": "작업 반경 15m 이내 타 작업자 및 보행자 접근 엄격 통제",
+          "en": "Strictly control access of other workers and pedestrians within a 15m radius"
+        },
+        {
+          "ko": "예초기 진동 장해 예방을 위한 50분 작업 후 10분 휴식 준수",
+          "en": "Observe 10 minutes of rest after 50 minutes of work to prevent vibration syndrome"
+        }
+      ]
+    },
+    {
+      "id": "10-03",
+      "partId": "10",
+      "title_ko": "제초제/농약 살포",
+      "title_en": "Herbicide/Pesticide Spraying",
+      "summary_ko": "방독마스크, 피부 보호, 사전 고지",
+      "summary_en": "Gas mask, skin protection, advance notice",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "농약 희석 및 제초제 살포 시 방독마스크, 불침투성 방제복, 고무장갑 착용",
+          "en": "Wear gas masks, impermeable suits, and rubber gloves when diluting/spraying pesticides"
+        },
+        {
+          "ko": "바람을 등지고 살포하여 농약 미세 입자가 작업자 쪽으로 날아오지 않게 조치",
+          "en": "Spray with your back to the wind so fine particles do not blow toward you"
+        },
+        {
+          "ko": "조경 구역 농약 살포 사실 안내 표지판(경고문) 사전 게시",
+          "en": "Post warning signs in advance about pesticide spraying in the landscaping area"
+        },
+        {
+          "ko": "살포 완료 후 즉시 샤워 및 작업복 별도 세탁",
+          "en": "Shower immediately after spraying and wash work clothes separately"
+        }
+      ]
+    },
+    {
+      "id": "10-04",
+      "partId": "10",
+      "title_ko": "관수설비 점검/동파 방지",
+      "title_en": "Irrigation Inspection/Freeze Protection",
+      "summary_ko": "겨울철 배관 보온, 밸브 점검",
+      "summary_en": "Winter pipe insulation, valve check",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "옥외 스프링클러 및 관수 배관 동절기 도래 전 퇴수(드레인) 처리",
+          "en": "Complete water drainage (drain) of outdoor sprinklers and irrigation pipes before winter sets in"
+        },
+        {
+          "ko": "지상 노출 관수 밸브 및 수전 보온재(아티론) 밀봉 래핑",
+          "en": "Seal and wrap exposed above-ground irrigation valves and faucets with insulation"
+        },
+        {
+          "ko": "자동 관수 타이머 제어반 전원부 습기 방지 점검",
+          "en": "Check automatic irrigation timer control panels for moisture prevention in power units"
+        },
+        {
+          "ko": "관수 호스 이동 시 보행자 걸림 및 미끄러짐 방지",
+          "en": "Clear pathways to prevent pedestrians from tripping/slipping over irrigation hoses"
+        }
+      ]
+    },
+    {
+      "id": "10-05",
+      "partId": "10",
+      "title_ko": "외부 포장/보도 보수",
+      "title_en": "Exterior Pavement/Sidewalk Repair",
+      "summary_ko": "절단기, 중장비, 분진, 교통 통제",
+      "summary_en": "Cutter, heavy equipment, dust, traffic control",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "보행로 흙/보도블럭 단차 보수 시 절단기 사용 보안경/마스크 착용",
+          "en": "Wear goggles/masks when using cutters to repair soil/block gaps on sidewalks"
+        },
+        {
+          "ko": "아스콘/콘크리트 소형 롤러 및 굴착기 등 중장비 작업 시 신호수 배치",
+          "en": "Deploy dedicated signalmen when operating heavy equipment including small rollers and excavators"
+        },
+        {
+          "ko": "보행자 통행 우회 안전 통로 및 라바콘 라인 설치",
+          "en": "Set up pedestrian detour safety paths and traffic cone lines"
+        },
+        {
+          "ko": "자재 적재 시 보행자 시야 야간 유도등 점등",
+          "en": "Turn on night guidance lights for pedestrian visibility when storing materials"
+        }
+      ]
+    },
+    {
+      "id": "11-01",
+      "partId": "11",
+      "title_ko": "주차장 도장(라인 작업)",
+      "title_en": "Parking Lot Painting (Line Work)",
+      "summary_ko": "유기용제, 환기, 차량 통제",
+      "summary_en": "Solvents, ventilation, traffic control",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "지하주차장 상온형/융착형 라인 마킹 작업 시 주차장 강제 송풍 환기",
+          "en": "Force ventilate the parking lot with blowers during cold/hot melt line marking"
+        },
+        {
+          "ko": "작업 구간 차량 진입 차단 라바콘 및 야간 점멸(발광) 유도등 배치",
+          "en": "Deploy traffic cones and flashing night warning beacons to block vehicle entry into work zones"
+        },
+        {
+          "ko": "라인 융착 가열기(LP가스) 사용 시 화기 주의 및 소화기 비치",
+          "en": "Beware of open flames and keep extinguishers nearby when using line melting heaters (LP gas)"
+        },
+        {
+          "ko": "유기용제 냄새 방지 방독마스크 및 형광 안전조끼 착용",
+          "en": "Wear gas masks to prevent solvent inhalation and fluorescent safety vests"
+        }
+      ]
+    },
+    {
+      "id": "11-02",
+      "partId": "11",
+      "title_ko": "주차차단기/정산기 점검",
+      "title_en": "Parking Barrier/Pay Station Inspection",
+      "summary_ko": "끼임 주의, 전기 접촉, 비상 개방",
+      "summary_en": "Pinch warning, electrical contact, emergency open",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "차단기 바 수리 점검 시 제어 전원 OFF 후 수동 고정",
+          "en": "Turn OFF control power and manually secure the barrier bar during repair/inspection"
+        },
+        {
+          "ko": "차단기 바 하부 작업 중 차량 진입 방지 차단용 바리케이드 설치",
+          "en": "Install barricades to prevent vehicle entry while working under the barrier bar"
+        },
+        {
+          "ko": "무인 정산기 내부 고전압 전원부 절연 보호 조치",
+          "en": "Implement insulation protection on high-voltage power units inside automated pay stations"
+        },
+        {
+          "ko": "화재 수신기 연동 비상 차단기 자동 열림 스위치 정상 작동 시험",
+          "en": "Test the auto-open switch linked to the fire receiver for emergency barrier opening"
+        }
+      ]
+    },
+    {
+      "id": "11-03",
+      "partId": "11",
+      "title_ko": "지하주차장 환기팬 점검",
+      "title_en": "Basement Parking Vent Fan Inspection",
+      "summary_ko": "CO 농도 관리, 고소, 회전체",
+      "summary_en": "CO level management, high place, rotating parts",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "지하주차장 천장 덕트 인라인팬/제트팬 점검 시 고소작업대 사용 및 안전대 착용",
+          "en": "Use mobile aerial work platform and fasten safety harness when inspecting ceiling inline/jet fans"
+        },
+        {
+          "ko": "환기팬 정지 확인 및 LOTO 체결 후 벨트 및 임펠러 상태 점검",
+          "en": "Confirm fan stop, apply LOTO, and then inspect belt and impeller conditions"
+        },
+        {
+          "ko": "일산화탄소(CO) 농도 감지기 연동 자동 팬 기동 테스트",
+          "en": "Test automatic fan startup linked to Carbon Monoxide (CO) detectors"
+        },
+        {
+          "ko": "팬 작동 시 소음/진동 이상 유무 확인 및 방호망 세척",
+          "en": "Check for abnormal noise/vibration during fan operation and clean safety guards"
+        }
+      ]
+    },
+    {
+      "id": "11-04",
+      "partId": "11",
+      "title_ko": "주차장 배수펌프/집수정 점검",
+      "title_en": "Parking Sump Pump/Pit Inspection",
+      "summary_ko": "밀폐공간 준용, 감전 주의",
+      "summary_en": "Confined space rules, electric shock",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "지하 집수정 내부 진입 점검 시 밀폐공간 유해가스(H2S, CO) 측정 및 강제 환기",
+          "en": "Measure toxic gases (H2S, CO) and force ventilate before entering basement sump pits"
+        },
+        {
+          "ko": "집수정 수위 조작 플로트센서 점검 시 누전 주의",
+          "en": "Beware of electrical leakage hazards when inspecting sump float level sensors"
+        },
+        {
+          "ko": "배수 펌프 정격 가동 시 펌프 각 3상 전류 불균형 점검",
+          "en": "Check for 3-phase current imbalance during rated drainage pump operation"
+        },
+        {
+          "ko": "호우 대비 비상 예비 수중 펌프 수동 가동 테스트",
+          "en": "Conduct manual trial operation of emergency backup submersible pumps in preparation for heavy rainfall"
+        }
+      ]
+    },
+    {
+      "id": "11-05",
+      "partId": "11",
+      "title_ko": "기계식 주차장 안전 관리",
+      "title_en": "Mechanical Parking Lot Safety",
+      "summary_ko": "끼임/협착 사고 방지, LOTO, 출입",
+      "summary_en": "Pinch/crush prevention, LOTO, access",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "기계식 주차장 내부 수리 진입 전 메인 전원 LOTO 완전 잠금!",
+          "en": "Completely lock out main power (LOTO) before entering mechanical parking for repairs!"
+        },
+        {
+          "ko": "주차 격자 팔레트 구동 체인 및 리프트 구동부 출입 시 안전 지주대 설치",
+          "en": "Install mechanical safety support props before entering parking pallet drive chains and lift mechanisms"
+        },
+        {
+          "ko": "운전자 부재 확인 및 외부 조작반 '점검 중 운전금지' 키 수거 소지",
+          "en": "Confirm driver absence and remove/carry the 'Do Not Operate' key from the external control panel"
+        },
+        {
+          "ko": "운반기 와이어로프 결손 및 루프 감지 센서 검사",
+          "en": "Inspect transporter wire ropes for defects and check loop detection sensors"
+        }
+      ]
+    },
+    {
+      "id": "12-01",
+      "partId": "12",
+      "title_ko": "CCTV 점검/교체",
+      "title_en": "CCTV Inspection/Replacement",
+      "summary_ko": "스카이차(고소작업차), 전원 차단, 하부 안전 통제",
+      "summary_en": "Aerial lift truck, power cutoff, ground safety control",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "옥외 폴대 작업 시 스카이차 아웃트리거 완전 전개 및 지상 조종사(유도원) 배치",
+          "en": "Fully extend sky truck outriggers and station ground operator/guide for pole CCTV work"
+        },
+        {
+          "ko": "PoE 전원 단자 단락 방지 및 전원 차단 후 작업진행",
+          "en": "Prevent short circuits on PoE terminals and cut off power before proceeding with work"
+        },
+        {
+          "ko": "카메라 하우징 방수 씰링 및 렌즈 세척 시 보안경 착용",
+          "en": "Wear goggles when waterproof-sealing camera housings and cleaning lenses"
+        },
+        {
+          "ko": "영상녹화기(NVR) 채널의 녹화 상태를 확인 후 정확한 각도 조정 진행",
+          "en": "Verify recording status on NVR channels before making precise camera angle adjustments"
+        }
+      ]
+    },
+    {
+      "id": "12-02",
+      "partId": "12",
+      "title_ko": "출입통제시스템 점검",
+      "title_en": "Access Control System Inspection",
+      "summary_ko": "비상 시 해제 절차, 전기 접촉",
+      "summary_en": "Emergency release procedure, electrical contact",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "스피드게이트/바이오 인식 도어락 전원 데드볼트 점검",
+          "en": "Inspect power deadbolts of speed gates/biometric door locks"
+        },
+        {
+          "ko": "화재 인터록 신호 시 전 출입문 자동 개방 연동 시험",
+          "en": "Conduct interlock testing to ensure automatic release of all access doors upon fire alarm signals"
+        },
+        {
+          "ko": "비상 탈출용 락 해제 버튼 물리 파손 점검",
+          "en": "Check emergency escape lock release buttons (break glass) for physical damage"
+        },
+        {
+          "ko": "도어 마그네틱 락 절연 전압 및 과열 점검",
+          "en": "Inspect door magnetic locks for insulation voltage and overheating"
+        }
+      ]
+    },
+    {
+      "id": "12-03",
+      "partId": "12",
+      "title_ko": "경비 순찰 안전 수칙",
+      "title_en": "Security Patrol Safety Rules",
+      "summary_ko": "야간 순찰 위험, 비상 연락, 2인 순찰",
+      "summary_en": "Night patrol risks, emergency contact, 2-person patrol",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "야간 순찰 시 랜턴, 호루라기, 삼단봉 등 호신 및 조명 장구 필수 휴대",
+          "en": "Must carry self-defense and lighting gear like flashlights, whistles, and batons during night patrols"
+        },
+        {
+          "ko": "취약 구역(외곽, 지하 피트, 옥상) 순찰 시 2인 1조 또는 정기 무전 보고",
+          "en": "Patrol vulnerable areas (exterior, basement pits, roofs) in pairs or report regularly via radio"
+        },
+        {
+          "ko": "이상 점유자 또는 흉기 소지자 발견 시 직접 격투 금지, 112 즉시 신고 후 대피",
+          "en": "Do not fight suspicious or armed intruders directly; call 112 immediately and evacuate"
+        },
+        {
+          "ko": "순찰 로봇/NFC 순찰 태그 찍을 때 미끄럼 전도 유의",
+          "en": "Beware of slipping/falling when tagging NFC patrol checkpoints or interacting with patrol robots"
+        }
+      ]
+    },
+    {
+      "id": "12-04",
+      "partId": "12",
+      "title_ko": "비상벨/인터콤 점검",
+      "title_en": "Emergency Bell/Intercom Inspection",
+      "summary_ko": "전원 확인, 연동 시험, 위치 표시",
+      "summary_en": "Power check, linkage test, location marking",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "화장실/주차장 여자 안심 비상벨 음성 통화 및 방범 상황실 신호 수신 확인",
+          "en": "Verify voice calls and signal reception at the security control room for women's safety bells in restrooms/parking lots"
+        },
+        {
+          "ko": "비상벨 누름 버튼 위치 안내 야광 표지판 상태 확인",
+          "en": "Check the condition of luminous signs indicating the location of emergency bell push buttons"
+        },
+        {
+          "ko": "인터콤 배선 단선 유무 및 스피커/마이크 음량 테스트",
+          "en": "Check for broken intercom wiring and test speaker/mic volume"
+        },
+        {
+          "ko": "예비 축전지 전원 자동 전환 시험",
+          "en": "Test automatic switching to backup battery power"
+        }
+      ]
+    },
+    {
+      "id": "12-05",
+      "partId": "12",
+      "title_ko": "X-ray/금속탐지기 점검",
+      "title_en": "X-ray/Metal Detector Inspection",
+      "summary_ko": "방사선 안전, 장비 취급, 전원 관리",
+      "summary_en": "Radiation safety, equipment handling, power management",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "검색용 X-ray 장비 방사선 누설 정기 측정 이행 (납 커튼 손상 점검)",
+          "en": "Conduct regular radiation leak measurements on X-ray scanners (check lead curtain damage)"
+        },
+        {
+          "ko": "방사선 피폭 방지를 위해 X-ray 검색대 작동 중 내부 손 넣기 절대 금지",
+          "en": "Strictly prohibit putting hands inside the scanner (beware of radiation exposure)"
+        },
+        {
+          "ko": "문형 금속탐지기 센서 감도 검교정 점검",
+          "en": "Check and calibrate sensor sensitivity of walk-through metal detectors"
+        },
+        {
+          "ko": "보안 검색대 전원 안정기 축전지 전압 확인",
+          "en": "Check the battery voltage of the security scanner's power stabilizer"
+        }
+      ]
+    },
+    {
+      "id": "13-01",
+      "partId": "13",
+      "title_ko": "통신실(MDF/IDF) 점검",
+      "title_en": "Comms Room (MDF/IDF) Inspection",
+      "summary_ko": "감전 주의, 정전기 방지, 케이블 정리",
+      "summary_en": "Electric shock warning, anti-static, cable management",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "MDF 패치 패널 작업 전 제전 장갑 및 제전 밴드 착용",
+          "en": "Wear anti-static gloves and ESD wrist straps before working on MDF patch panels"
+        },
+        {
+          "ko": "통신 랙 내부 전원 분배기(PDU) 과부하 및 멀티탭 누전 점검",
+          "en": "Check for Power Distribution Unit (PDU) overloads and power strip leaks inside comms racks"
+        },
+        {
+          "ko": "광케이블 단면 작업 시 광섬유 파편 손 찔림 주의 및 전용 수거함 폐기",
+          "en": "Beware of fiber splinters when working with optical cables and dispose in dedicated bins"
+        },
+        {
+          "ko": "항온항습기 24시간 가동 온도(20~22℃), 습도(40~50%) 유지 확인",
+          "en": "Verify 24/7 thermo-hygrostat operation maintaining temp (20-22℃) and humidity (40-50%)"
+        }
+      ]
+    },
+    {
+      "id": "13-02",
+      "partId": "13",
+      "title_ko": "전산실/서버룸 장비 점검",
+      "title_en": "IT/Server Room Equipment Check",
+      "summary_ko": "항온항습기, UPS, 이중바닥, 정전기",
+      "summary_en": "Thermo-hygrostat, UPS, raised floor, static",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "서버룸 액세스 플로어(이중바닥) 보수 시 바닥 흡착기 사용 및 보강 지주 확인",
+          "en": "Use suction lifters and check support pedestals when repairing server room access floors"
+        },
+        {
+          "ko": "가스 소화설비(FM-200 / IG-541) 오방출 차단핀 점검",
+          "en": "Inspect safety pins preventing accidental discharge of gas extinguishing systems (FM-200/IG-541)"
+        },
+        {
+          "ko": "서버 전원 이중화(PSU) 상태 및 랙 전원 케이블 결속 정리",
+          "en": "Check server redundant power supply (PSU) status and organize rack power cables"
+        },
+        {
+          "ko": "전산실 내부 인화성 물질 적재 절대 금지",
+          "en": "Strictly prohibit storing flammable materials inside the IT room"
+        }
+      ]
+    },
+    {
+      "id": "13-03",
+      "partId": "13",
+      "title_ko": "네트워크 케이블링 작업",
+      "title_en": "Network Cabling Work",
+      "summary_ko": "천장 내 고소, 케이블 트레이, 분진",
+      "summary_en": "Ceiling high place, cable tray, dust",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "천장 텍스 내부 UTP 케이블 포설 시 2인 1조 인입선(풀링 와이어) 활용",
+          "en": "Use a 2-person team for fish tape pulling when routing UTP cables above ceiling tiles"
+        },
+        {
+          "ko": "천장 내부 작업 시 방진마스크 및 천장 엠바(M-bar) 밟음(붕괴)·발 디딤 미끄러짐 유의",
+          "en": "Wear dust masks and beware of stepping on/slipping on M-bars (collapse risk) above ceilings"
+        },
+        {
+          "ko": "Cable Stripper 칼날 손가락 베임 주의",
+          "en": "Beware of cutting fingers on cable stripper blades"
+        },
+        {
+          "ko": "케이블 성단 후 절단된 피복 및 잔여 배선 자재 즉시 정리정돈",
+          "en": "Immediately clean up wire scraps after cable termination"
+        }
+      ]
+    },
+    {
+      "id": "13-04",
+      "partId": "13",
+      "title_ko": "관내방송(PA) 설비 점검",
+      "title_en": "PA (Public Address) System Check",
+      "summary_ko": "스피커 설치(고소), 앰프 감전 주의",
+      "summary_en": "Speaker installation (high), amp shock warning",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "방송 앰프 출력 단자(High Impedance 100V) 작업 시 전원 차단 후 작업",
+          "en": "Shut off power before working on broadcast amp output terminals (High Impedance 100V)"
+        },
+        {
+          "ko": "천장 매립형 스피커 교체시 A형 사다리 아웃트리거 사용 및 전체식 안전대(안전벨트) 착용",
+          "en": "Deploy A-frame ladder with outriggers and wear full-body harness when replacing ceiling speakers"
+        },
+        {
+          "ko": "비상 방송 설비 화재 수신기 연동 강제 전파 작동 시험",
+          "en": "Test forced emergency broadcast transmission linked to the fire receiver"
+        },
+        {
+          "ko": "잡음 발생 회로 차단기 개별 점검",
+          "en": "Individually check breakers for circuits causing noise interference"
+        }
+      ]
+    },
+    {
+      "id": "13-05",
+      "partId": "13",
+      "title_ko": "자동제어(BAS) 센서/제어기 점검",
+      "title_en": "Auto Control (BAS) Sensor/Controller Check",
+      "summary_ko": "DDC 전원, 센서 교체, 소프트웨어",
+      "summary_en": "DDC power, sensor replacement, software",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "DDC(디지털 제어기) 패널 내부 AC 24V/DC 24V 신호 전원 쇼트 주의",
+          "en": "Beware of AC 24V/DC 24V signal power shorts inside DDC (Direct Digital Control) panels"
+        },
+        {
+          "ko": "온습도, 차압, 유량 센서 검교정(Calibration) 정기 이행",
+          "en": "Conduct regular calibration of temperature, humidity, differential pressure, and flow sensors"
+        },
+        {
+          "ko": "자동 제어 밸브(전동 밸브) 엑추에이터 수동 개폐 레버 조작 점검",
+          "en": "Check manual open/close lever operation on automatic control valve (motorized) actuators"
+        },
+        {
+          "ko": "중앙 관제 HMI 화면 통신 이상 모니터링",
+          "en": "Monitor for communication errors on the central control HMI screens"
+        }
+      ]
+    },
+    {
+      "id": "14-01",
+      "partId": "14",
+      "title_ko": "심정지 발생 → CPR/AED",
+      "title_en": "Cardiac Arrest → CPR/AED",
+      "summary_ko": "골든타임 4분, 가슴압박 30:2, AED 사용",
+      "summary_en": "Golden time 4 mins, chest compression 30:2, AED use",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "1단계 : 어깨 두드려 의식 확인 → 119 신고 및 AED(심장충격기) 요청",
+          "en": "Step 1 : Check response → Call 119 & request an AED"
+        },
+        {
+          "ko": "2단계 : 가슴 중앙 분당 100~120회, 5cm 깊이로 강하고 빠르게 압박",
+          "en": "Step 2 : Compress chest center 100-120/min, 5cm deep"
+        },
+        {
+          "ko": "3단계 : 가슴압박 30회 : 인공호흡 2회 교대 (미숙 시 가슴압박만 지속)",
+          "en": "Step 3 : 30 compressions : 2 breaths (or compressions only)"
+        },
+        {
+          "ko": "4단계 : AED 패드 부착(우측 쇄골/좌측 옆구리) → 음성 지시 시 이격 후 충격",
+          "en": "Step 4 : Attach pads (right clavicle/left flank) → Clear & shock"
+        }
+      ]
+    },
+    {
+      "id": "14-02",
+      "partId": "14",
+      "title_ko": "감전 사고 발생 시",
+      "title_en": "In Case of Electric Shock",
+      "summary_ko": "전원 차단 → 절연물로 분리 → CPR",
+      "summary_en": "Power off → separate with insulator → CPR",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "1단계 : 메인 차단기 즉시 차단 (불가 시 절연봉·건조한 플라스틱 막대로 환자 분리)",
+          "en": "Step 1 : Instantly shut main breaker (use insulated stick or dry plastic rod if inaccessible)"
+        },
+        {
+          "ko": "2단계 : 환자를 안전한 장소로 이동 후 119 신고",
+          "en": "Step 2 : Move patient to a safe place and call 119"
+        },
+        {
+          "ko": "3단계 : 환자 의식, 호흡, 맥박 확인 후 심정지 시 즉시 CPR 실시",
+          "en": "Step 3 : Check consciousness, breathing, pulse, and perform CPR immediately if in cardiac arrest"
+        },
+        {
+          "ko": "4단계 : 감전 화상 부위 깨끗한 거즈로 덮고 쇼크 대비 체온 유지",
+          "en": "Step 4 : Cover electrical burn areas with clean gauze and maintain body temp against shock"
+        }
+      ]
+    },
+    {
+      "id": "14-03",
+      "partId": "14",
+      "title_ko": "밀폐공간 질식 사고 시",
+      "title_en": "Confined Space Asphyxiation",
+      "summary_ko": "절대 무방비 진입 금지, 구조대 요청",
+      "summary_en": "Strictly no unprotected entry, request rescue",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "1단계 : 동료 재해자 발견 시 무방비로 내부 진입 절대 금지! (2차 질식 사고 사망 1위)",
+          "en": "Step 1 : Strictly prohibit unprotected entry when discovering a fallen coworker! (Top cause of secondary asphyxiation deaths)"
+        },
+        {
+          "ko": "2단계 : 즉시 119 구조대 및 현장 관리자 비상 연락",
+          "en": "Step 2 : Immediately contact 119 rescue and site managers"
+        },
+        {
+          "ko": "3단계 : 외부 송풍기 최대로 가동하여 밀폐 공간 내부 강제 환기 투입",
+          "en": "Step 3 : Turn external blowers to max to force ventilation into the confined space"
+        },
+        {
+          "ko": "4단계 : 공기호흡기(SCBA) 완벽 착용자에 한해 구명줄 체결 후 진입 구조",
+          "en": "Step 4 : Only those fully wearing Self-Contained Breathing Apparatus (SCBA) may enter for rescue with a lifeline attached"
+        }
+      ]
+    },
+    {
+      "id": "14-04",
+      "partId": "14",
+      "title_ko": "추락 사고 발생 시",
+      "title_en": "In Case of Fall Accident",
+      "summary_ko": "2차 추락 방지, 경추 고정, 119",
+      "summary_en": "Prevent secondary fall, fix c-spine, 119",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "1단계 : 환자 함부로 일으키거나 이동 절대 금지! (척추/경추 손상 가중 위험)",
+          "en": "Step 1 : Strictly prohibit moving or lifting the patient! (Risk of aggravating spinal/cervical injury)"
+        },
+        {
+          "ko": "2단계 : 현장 주변 추가 낙하물 방지 통제선 설치 및 119 즉시 신고",
+          "en": "Step 2 : Set up control lines around the scene to prevent further falling objects and call 119 immediately"
+        },
+        {
+          "ko": "3단계 : 환자 의식 및 출혈 부위 확인, 출혈 시 깨끗한 천으로 직접 압박 지혈",
+          "en": "Step 3 : Check consciousness and bleeding; apply direct pressure with a clean cloth if bleeding"
+        },
+        {
+          "ko": "4단계 : 구조대 도착 시까지 환자 체온 유지 및 안심 대화 유도",
+          "en": "Step 4 : Maintain patient's body temp and reassure through conversation until rescue arrives"
+        }
+      ]
+    },
+    {
+      "id": "14-05",
+      "partId": "14",
+      "title_ko": "기계 협착/절단 사고 시",
+      "title_en": "Machine Crush/Amputation Accident",
+      "summary_ko": "즉시 정지, 절단 부위 보존, 지혈",
+      "summary_en": "Stop immediately, preserve amputated part, stop bleeding",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "1단계 : 기계 비상정지(E-Stop) 버튼 즉시 누르고 주전원 차단",
+          "en": "Step 1 : Press E-Stop immediately and cut off main power"
+        },
+        {
+          "ko": "2단계 : 119 신고 후 환부 심장보다 높게 올리고 압박 붕대 지혈",
+          "en": "Step 2 : Call 119, elevate injured limb above heart & apply pressure bandage"
+        },
+        {
+          "ko": "3단계 : 절단편 보존 : 거즈 싸서 비닐 밀봉 후 얼음물 냉장 보관 (얼음 직접 접촉 금지)",
+          "en": "Step 3 : Severed part : Wrap in gauze, seal in bag, chill in ice water (no direct ice)"
+        },
+        {
+          "ko": "4단계 : 재접합 미세수술 가능 전문 병원으로 즉시 이송",
+          "en": "Step 4 : Transport immediately to replantation microsurgery hospital"
+        }
+      ]
+    },
+    {
+      "id": "14-06",
+      "partId": "14",
+      "title_ko": "화상(열상/화학적) 발생 시",
+      "title_en": "In Case of Burns (Thermal/Chemical)",
+      "summary_ko": "흐르는 물 20분, 수포 터뜨리지 말 것",
+      "summary_en": "Running water 20 mins, do not pop blisters",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "1단계 : 흐르는 시원한 물(15~25℃)에 20분 이상 열기 및 잔류물 세척",
+          "en": "Step 1 : Cool with running water (15-25℃) for 20+ mins to wash off heat & chemicals"
+        },
+        {
+          "ko": "2단계 : 물집(수포) 파열 절대 금지 (2차 감염 예방)",
+          "en": "Step 2 : Never pop blisters as it causes severe infection"
+        },
+        {
+          "ko": "3단계 : 환부 부착 의류는 억지 탈의 금지 및 환부 주변 가위 절개",
+          "en": "Step 3 : Do not peel stuck clothes; cut carefully around the affected area"
+        },
+        {
+          "ko": "4단계 : 연고·된장 등 민간요법 절대 금지, 멸균 거즈 덮고 즉시 병원 이송",
+          "en": "Step 4 : No ointments or folk remedies; cover with sterile gauze and transport"
+        }
+      ]
+    },
+    {
+      "id": "14-07",
+      "partId": "14",
+      "title_ko": "골절/염좌 발생 시",
+      "title_en": "In Case of Fracture/Sprain",
+      "summary_ko": "RICE 처치, 부목 고정, 이동 금지",
+      "summary_en": "RICE protocol, splinting, do not move",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "RICE 응급처치 : 안정(Rest), 냉찜질(Ice), 압박(Compression), 올림(Elevation)",
+          "en": "RICE Protocol : Rest, Ice, Compression, Elevation"
+        },
+        {
+          "ko": "부러진 뼈를 무리하게 맞추려 하지 말고 변형된 상태 그대로 유지",
+          "en": "Do not try to forcefully realign broken bones; keep them in the deformed state"
+        },
+        {
+          "ko": "부목(나무판/상자/신문지)을 이용해 관절 위아래까지 견고히 고정",
+          "en": "Firmly secure using splints (wooden board/box/newspaper) extending past the joints above and below"
+        },
+        {
+          "ko": "통증 및 부종 완화를 위해 거즈 위 얼음팩(냉찜질) 적용으로 부종 완화",
+          "en": "Apply an ice pack over gauze to relieve pain and swelling"
+        }
+      ]
+    },
+    {
+      "id": "14-08",
+      "partId": "14",
+      "title_ko": "화재 발생 시 대피 절차",
+      "title_en": "Fire Evacuation Procedure",
+      "summary_ko": "초기 소화 → 경보 → 대피 → 119",
+      "summary_en": "Initial extinguishing → alarm → evacuate → 119",
+      "risk": "Critical",
+      "rules": [
+        {
+          "ko": "1단계 : 화재 발견 즉시 '불이야!' 전파 및 발신기 비상벨 타격 및 전파",
+          "en": "Step 1 : Shout 'Fire!' immediately and trigger manual fire alarm call point"
+        },
+        {
+          "ko": "2단계 : 초기 소화 가능 시 소화기/옥내소화전 진압 (천장 도달 시 즉시 대피)",
+          "en": "Step 2 : Suppress with extinguisher/hydrant (evacuate if fire hits ceiling)"
+        },
+        {
+          "ko": "3단계 : 젖은 수건으로 호흡기 보호, 낮은 자세로 계단 대피 (엘리베이터 금지)",
+          "en": "Step 3 : Cover mouth with wet cloth, stay low, use stairs (NO ELEVATORS)"
+        },
+        {
+          "ko": "4단계 : 방화문 닫아 산소 차단 후 건물 밖 안전지대 집결 및 인원 점검",
+          "en": "Step 4 : Close fire doors to block oxygen; assemble outside & check headcount"
+        }
+      ]
+    },
+    {
+      "id": "14-09",
+      "partId": "14",
+      "title_ko": "지진 발생 시 대피 절차",
+      "title_en": "Earthquake Evacuation Procedure",
+      "summary_ko": "책상 밑 대피 → 가스 차단 → 옥외",
+      "summary_en": "Take cover under desk → shut off gas → go outdoors",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "1단계 : 진동 시작 시 튼튼한 탁자 아래 들어가 다리 잡고 머리 보호",
+          "en": "Step 1 : Drop under sturdy table, hold legs firmly, and protect head"
+        },
+        {
+          "ko": "2단계 : 진동 멈춘 즉시 가스 밸브 잠금 및 메인 차단기 내려 화재 방지",
+          "en": "Step 2 : Shut off gas valves & main breakers immediately to prevent fire"
+        },
+        {
+          "ko": "3단계 : 출입문 열어 탈출로 확보 후 계단 통해 건물 밖 대피 (승강기 금지)",
+          "en": "Step 3 : Open doors to secure exit; evacuate via stairs (no elevators)"
+        },
+        {
+          "ko": "4단계 : 낙하물 위험 없는 넓은 운동장/광장 등 야외 안전지대 대피",
+          "en": "Step 4 : Evacuate to open field/plaza away from falling glass & debris"
+        }
+      ]
+    },
+    {
+      "id": "14-10",
+      "partId": "14",
+      "title_ko": "정전/침수/폭발/가스누출 대응",
+      "title_en": "Blackout/Flood/Explosion/Gas Leak Response",
+      "summary_ko": "상황별 비상 조치 및 대피 동선",
+      "summary_en": "Scenario-specific emergency actions & escape routes",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "가스 누출 : 전기 스위치 조작 절대 금지(스파크에 의한 폭발 위험), 창문 개방 환기",
+          "en": "Gas Leak : Never operate electrical switches (explosion risk from sparks!); ventilate by opening windows"
+        },
+        {
+          "ko": "침수 발생 : 지하 작업자 즉시 대피 및 배전반 메인 전원 차단 (감전 방지)",
+          "en": "Flooding : Evacuate basement workers and cut main breaker to prevent shock"
+        },
+        {
+          "ko": "비상 정전 : 비상 조명등 점등 확인 및 엘리베이터 승객 갇힘 유무 확인",
+          "en": "Blackout : Verify emergency lights and check for elevator entrapment"
+        },
+        {
+          "ko": "폭발 위협 : 즉시 바닥에 엎드려 머리 보호 후 반대 방향 비상 대피",
+          "en": "Explosion : Drop to floor, cover head, and evacuate in opposite direction"
+        }
+      ]
+    },
+    {
+      "id": "15-01",
+      "partId": "15",
+      "title_ko": "법정 점검 주기 총괄표",
+      "title_en": "Statutory Inspection Schedule",
+      "summary_ko": "전기/소방/승강기/가스 법정 점검 주기",
+      "summary_en": "Elec, fire, elevator & gas inspection schedule",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "전기 : 용량별 주 1~4회 현장점검, 정기검사 3년 주기 실시",
+          "en": "Electrical : Check 1-4 times/wk by capacity, regular inspection every 3 yrs"
+        },
+        {
+          "ko": "소방 : 작동점검 연 1회 이상, 종합정밀점검 연 1회 실시",
+          "en": "Fire : Operation check 1+/yr, comprehensive check 1+/yr"
+        },
+        {
+          "ko": "승강기 : 법정 자체점검 월 1회, 승강기안전공단 정기검사 연 1회",
+          "en": "Elevator : Monthly self-check, annual safety check by KoELSA"
+        },
+        {
+          "ko": "가스·보일러·저수조 : 가스/압력용기 연 1회, 저수조 청소 반기 1회",
+          "en": "Gas/Boiler/Tank : Gas & pressure check 1/yr, water tank cleaning twice/yr"
+        }
+      ]
+    },
+    {
+      "id": "15-02",
+      "partId": "15",
+      "title_ko": "비상 연락망 (현장 필수 기재)",
+      "title_en": "Emergency Contact List (Required On-site)",
+      "summary_ko": "119/112/관할관청/본사/관리자 연락처",
+      "summary_en": "119/112/Authorities/HQ/Manager contacts",
+      "risk": "Medium",
+      "rules": [
+        {
+          "ko": "긴급 기관 : 소방서(119), 경찰서(112), 한국전력(123), 가스안전공사(1544-4500)",
+          "en": "Emergency Agencies : Fire Dept(119), Police(112), KEPCO(123), KGS(1544-4500)"
+        },
+        {
+          "ko": "지정 병원 : 현장 인근 24시간 응급실 및 중대재해 수술 지정병원 전화번호",
+          "en": "Designated Hospitals : Contacts for nearby 24hr ERs and severe injury surgery hospitals"
+        },
+        {
+          "ko": "내부 보고 : 사업장 대표자, 안전보건관리책임자, 안전관리자, 보건관리자",
+          "en": "Internal Reporting : Business Rep, Safety & Health Exec, Safety Manager, Health Manager"
+        },
+        {
+          "ko": "현장 출입구 및 사무실 벽면에 비상연락망 대형 판넬 필수 비치",
+          "en": "Must place large emergency contact panels at site entrances and on office walls"
+        }
+      ]
+    },
+    {
+      "id": "15-03",
+      "partId": "15",
+      "title_ko": "사고 발생 시 보고 체계",
+      "title_en": "Accident Reporting System",
+      "summary_ko": "초동조치 → 내부보고 → 관청보고 → 원인조사",
+      "summary_en": "Initial action → internal report → labor office → investigation",
+      "risk": "High",
+      "rules": [
+        {
+          "ko": "1단계 : 119 신고 및 응급처치, 현장 보존 및 2차 사고 차단",
+          "en": "Step 1 : Call 119, apply first aid, preserve scene & block hazards"
+        },
+        {
+          "ko": "2단계 : 사고 즉시(15분 이내) 관리감독자 및 경영진 직보",
+          "en": "Step 2 : Report to safety managers & leadership within 15 mins"
+        },
+        {
+          "ko": "3단계 : 중대재해 발생 시 24시간 이내 관할 노동관서 즉시 보고",
+          "en": "Step 3 : Report serious disasters to labor office within 24 hrs"
+        },
+        {
+          "ko": "4단계 : 재해조사표 작성, 근본 원인 규명 및 재발방지대책 확정",
+          "en": "Step 4 : Document disaster report, identify root causes & prevent recurrence"
+        }
+      ]
+    },
+    {
+      "id": "15-04",
+      "partId": "15",
+      "title_ko": "안전보건교육 이수 체크리스트",
+      "title_en": "Safety & Health Training Checklist",
+      "summary_ko": "신규/정기/특별/관리감독자 교육 이력",
+      "summary_en": "New/regular/special/supervisor training history",
+      "risk": "Low",
+      "rules": [
+        {
+          "ko": "현장 근로자 정기교육 : 매월 2시간 이상 (사무직 매월 1시간 이상)",
+          "en": "Regular Worker Training : 2+ hrs/month (1+ hr/month for office workers)"
+        },
+        {
+          "ko": "신규 채용 시 교육 : 작업 투입 전 8시간 이상 필수 이수",
+          "en": "New Hire Training : Must complete 8+ hrs before starting work"
+        },
+        {
+          "ko": "고위험 특별교육 : 밀폐/고소/화기 등 작업 투입 전 16시간 이상 교육 이수",
+          "en": "High-Risk Special Training : 16+ hrs before confined space/high place/hot work"
+        },
+        {
+          "ko": "교육 참석자 서명부, 교육 사진, 교육 자료 서류 3년간 보관",
+          "en": "Keep attendance sheets, training photos, and materials for 3 years"
+        }
+      ]
+    }
+  ]
+}
