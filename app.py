@@ -56,29 +56,29 @@ RISK_META = {
 
 PART_GROUPS = [
     {
-        "title": "1. 기초 및 공통 고위험 안전",
-        "subtitle": "전 공종 필수 기초 수칙 · 중대재해 예방 핵심 공정",
+        "title": "1. 기초 · 공통 고위험",
+        "subtitle": "전 공종 필수 수칙 · 중대재해 예방",
         "accent": "#dc2626",
         "bg": "#fef2f2",
         "part_ids": ["01", "02"],
     },
     {
         "title": "2. 핵심 설비 공정",
-        "subtitle": "기계 · 전기 · 소방 · 건축 본체 핵심 작업",
+        "subtitle": "기계 · 전기 · 소방 · 건축",
         "accent": "#2563eb",
         "bg": "#eff6ff",
         "part_ids": ["03", "04", "05", "06"],
     },
     {
-        "title": "3. 시설 및 환경 인프라",
+        "title": "3. 시설 · 환경 인프라",
         "subtitle": "급배수 · 승강기 · 미화 · 조경 · 주차 · 보안 · 통신",
         "accent": "#059669",
         "bg": "#ecfdf5",
         "part_ids": ["07", "08", "09", "10", "11", "12", "13"],
     },
     {
-        "title": "4. 비상대응 및 법정관리",
-        "subtitle": "4분 골든타임 응급처치 · 법정 의무 점검 및 행정",
+        "title": "4. 비상대응 · 법정관리",
+        "subtitle": "4분 골든타임 · 법정 점검 및 행정",
         "accent": "#7c3aed",
         "bg": "#f5f3ff",
         "part_ids": ["14", "15"],
@@ -86,12 +86,14 @@ PART_GROUPS = [
 ]
 
 NAV_ITEMS = [
-    "🏠 전체 공종 마스터",
-    "📘 안전수칙 포켓북",
-    "🚨 비상대응 골든타임",
-    "⚠️ 위험도 등급 가이드",
-    "📥 다운로드 · 제작사양",
+    {"id": "home", "short": "🏠 홈", "full": "🏠 전체 공종 마스터"},
+    {"id": "pocketbook", "short": "📘 포켓북", "full": "📘 안전수칙 포켓북"},
+    {"id": "emergency", "short": "🚨 비상대응", "full": "🚨 비상대응 골든타임"},
+    {"id": "risk", "short": "⚠️ 위험도", "full": "⚠️ 위험도 등급 가이드"},
+    {"id": "downloads", "short": "📥 PDF/사양", "full": "📥 다운로드 · 제작사양"},
 ]
+NAV_IDS = [n["id"] for n in NAV_ITEMS]
+NAV_FULL_BY_ID = {n["id"]: n["full"] for n in NAV_ITEMS}
 
 
 # ---------------------------------------------------------------------------
@@ -124,7 +126,7 @@ st.set_page_config(
     page_title="보는 안전, 지키는 안전 : 세이프티 포켓북",
     page_icon="🛡️",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="collapsed",
 )
 
 st.markdown(
@@ -132,11 +134,11 @@ st.markdown(
 <style>
   /* Base typography & spacing */
   .block-container {
-    padding-top: 1.1rem;
+    padding-top: 0.85rem;
     padding-bottom: 2.2rem;
-    max-width: 1160px;
+    max-width: 1120px;
   }
-  .hero-banner, .kpi-card, .group-header, .part-tile,
+  .hero-banner, .kpi-strip, .group-header,
   .pocket-card-header, .pocket-summary-box, .rule-box,
   .mini-card-title, .mini-card-sum, .risk-guide-card,
   .spec-item, .emergency-banner, .risk-inline-box {
@@ -144,14 +146,14 @@ st.markdown(
     overflow-wrap: break-word;
   }
 
-  /* Hero Banner */
+  /* Slim Hero Banner */
   .hero-banner {
     background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
     color: #ffffff;
     border-radius: 14px;
-    padding: 1.35rem 1.6rem;
-    margin-bottom: 1rem;
-    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.14);
+    padding: 1.05rem 1.35rem;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.13);
     border: 1px solid rgba(255, 255, 255, 0.12);
   }
   .hero-top-row {
@@ -159,19 +161,19 @@ st.markdown(
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 0.7rem;
+    gap: 0.45rem;
+    margin-bottom: 0.5rem;
   }
   .hero-ci-pill {
     background: #ffffff;
-    padding: 0.3rem 0.7rem;
-    border-radius: 8px;
+    padding: 0.24rem 0.6rem;
+    border-radius: 7px;
     display: inline-flex;
     align-items: center;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
   }
   .hero-ci-pill img {
-    height: 20px;
+    height: 18px;
     width: auto;
     display: block;
   }
@@ -179,100 +181,69 @@ st.markdown(
     background: rgba(255, 255, 255, 0.14);
     border: 1px solid rgba(255, 255, 255, 0.25);
     color: #e0f2fe;
-    font-size: 0.75rem;
+    font-size: 0.72rem;
     font-weight: 700;
-    padding: 0.22rem 0.65rem;
+    padding: 0.18rem 0.58rem;
     border-radius: 999px;
   }
+  .hero-title-row {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.6rem;
+    margin-bottom: 0.45rem;
+  }
   .hero-kicker {
-    font-size: 0.88rem;
+    font-size: 0.85rem;
     font-weight: 600;
     color: #93c5fd;
-    margin-bottom: 0.1rem;
   }
   .hero-title {
-    font-size: 1.72rem;
+    font-size: 1.55rem;
     font-weight: 900;
     letter-spacing: -0.02em;
-    line-height: 1.22;
-    margin: 0 0 0.3rem 0;
+    line-height: 1.2;
+    margin: 0;
     color: #ffffff;
-  }
-  .hero-subtitle {
-    font-size: 0.88rem;
-    color: #dbeafe;
-    margin: 0 0 0.75rem 0;
-    line-height: 1.4;
   }
   .hero-slogan {
     display: inline-block;
     background: rgba(15, 23, 42, 0.42);
-    border: 1px solid rgba(147, 197, 253, 0.32);
-    border-radius: 9px;
-    padding: 0.4rem 0.8rem;
-    font-size: 0.82rem;
+    border: 1px solid rgba(147, 197, 253, 0.3);
+    border-radius: 8px;
+    padding: 0.32rem 0.7rem;
+    font-size: 0.78rem;
     font-weight: 600;
     color: #f8fafc;
-    line-height: 1.4;
+    line-height: 1.38;
   }
 
-  /* Emergency Banner */
-  .emergency-banner {
-    background: linear-gradient(135deg, #991b1b 0%, #dc2626 100%);
-    color: #ffffff;
-    border-radius: 14px;
-    padding: 1.15rem 1.35rem;
-    margin-bottom: 0.9rem;
-  }
-  .emergency-kicker {
-    font-size: 0.76rem;
-    font-weight: 700;
-    color: #fecaca;
-    letter-spacing: 0.03em;
-  }
-  .emergency-title {
-    margin: 0.15rem 0 0.25rem 0;
-    color: #ffffff;
-    font-size: 1.42rem;
-    font-weight: 900;
-    line-height: 1.25;
-  }
-  .emergency-desc {
-    font-size: 0.85rem;
-    color: #fee2e2;
-    line-height: 1.42;
-  }
-
-  /* KPI Strip */
-  .kpi-grid {
+  /* Ultra-Slim 4-Column KPI Strip (Always 4 cols even on mobile!) */
+  .kpi-strip {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.65rem;
-    margin-bottom: 1.1rem;
+    gap: 0.45rem;
+    margin-bottom: 0.85rem;
   }
-  .kpi-card {
+  .kpi-chip {
     background: #ffffff;
     border: 1px solid #e2e8f0;
-    border-radius: 11px;
-    padding: 0.75rem 0.9rem;
-    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    border-radius: 10px;
+    padding: 0.52rem 0.6rem;
+    text-align: center;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
   }
-  .kpi-label {
-    font-size: 0.74rem;
+  .kpi-chip-val {
+    font-size: 1.08rem;
+    font-weight: 900;
+    line-height: 1.15;
+  }
+  .kpi-chip-lbl {
+    font-size: 0.7rem;
     font-weight: 700;
     color: #64748b;
-    margin-bottom: 0.15rem;
-  }
-  .kpi-value {
-    font-size: 1.28rem;
-    font-weight: 900;
-    color: #0f172a;
-    line-height: 1.18;
-  }
-  .kpi-sub {
-    font-size: 0.72rem;
-    color: #64748b;
-    margin-top: 0.12rem;
+    margin-top: 0.1rem;
+    white-space: nowrap;
   }
 
   /* Group Header */
@@ -281,65 +252,55 @@ st.markdown(
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 0.25rem 0.6rem;
-    padding: 0.6rem 0.9rem;
-    border-radius: 10px;
-    margin: 0.9rem 0 0.55rem 0;
+    gap: 0.2rem 0.6rem;
+    padding: 0.5rem 0.8rem;
+    border-radius: 9px;
+    margin: 0.75rem 0 0.45rem 0;
     border-left: 4px solid #2563eb;
   }
   .group-title {
-    font-size: 0.98rem;
-    font-weight: 800;
-    color: #0f172a;
-    line-height: 1.3;
-  }
-  .group-sub {
-    font-size: 0.78rem;
-    color: #475569;
-    line-height: 1.35;
-  }
-
-  /* Part Tile */
-  .part-tile {
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 11px;
-    padding: 0.75rem 0.85rem 0.65rem 0.85rem;
-    margin-bottom: 0.3rem;
-    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
-    min-height: 104px;
-  }
-  .part-tile-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 0.4rem;
-    margin-bottom: 0.3rem;
-  }
-  .part-num-badge {
-    font-size: 0.72rem;
-    font-weight: 800;
-    padding: 0.12rem 0.48rem;
-    border-radius: 6px;
-    white-space: nowrap;
-  }
-  .part-range {
-    font-size: 0.7rem;
-    font-weight: 700;
-    color: #64748b;
-    white-space: nowrap;
-  }
-  .part-name {
     font-size: 0.94rem;
     font-weight: 800;
     color: #0f172a;
-    margin-bottom: 0.2rem;
-    line-height: 1.32;
+    line-height: 1.25;
   }
-  .part-desc {
-    font-size: 0.77rem;
-    color: #64748b;
-    line-height: 1.38;
+  .group-sub {
+    font-size: 0.75rem;
+    color: #475569;
+    line-height: 1.3;
+  }
+
+  /* Make Home Part Buttons look like crisp left-aligned clickable cards */
+  div[data-testid="stButton"] > button {
+    border-radius: 10px;
+    transition: all 0.15s ease;
+  }
+
+  /* Emergency Banner */
+  .emergency-banner {
+    background: linear-gradient(135deg, #991b1b 0%, #dc2626 100%);
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 0.95rem 1.15rem;
+    margin-bottom: 0.75rem;
+  }
+  .emergency-kicker {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #fecaca;
+    letter-spacing: 0.03em;
+  }
+  .emergency-title {
+    margin: 0.12rem 0 0.2rem 0;
+    color: #ffffff;
+    font-size: 1.28rem;
+    font-weight: 900;
+    line-height: 1.25;
+  }
+  .emergency-desc {
+    font-size: 0.82rem;
+    color: #fee2e2;
+    line-height: 1.4;
   }
 
   /* Pocketbook Detail Card */
@@ -347,7 +308,7 @@ st.markdown(
     background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
     color: #ffffff;
     border-radius: 13px 13px 0 0;
-    padding: 0.9rem 1.15rem;
+    padding: 0.85rem 1.1rem;
     border-bottom: 3px solid #2563eb;
   }
   .pocket-meta-row {
@@ -355,78 +316,78 @@ st.markdown(
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0.4rem;
-    margin-bottom: 0.4rem;
+    gap: 0.35rem;
+    margin-bottom: 0.38rem;
   }
   .card-id-pill {
     background: rgba(255, 255, 255, 0.16);
     border: 1px solid rgba(255, 255, 255, 0.28);
     color: #ffffff;
-    font-size: 0.76rem;
+    font-size: 0.74rem;
     font-weight: 800;
-    padding: 0.15rem 0.58rem;
+    padding: 0.14rem 0.54rem;
     border-radius: 6px;
     letter-spacing: 0.03em;
     white-space: nowrap;
   }
   .pocket-part-label {
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     color: #cbd5e1;
     font-weight: 700;
   }
   .risk-pill {
     color: #ffffff;
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     font-weight: 800;
-    padding: 0.16rem 0.62rem;
+    padding: 0.15rem 0.58rem;
     border-radius: 999px;
     letter-spacing: 0.03em;
     text-transform: uppercase;
     white-space: nowrap;
   }
   .pocket-title-ko {
-    font-size: 1.28rem;
+    font-size: 1.24rem;
     font-weight: 900;
     color: #ffffff;
     margin: 0;
-    line-height: 1.3;
+    line-height: 1.28;
   }
   .pocket-title-en {
-    font-size: 0.84rem;
+    font-size: 0.82rem;
     font-weight: 600;
     color: #93c5fd;
-    margin-top: 0.12rem;
+    margin-top: 0.1rem;
     line-height: 1.3;
   }
   .pocket-summary-box {
     background: #eff6ff;
     border-left: 4px solid #2563eb;
     border-radius: 8px;
-    padding: 0.7rem 0.9rem;
-    margin-bottom: 0.75rem;
+    padding: 0.65rem 0.85rem;
+    margin-bottom: 0.65rem;
   }
   .pocket-summary-ko {
-    font-size: 0.95rem;
+    font-size: 0.94rem;
     font-weight: 800;
     color: #1e3a8a;
-    line-height: 1.38;
+    line-height: 1.36;
   }
   .pocket-summary-en {
-    font-size: 0.79rem;
+    font-size: 0.78rem;
     font-weight: 600;
     color: #475569;
-    margin-top: 0.14rem;
-    line-height: 1.35;
+    margin-top: 0.12rem;
+    line-height: 1.34;
   }
   .risk-inline-box {
-    border-radius: 10px;
-    padding: 0.62rem 0.78rem;
-    margin-top: 0.5rem;
+    border-radius: 9px;
+    padding: 0.6rem 0.78rem;
+    margin-top: 0.6rem;
   }
   .risk-inline-title {
-    font-size: 0.76rem;
+    font-size: 0.75rem;
     font-weight: 800;
-    margin-bottom: 0.18rem;
+    margin-bottom: 0.15rem;
   }
   .risk-inline-desc {
     font-size: 0.79rem;
@@ -439,20 +400,20 @@ st.markdown(
     background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 10px;
-    padding: 0.65rem 0.85rem;
-    margin-bottom: 0.5rem;
+    padding: 0.62rem 0.8rem;
+    margin-bottom: 0.45rem;
     display: flex;
-    gap: 0.65rem;
+    gap: 0.6rem;
     align-items: flex-start;
     box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
   }
   .rule-num {
     background: #1e3a8a;
     color: #ffffff;
-    font-size: 0.74rem;
+    font-size: 0.72rem;
     font-weight: 800;
-    min-width: 23px;
-    height: 23px;
+    min-width: 22px;
+    height: 22px;
     border-radius: 50%;
     display: inline-flex;
     align-items: center;
@@ -461,16 +422,16 @@ st.markdown(
     flex-shrink: 0;
   }
   .rule-ko {
-    font-size: 0.93rem;
+    font-size: 0.92rem;
     font-weight: 700;
     color: #0f172a;
-    line-height: 1.46;
+    line-height: 1.45;
   }
   .rule-en {
-    font-size: 0.78rem;
+    font-size: 0.77rem;
     color: #64748b;
-    margin-top: 0.16rem;
-    line-height: 1.36;
+    margin-top: 0.14rem;
+    line-height: 1.35;
   }
 
   /* Compact List Card */
@@ -479,7 +440,7 @@ st.markdown(
     justify-content: space-between;
     align-items: center;
     gap: 0.35rem;
-    margin-bottom: 0.3rem;
+    margin-bottom: 0.28rem;
   }
   .mini-card-id {
     font-size: 0.72rem;
@@ -490,32 +451,32 @@ st.markdown(
     border-radius: 5px;
   }
   .mini-card-title {
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     font-weight: 800;
     color: #0f172a;
     line-height: 1.32;
-    margin-bottom: 0.18rem;
+    margin-bottom: 0.16rem;
   }
   .mini-card-sum {
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     color: #64748b;
-    line-height: 1.36;
-    margin-bottom: 0.4rem;
+    line-height: 1.35;
+    margin-bottom: 0.38rem;
   }
 
   /* Risk Guide Cards */
   .risk-guide-card {
-    border-radius: 13px;
-    padding: 1rem 1.1rem;
-    margin-bottom: 0.75rem;
+    border-radius: 12px;
+    padding: 0.95rem 1.05rem;
+    margin-bottom: 0.7rem;
     border: 1.5px solid #e2e8f0;
   }
   .risk-guide-action {
-    background: rgba(255, 255, 255, 0.88);
+    background: rgba(255, 255, 255, 0.9);
     border-radius: 8px;
-    padding: 0.6rem 0.8rem;
-    margin-top: 0.6rem;
-    font-size: 0.86rem;
+    padding: 0.58rem 0.78rem;
+    margin-top: 0.55rem;
+    font-size: 0.85rem;
     font-weight: 700;
     color: #0f172a;
     line-height: 1.42;
@@ -527,197 +488,183 @@ st.markdown(
     border: 1px solid #e2e8f0;
     border-left: 4px solid #2563eb;
     border-radius: 10px;
-    padding: 0.75rem 0.95rem;
-    margin-bottom: 0.55rem;
+    padding: 0.72rem 0.9rem;
+    margin-bottom: 0.5rem;
   }
   .spec-item strong {
     color: #0f172a;
-    font-size: 0.92rem;
+    font-size: 0.9rem;
   }
   .spec-item div {
     color: #475569;
-    font-size: 0.81rem;
-    margin-top: 0.14rem;
-    line-height: 1.4;
+    font-size: 0.8rem;
+    margin-top: 0.12rem;
+    line-height: 1.38;
   }
 
   /* Footer */
   .app-footer {
-    margin-top: 1.8rem;
-    padding-top: 0.9rem;
+    margin-top: 1.5rem;
+    padding-top: 0.85rem;
     border-top: 1px solid #e2e8f0;
     text-align: center;
     color: #64748b;
-    font-size: 0.76rem;
+    font-size: 0.75rem;
     line-height: 1.45;
   }
 
-  /* Mobile Typography & Spacing Optimization (<= 768px) */
+  /* Mobile-First Optimization (<= 768px) */
   @media (max-width: 768px) {
     .block-container {
-      padding-top: 0.6rem !important;
-      padding-left: 0.75rem !important;
-      padding-right: 0.75rem !important;
-      padding-bottom: 1.8rem !important;
+      padding-top: 0.45rem !important;
+      padding-left: 0.65rem !important;
+      padding-right: 0.65rem !important;
+      padding-bottom: 1.6rem !important;
     }
     h2 {
-      font-size: 1.28rem !important;
-      line-height: 1.3 !important;
+      font-size: 1.2rem !important;
+      line-height: 1.28 !important;
     }
     h3 {
-      font-size: 1.08rem !important;
-      line-height: 1.3 !important;
+      font-size: 1.02rem !important;
+      line-height: 1.28 !important;
+    }
+    /* Cap illustration height on phones so image + summary + rule 1 stay together */
+    div[data-testid="stImage"] img {
+      max-height: 290px !important;
+      object-fit: contain !important;
+      margin: 0 auto !important;
+      border-radius: 8px;
     }
     .hero-banner {
-      padding: 0.95rem 1rem;
-      border-radius: 12px;
-      margin-bottom: 0.8rem;
+      padding: 0.78rem 0.9rem;
+      border-radius: 11px;
+      margin-bottom: 0.55rem;
     }
     .hero-top-row {
-      margin-bottom: 0.55rem;
-      gap: 0.4rem;
+      margin-bottom: 0.35rem;
     }
     .hero-ci-pill {
-      padding: 0.22rem 0.55rem;
+      padding: 0.18rem 0.48rem;
     }
     .hero-ci-pill img {
-      height: 17px;
+      height: 15px;
     }
     .hero-version-pill {
-      font-size: 0.68rem;
-      padding: 0.18rem 0.5rem;
+      font-size: 0.65rem;
+      padding: 0.14rem 0.45rem;
     }
     .hero-kicker {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
     }
     .hero-title {
-      font-size: 1.34rem;
-      margin-bottom: 0.22rem;
-    }
-    .hero-subtitle {
-      font-size: 0.77rem;
-      margin-bottom: 0.6rem;
+      font-size: 1.25rem;
     }
     .hero-slogan {
-      font-size: 0.73rem;
-      padding: 0.35rem 0.65rem;
+      font-size: 0.71rem;
+      padding: 0.28rem 0.55rem;
       display: block;
     }
-    .kpi-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.5rem;
-      margin-bottom: 0.85rem;
+    .kpi-strip {
+      gap: 0.35rem;
+      margin-bottom: 0.65rem;
     }
-    .kpi-card {
-      padding: 0.6rem 0.72rem;
-      border-radius: 10px;
+    .kpi-chip {
+      padding: 0.4rem 0.25rem;
+      border-radius: 8px;
     }
-    .kpi-label {
-      font-size: 0.69rem;
+    .kpi-chip-val {
+      font-size: 0.95rem;
     }
-    .kpi-value {
-      font-size: 1.12rem;
-    }
-    .kpi-sub {
-      font-size: 0.67rem;
+    .kpi-chip-lbl {
+      font-size: 0.63rem;
     }
     .group-header {
-      padding: 0.52rem 0.75rem;
-      margin: 0.75rem 0 0.45rem 0;
+      padding: 0.45rem 0.68rem;
+      margin: 0.6rem 0 0.35rem 0;
       flex-direction: column;
       align-items: flex-start;
     }
     .group-title {
-      font-size: 0.92rem;
+      font-size: 0.88rem;
     }
     .group-sub {
-      font-size: 0.73rem;
-    }
-    .part-tile {
-      min-height: auto;
-      padding: 0.65rem 0.78rem 0.55rem 0.78rem;
-      margin-bottom: 0.22rem;
-    }
-    .part-name {
-      font-size: 0.9rem;
-    }
-    .part-desc {
-      font-size: 0.74rem;
+      font-size: 0.71rem;
     }
     .pocket-card-header {
-      padding: 0.78rem 0.9rem;
+      padding: 0.72rem 0.85rem;
       border-radius: 11px 11px 0 0;
     }
     .card-id-pill {
-      font-size: 0.7rem;
-      padding: 0.12rem 0.48rem;
+      font-size: 0.68rem;
+      padding: 0.11rem 0.45rem;
     }
     .pocket-part-label {
-      font-size: 0.73rem;
+      font-size: 0.71rem;
     }
     .risk-pill {
-      font-size: 0.66rem;
-      padding: 0.14rem 0.52rem;
+      font-size: 0.64rem;
+      padding: 0.12rem 0.48rem;
     }
     .pocket-title-ko {
-      font-size: 1.12rem;
+      font-size: 1.08rem;
     }
     .pocket-title-en {
-      font-size: 0.76rem;
-    }
-    .pocket-summary-box {
-      padding: 0.6rem 0.75rem;
-      margin-bottom: 0.6rem;
-    }
-    .pocket-summary-ko {
-      font-size: 0.88rem;
-    }
-    .pocket-summary-en {
       font-size: 0.74rem;
     }
-    .rule-box {
-      padding: 0.58rem 0.7rem;
-      gap: 0.52rem;
-      margin-bottom: 0.42rem;
+    .pocket-summary-box {
+      padding: 0.55rem 0.72rem;
+      margin-bottom: 0.52rem;
     }
-    .rule-num {
-      min-width: 21px;
-      height: 21px;
-      font-size: 0.7rem;
-    }
-    .rule-ko {
+    .pocket-summary-ko {
       font-size: 0.87rem;
-      line-height: 1.44;
     }
-    .rule-en {
+    .pocket-summary-en {
       font-size: 0.73rem;
     }
-    .risk-inline-box {
-      padding: 0.55rem 0.7rem;
+    .rule-box {
+      padding: 0.54rem 0.66rem;
+      gap: 0.48rem;
+      margin-bottom: 0.38rem;
     }
-    .risk-inline-title {
+    .rule-num {
+      min-width: 20px;
+      height: 20px;
+      font-size: 0.68rem;
+    }
+    .rule-ko {
+      font-size: 0.86rem;
+      line-height: 1.43;
+    }
+    .rule-en {
       font-size: 0.72rem;
     }
+    .risk-inline-box {
+      padding: 0.52rem 0.68rem;
+    }
+    .risk-inline-title {
+      font-size: 0.71rem;
+    }
     .risk-inline-desc {
-      font-size: 0.75rem;
+      font-size: 0.74rem;
     }
     .emergency-banner {
-      padding: 0.9rem 1rem;
-      border-radius: 12px;
-      margin-bottom: 0.7rem;
+      padding: 0.8rem 0.9rem;
+      border-radius: 11px;
+      margin-bottom: 0.6rem;
     }
     .emergency-title {
-      font-size: 1.15rem;
+      font-size: 1.1rem;
     }
     .emergency-desc {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
     }
     .risk-guide-card {
-      padding: 0.85rem 0.9rem;
+      padding: 0.8rem 0.88rem;
     }
     .risk-guide-action {
-      font-size: 0.81rem;
-      padding: 0.55rem 0.7rem;
+      font-size: 0.8rem;
+      padding: 0.52rem 0.68rem;
     }
   }
 </style>
@@ -741,7 +688,7 @@ def init_state():
     if "initialized" in st.session_state:
         return
     st.session_state.initialized = True
-    st.session_state.nav = NAV_ITEMS[0]
+    st.session_state.nav_id = "home"
     st.session_state.selected_part = "ALL"
     st.session_state.selected_risks = []
     st.session_state.search_query = ""
@@ -753,24 +700,24 @@ def init_state():
     qp = st.query_params
     if "card" in qp and qp["card"] in ITEMS_BY_ID:
         cid = qp["card"]
-        st.session_state.nav = NAV_ITEMS[1]
+        st.session_state.nav_id = "pocketbook"
         st.session_state.selected_part = ITEMS_BY_ID[cid]["partId"]
         st.session_state.selected_card_id = cid
         st.session_state.view_mode = "슬라이드 상세 보기"
     elif "part" in qp and qp["part"] in PARTS_BY_ID:
         pid = qp["part"]
-        st.session_state.nav = NAV_ITEMS[1]
+        st.session_state.nav_id = "pocketbook"
         st.session_state.selected_part = pid
         first_in_part = next((x["id"] for x in ITEMS if x["partId"] == pid), ITEMS[0]["id"])
         st.session_state.selected_card_id = first_in_part
-        st.session_state.view_mode = "카드 목록 보기"
+        st.session_state.view_mode = "슬라이드 상세 보기"
 
 
 init_state()
 
 
-def go_to_part(part_id: str, view_mode: str = "카드 목록 보기"):
-    st.session_state.nav = NAV_ITEMS[1]
+def go_to_part(part_id: str, view_mode: str = "슬라이드 상세 보기"):
+    st.session_state.nav_id = "pocketbook"
     st.session_state.selected_part = part_id
     st.session_state.selected_risks = []
     st.session_state.search_query = ""
@@ -782,7 +729,7 @@ def go_to_part(part_id: str, view_mode: str = "카드 목록 보기"):
 
 def go_to_card(card_id: str):
     if card_id in ITEMS_BY_ID:
-        st.session_state.nav = NAV_ITEMS[1]
+        st.session_state.nav_id = "pocketbook"
         st.session_state.selected_card_id = card_id
         st.session_state.view_mode = "슬라이드 상세 보기"
         try:
@@ -792,15 +739,15 @@ def go_to_card(card_id: str):
 
 
 # ---------------------------------------------------------------------------
-# Sidebar
+# Sidebar (Optional Drawer for Desktop / Quick PDF)
 # ---------------------------------------------------------------------------
 with st.sidebar:
     ci_b64 = load_image_b64(str(CI_LOGO_PATH))
     if ci_b64:
         st.markdown(
-            f'<div style="background:#ffffff; padding:0.5rem 0.75rem; border-radius:10px; '
-            f'border:1px solid #e2e8f0; margin-bottom:0.8rem; text-align:center;">'
-            f'<img src="data:image/png;base64,{ci_b64}" style="max-height:26px; width:auto;" />'
+            f'<div style="background:#ffffff; padding:0.45rem 0.7rem; border-radius:10px; '
+            f'border:1px solid #e2e8f0; margin-bottom:0.75rem; text-align:center;">'
+            f'<img src="data:image/png;base64,{ci_b64}" style="max-height:24px; width:auto;" />'
             f"</div>",
             unsafe_allow_html=True,
         )
@@ -808,24 +755,18 @@ with st.sidebar:
     st.markdown("### 🛡️ 세이프티 포켓북")
     st.caption(f"{META['tower']} · {META['total_parts']}개 공종 · {META['total_items']}개 수칙")
 
-    nav_choice = st.radio(
+    side_choice = st.radio(
         "메뉴 이동",
-        NAV_ITEMS,
-        index=NAV_ITEMS.index(st.session_state.nav),
+        NAV_IDS,
+        index=NAV_IDS.index(st.session_state.nav_id),
+        format_func=lambda nid: NAV_FULL_BY_ID[nid],
         label_visibility="collapsed",
     )
-    if nav_choice != st.session_state.nav:
-        st.session_state.nav = nav_choice
+    if side_choice != st.session_state.nav_id:
+        st.session_state.nav_id = side_choice
         st.rerun()
 
     st.divider()
-
-    # Quick Emergency Button in Sidebar
-    if st.button("🚨 비상대응 골든타임 바로가기", type="primary", width="stretch"):
-        st.session_state.nav = NAV_ITEMS[2]
-        st.rerun()
-
-    # Quick PDF Download in Sidebar
     pdf_bytes = load_binary_file(str(PDF_PATH))
     if pdf_bytes:
         st.download_button(
@@ -835,9 +776,23 @@ with st.sidebar:
             mime="application/pdf",
             width="stretch",
         )
+    st.caption(f"버전: {META['version']} · 제작: {META['creator']}")
 
-    st.divider()
-    st.caption(f"버전: {META['version']}\n제작: {META['creator']}")
+
+# ---------------------------------------------------------------------------
+# Top 1-Tap Mobile & Desktop Navigation Bar (No Sidebar Hunting!)
+# ---------------------------------------------------------------------------
+with st.container(horizontal=True, gap="small"):
+    for nav_item in NAV_ITEMS:
+        is_active = st.session_state.nav_id == nav_item["id"]
+        if st.button(
+            nav_item["short"],
+            key=f"topnav_{nav_item['id']}",
+            type="primary" if is_active else "secondary",
+        ):
+            if not is_active:
+                st.session_state.nav_id = nav_item["id"]
+                st.rerun()
 
 
 # ---------------------------------------------------------------------------
@@ -855,16 +810,38 @@ def render_hero():
         <div class="hero-banner">
           <div class="hero-top-row">
             {ci_html}
-            <span class="hero-version-pill">B7 여권 규격 · {META['total_parts']}개 공종 · {META['total_items']}개 수칙 · {META['version']}</span>
+            <span class="hero-version-pill">15공종 · 120수칙 · B7 최종본</span>
           </div>
-          <div class="hero-kicker">보는 안전, 지키는 안전 :</div>
-          <h1 class="hero-title">세이프티 포켓북</h1>
-          <p class="hero-subtitle">{html.escape(META['title_en'])}</p>
+          <div class="hero-title-row">
+            <span class="hero-kicker">보는 안전, 지키는 안전 :</span>
+            <h1 class="hero-title">세이프티 포켓북</h1>
+          </div>
           <div class="hero-slogan">🛡️ {html.escape(META['slogan'])}</div>
         </div>
         """,
         unsafe_allow_html=True,
     )
+
+
+def render_prev_next_bar(filtered_ids: list, curr_idx: int, pos_key: str):
+    """Always-horizontal Prev / Counter / Next bar (stays 1 row on mobile!)."""
+    with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
+        if st.button(
+            "◀ 이전",
+            disabled=(curr_idx == 0),
+            key=f"prev_card_{pos_key}",
+        ):
+            st.session_state.selected_card_id = filtered_ids[curr_idx - 1]
+            st.rerun()
+        st.caption(f"**{curr_idx + 1} / {len(filtered_ids)}**  (`{filtered_ids[curr_idx]}`)")
+        if st.button(
+            "다음 ▶",
+            disabled=(curr_idx == len(filtered_ids) - 1),
+            type="primary",
+            key=f"next_card_{pos_key}",
+        ):
+            st.session_state.selected_card_id = filtered_ids[curr_idx + 1]
+            st.rerun()
 
 
 def render_card_detail(card: dict, show_tbm_toggle: bool = True, key_prefix: str = "detail"):
@@ -877,7 +854,7 @@ def render_card_detail(card: dict, show_tbm_toggle: bool = True, key_prefix: str
         f"""
         <div class="pocket-card-header">
           <div class="pocket-meta-row">
-            <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;">
+            <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
               <span class="card-id-pill">No. {html.escape(card['id'])}</span>
               <span class="pocket-part-label">
                 {part['icon']} Part {html.escape(card['partId'])}. {html.escape(part['name'])}
@@ -901,20 +878,6 @@ def render_card_detail(card: dict, show_tbm_toggle: bool = True, key_prefix: str
             else:
                 st.warning(f"이미지를 찾을 수 없습니다: {img_path.name}")
 
-            st.markdown(
-                f"""
-                <div class="risk-inline-box" style="background:{rmeta['bg']}; border:1px solid {rmeta['border']};">
-                  <div class="risk-inline-title" style="color:{rmeta['color']};">
-                    ⚠️ {rmeta['badge']} ({rmeta['label_ko']}) 행동요령
-                  </div>
-                  <div class="risk-inline-desc">
-                    {html.escape(rmeta['action'])}
-                  </div>
-                </div>
-                """,
-                unsafe_allow_html=True,
-            )
-
         with col_txt:
             st.markdown(
                 f"""
@@ -929,7 +892,7 @@ def render_card_detail(card: dict, show_tbm_toggle: bool = True, key_prefix: str
             tbm_active = False
             if show_tbm_toggle:
                 tbm_active = st.toggle(
-                    "✅ 현장 TBM 점검 체크리스트 모드 (작업 전 항목별 확인)",
+                    "✅ 현장 TBM 체크리스트 모드",
                     value=st.session_state.tbm_mode,
                     key=f"{key_prefix}_tbm_toggle_{card['id']}",
                 )
@@ -949,7 +912,7 @@ def render_card_detail(card: dict, show_tbm_toggle: bool = True, key_prefix: str
                         checked_count += 1
                 st.progress(checked_count / max(total_rules, 1))
                 if checked_count == total_rules:
-                    st.success(f"🎉 TBM 핵심 안전수칙 {total_rules}/{total_rules}개 확인 완료! 안전하게 작업을 시작하세요.")
+                    st.success(f"🎉 TBM 핵심 안전수칙 {total_rules}/{total_rules}개 확인 완료!")
                 else:
                     st.info(f"점검 진행률: {checked_count} / {total_rules} 항목 확인")
             else:
@@ -972,7 +935,20 @@ def render_card_detail(card: dict, show_tbm_toggle: bool = True, key_prefix: str
                         unsafe_allow_html=True,
                     )
 
-            st.caption(f"🔗 현장 QR 직접 연결 파라미터: `?card={card['id']}`")
+            # Action guide neatly after rules so mobile flow stays Illustration -> Summary -> Rules -> Action
+            st.markdown(
+                f"""
+                <div class="risk-inline-box" style="background:{rmeta['bg']}; border:1px solid {rmeta['border']};">
+                  <div class="risk-inline-title" style="color:{rmeta['color']};">
+                    ⚠️ {rmeta['badge']} ({rmeta['label_ko']}) 행동요령
+                  </div>
+                  <div class="risk-inline-desc">
+                    {html.escape(rmeta['action'])}
+                  </div>
+                </div>
+                """,
+                unsafe_allow_html=True,
+            )
 
 
 def filter_items(part_id: str, risks: list, query: str) -> list:
@@ -1003,81 +979,70 @@ def filter_items(part_id: str, risks: list, query: str) -> list:
 
 
 # ---------------------------------------------------------------------------
-# VIEW 1: 전체 공종 마스터 (Home & 15-Part Visual Dashboard)
+# VIEW 1: 전체 공종 마스터 (Home — Slim & Single-Tap Part Cards)
 # ---------------------------------------------------------------------------
-if st.session_state.nav == NAV_ITEMS[0]:
+if st.session_state.nav_id == "home":
     render_hero()
 
-    # Quick Search Bar right on Home
-    with st.container(border=True):
-        c_search, c_btn = st.columns([5, 1.4], vertical_alignment="bottom")
-        with c_search:
-            home_q = st.text_input(
-                "🔍 빠른 안전수칙 검색",
-                placeholder="키워드를 입력하세요 (예: 밀폐공간, LOTO, 사다리, 화기, CPR, 수배전반, 02-01...)",
-                key="home_quick_search",
-            )
-        with c_btn:
-            if st.button("검색 결과 보기", type="primary", width="stretch"):
-                st.session_state.nav = NAV_ITEMS[1]
-                st.session_state.selected_part = "ALL"
-                st.session_state.search_query = home_q
-                st.session_state.view_mode = "카드 목록 보기"
-                st.rerun()
+    # Inline Quick Search (no heavy box padding)
+    home_q = st.text_input(
+        "🔍 빠른 안전수칙 검색",
+        placeholder="🔍 키워드 검색 (예: 밀폐공간, LOTO, 사다리, 화기, CPR, 02-01...)",
+        key="home_quick_search",
+        label_visibility="collapsed",
+    )
 
-        if home_q.strip():
-            quick_hits = filter_items("ALL", [], home_q)
-            st.caption(f"검색 결과 **{len(quick_hits)}건** (클릭하면 해당 카드로 바로 이동합니다)")
-            if quick_hits:
-                hit_cols = st.columns(min(3, len(quick_hits)))
-                for idx, hit in enumerate(quick_hits[:6]):
+    if home_q.strip():
+        quick_hits = filter_items("ALL", [], home_q)
+        st.caption(f"검색 결과 **{len(quick_hits)}건** (터치하면 해당 카드로 바로 이동)")
+        if quick_hits:
+            with st.container(horizontal=True, gap="small"):
+                for hit in quick_hits[:8]:
                     rm = RISK_META.get(hit["risk"], RISK_META["Medium"])
-                    with hit_cols[idx % len(hit_cols)]:
-                        if st.button(
-                            f"[{hit['id']}] {hit['title_ko']} ({rm['label_ko']})",
-                            key=f"qhit_{hit['id']}",
-                            width="stretch",
-                        ):
-                            go_to_card(hit["id"])
-                            st.rerun()
+                    if st.button(
+                        f"[{hit['id']}] {hit['title_ko']} · {rm['label_ko']}",
+                        key=f"qhit_{hit['id']}",
+                    ):
+                        go_to_card(hit["id"])
+                        st.rerun()
+                if len(quick_hits) > 8:
+                    if st.button(f"전체 {len(quick_hits)}건 보기 →", type="primary", key="qhit_all"):
+                        st.session_state.nav_id = "pocketbook"
+                        st.session_state.selected_part = "ALL"
+                        st.session_state.search_query = home_q
+                        st.session_state.view_mode = "카드 목록 보기"
+                        st.rerun()
 
-    # KPI Summary
+    # Ultra-Slim 4-Column KPI Strip (single compact row on phones too!)
     crit_cnt = sum(1 for x in ITEMS if x["risk"] == "Critical")
     high_cnt = sum(1 for x in ITEMS if x["risk"] == "High")
-    med_cnt = sum(1 for x in ITEMS if x["risk"] == "Medium")
-    low_cnt = sum(1 for x in ITEMS if x["risk"] == "Low")
+    med_low_cnt = len(ITEMS) - crit_cnt - high_cnt
 
     st.markdown(
         f"""
-        <div class="kpi-grid">
-          <div class="kpi-card">
-            <div class="kpi-label">전체 공종 분류</div>
-            <div class="kpi-value" style="color:#1e3a8a;">15 Parts</div>
-            <div class="kpi-sub">전 공종 통합 마스터</div>
+        <div class="kpi-strip">
+          <div class="kpi-chip">
+            <div class="kpi-chip-val" style="color:#1e3a8a;">15개</div>
+            <div class="kpi-chip-lbl">전체 공종</div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-label">핵심 안전수칙</div>
-            <div class="kpi-value" style="color:#2563eb;">120 Cards</div>
-            <div class="kpi-sub">국·영문 병기 + 전용 삽화</div>
+          <div class="kpi-chip">
+            <div class="kpi-chip-val" style="color:#2563eb;">120종</div>
+            <div class="kpi-chip-lbl">안전수칙</div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-label">중점 관리 (치명·고위험)</div>
-            <div class="kpi-value" style="color:#dc2626;">{crit_cnt + high_cnt}건</div>
-            <div class="kpi-sub">Critical {crit_cnt} · High {high_cnt}</div>
+          <div class="kpi-chip">
+            <div class="kpi-chip-val" style="color:#dc2626;">{crit_cnt + high_cnt}건</div>
+            <div class="kpi-chip-lbl">치명·고위험</div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-label">일반·예방 관리</div>
-            <div class="kpi-value" style="color:#059669;">{med_cnt + low_cnt}건</div>
-            <div class="kpi-sub">Medium {med_cnt} · Low {low_cnt}</div>
+          <div class="kpi-chip">
+            <div class="kpi-chip-val" style="color:#059669;">{med_low_cnt}건</div>
+            <div class="kpi-chip-lbl">일반·예방</div>
           </div>
         </div>
         """,
         unsafe_allow_html=True,
     )
 
-    st.markdown("### 🗂️ 전체 공종 마스터 맵 (Part 01 ~ Part 15)")
-    st.caption("원하시는 공종 파트를 선택하면 해당 공종의 안전수칙 카드와 삽화를 바로 열람할 수 있습니다.")
-
+    # Single-Tap Unified Part Buttons (No split unclickable box + button!)
     for grp in PART_GROUPS:
         st.markdown(
             f"""
@@ -1092,51 +1057,48 @@ if st.session_state.nav == NAV_ITEMS[0]:
         cols_per_row = 4 if len(grp_parts) >= 4 else len(grp_parts)
         for row_start in range(0, len(grp_parts), cols_per_row):
             row_slice = grp_parts[row_start : row_start + cols_per_row]
-            cols = st.columns(cols_per_row)
+            cols = st.columns(cols_per_row, gap="small")
             for c_idx, part in enumerate(row_slice):
                 end_str = str(part["count"]).zfill(2)
+                btn_label = f"{part['icon']} **Part {part['id']} · {part['name']}**  \n`{part['id']}-01~{end_str}` · {part['count']}종"
                 with cols[c_idx]:
-                    st.markdown(
-                        f"""
-                        <div class="part-tile" style="border-top: 3px solid {grp['accent']};">
-                          <div class="part-tile-top">
-                            <span class="part-num-badge" style="background:{grp['bg']}; color:{grp['accent']};">
-                              Part {part['id']}
-                            </span>
-                            <span class="part-range">{part['id']}-01 ~ {end_str} ({part['count']}종)</span>
-                          </div>
-                          <div class="part-name">{part['icon']} {html.escape(part['name'])}</div>
-                          <div class="part-desc">{html.escape(part['desc'])}</div>
-                        </div>
-                        """,
-                        unsafe_allow_html=True,
-                    )
                     if st.button(
-                        f"Part {part['id']} 열람 →",
+                        btn_label,
                         key=f"open_part_{part['id']}",
+                        help=part["desc"],
                         width="stretch",
                     ):
-                        go_to_part(part["id"], "카드 목록 보기")
+                        go_to_part(part["id"], "슬라이드 상세 보기")
                         st.rerun()
 
 
 # ---------------------------------------------------------------------------
-# VIEW 2: 안전수칙 포켓북 (Browser + Detailed Pocketbook Reader)
+# VIEW 2: 안전수칙 포켓북 (Collapsible Filter + Instant Card + Top/Bottom Nav)
 # ---------------------------------------------------------------------------
-elif st.session_state.nav == NAV_ITEMS[1]:
-    st.markdown("## 📘 안전수칙 포켓북 (120개 핵심 수칙)")
+elif st.session_state.nav_id == "pocketbook":
+    part_options = ["ALL"] + [p["id"] for p in PARTS]
 
-    # Filter Toolbar
-    with st.container(border=True):
-        f1, f2, f3, f4 = st.columns([2.2, 2.0, 2.2, 1.8])
-        part_options = ["ALL"] + [p["id"] for p in PARTS]
+    def format_part_opt(pid):
+        if pid == "ALL":
+            return "📚 전체 공종 마스터 (120종)"
+        p = PARTS_BY_ID[pid]
+        return f"{p['icon']} Part {p['id']}. {p['name']} ({p['count']})"
 
-        def format_part_opt(pid):
-            if pid == "ALL":
-                return "📚 전체 공종 마스터 (120종)"
-            p = PARTS_BY_ID[pid]
-            return f"{p['icon']} Part {p['id']}. {p['name']} ({p['count']})"
+    # Active Filter Summary for Expander Header
+    active_part_label = (
+        "전체 공종"
+        if st.session_state.selected_part == "ALL"
+        else f"Part {st.session_state.selected_part}. {PARTS_BY_ID[st.session_state.selected_part]['name']}"
+    )
+    active_tags = [active_part_label]
+    if st.session_state.selected_risks:
+        active_tags.append("위험도:" + "/".join(st.session_state.selected_risks))
+    if st.session_state.search_query.strip():
+        active_tags.append(f"검색:'{st.session_state.search_query.strip()}'")
 
+    # Collapsible Filter Drawer -> Cards appear immediately on mobile first screen!
+    with st.expander(f"🔍 공종 · 위험도 · 키워드 필터  ({ ' · '.join(active_tags) })", expanded=False):
+        f1, f2 = st.columns(2)
         with f1:
             selected_part = st.selectbox(
                 "공종 파트 선택",
@@ -1156,6 +1118,7 @@ elif st.session_state.nav == NAV_ITEMS[1]:
             )
             st.session_state.selected_risks = selected_risks
 
+        f3, f4 = st.columns([2, 1.4])
         with f3:
             search_q = st.text_input(
                 "키워드 검색",
@@ -1163,7 +1126,6 @@ elif st.session_state.nav == NAV_ITEMS[1]:
                 placeholder="밀폐공간, LOTO, CPR, 02-01...",
             )
             st.session_state.search_query = search_q
-
         with f4:
             view_mode = st.radio(
                 "보기 방식",
@@ -1180,22 +1142,32 @@ elif st.session_state.nav == NAV_ITEMS[1]:
     )
 
     if not filtered:
-        st.warning("검색 조건에 해당하는 안전수칙 카드가 없습니다. 필터를 조정하거나 다른 키워드를 입력해 주세요.")
+        st.warning("검색 조건에 해당하는 안전수칙 카드가 없습니다. 필터를 초기화해 주세요.")
         if st.button("필터 초기화", type="primary"):
             st.session_state.selected_part = "ALL"
             st.session_state.selected_risks = []
             st.session_state.search_query = ""
             st.rerun()
     else:
-        st.caption(f"조회된 안전수칙: **총 {len(filtered)}개** / 전체 120개")
+        # Compact View Switch Bar (1 line!)
+        with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
+            st.caption(f"📘 **{active_part_label}** · 총 **{len(filtered)}개** 수칙")
+            toggle_label = "📑 목록 보기" if st.session_state.view_mode == "슬라이드 상세 보기" else "📖 상세 보기"
+            if st.button(toggle_label, key="quick_view_switch"):
+                st.session_state.view_mode = (
+                    "카드 목록 보기"
+                    if st.session_state.view_mode == "슬라이드 상세 보기"
+                    else "슬라이드 상세 보기"
+                )
+                st.rerun()
 
-        if view_mode == "슬라이드 상세 보기":
+        if st.session_state.view_mode == "슬라이드 상세 보기":
             filtered_ids = [x["id"] for x in filtered]
             if st.session_state.selected_card_id not in filtered_ids:
                 st.session_state.selected_card_id = filtered_ids[0]
             curr_idx = filtered_ids.index(st.session_state.selected_card_id)
 
-            # Card Selector + Always-Horizontal Prev/Next Navigation Bar (Mobile-Friendly)
+            # Quick Card Dropdown + Top Prev/Next Bar
             chosen_id = st.selectbox(
                 "카드 바로 선택",
                 filtered_ids,
@@ -1207,42 +1179,23 @@ elif st.session_state.nav == NAV_ITEMS[1]:
                 st.session_state.selected_card_id = chosen_id
                 st.rerun()
 
-            with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
-                if st.button(
-                    "◀ 이전 카드",
-                    disabled=(curr_idx == 0),
-                    key="prev_card_top",
-                ):
-                    st.session_state.selected_card_id = filtered_ids[curr_idx - 1]
-                    st.rerun()
-                st.caption(f"**{curr_idx + 1} / {len(filtered_ids)}**")
-                if st.button(
-                    "다음 카드 ▶",
-                    disabled=(curr_idx == len(filtered_ids) - 1),
-                    type="primary",
-                    key="next_card_top",
-                ):
-                    st.session_state.selected_card_id = filtered_ids[curr_idx + 1]
-                    st.rerun()
-
+            render_prev_next_bar(filtered_ids, curr_idx, pos_key="top")
             render_card_detail(filtered[curr_idx], show_tbm_toggle=True, key_prefix="reader")
+            # Bottom Prev/Next Bar -> Thumb navigation right after reading rules!
+            render_prev_next_bar(filtered_ids, curr_idx, pos_key="bottom")
 
         else:
-            # Paginated Card Grid View (12 cards per page for fast mobile rendering)
+            # Paginated Card Grid View (12 cards per page)
             page_size = 12
             total_pages = max(1, (len(filtered) + page_size - 1) // page_size)
             if total_pages > 1:
-                pg_col1, pg_col2 = st.columns([3, 1], vertical_alignment="center")
-                with pg_col1:
-                    curr_page = st.slider(
-                        "페이지 이동",
-                        min_value=1,
-                        max_value=total_pages,
-                        value=1,
-                        key="grid_page_slider",
-                    )
-                with pg_col2:
-                    st.caption(f"페이지 {curr_page} / {total_pages}")
+                curr_page = st.slider(
+                    f"페이지 이동 (총 {total_pages}페이지)",
+                    min_value=1,
+                    max_value=total_pages,
+                    value=1,
+                    key="grid_page_slider",
+                )
             else:
                 curr_page = 1
 
@@ -1262,7 +1215,7 @@ elif st.session_state.nav == NAV_ITEMS[1]:
                                 f"""
                                 <div class="mini-card-meta">
                                   <span class="mini-card-id">No. {html.escape(item['id'])}</span>
-                                  <span class="risk-pill" style="background:{rm['color']}; font-size:0.68rem; padding:0.12rem 0.5rem;">
+                                  <span class="risk-pill" style="background:{rm['color']}; font-size:0.66rem; padding:0.1rem 0.45rem;">
                                     {rm['badge']}
                                   </span>
                                 </div>
@@ -1290,14 +1243,14 @@ elif st.session_state.nav == NAV_ITEMS[1]:
 # ---------------------------------------------------------------------------
 # VIEW 3: 비상대응 골든타임 (Part 14 Instant Access)
 # ---------------------------------------------------------------------------
-elif st.session_state.nav == NAV_ITEMS[2]:
+elif st.session_state.nav_id == "emergency":
     st.markdown(
         """
         <div class="emergency-banner">
           <div class="emergency-kicker">EMERGENCY GOLDEN TIME · PART 14</div>
-          <div class="emergency-title">🚨 비상 대응 / 4분 골든타임 빠른찾기</div>
+          <div class="emergency-title">🚨 비상 대응 / 4분 골든타임</div>
           <div class="emergency-desc">
-            사고 발생 즉시 상황을 선택하여 응급처치 및 대피 절차를 확인하세요. (긴급신고 119 / 방재실 즉시 통보)
+            사고 발생 즉시 상황을 터치해 응급처치 절차를 확인하세요. (긴급신고 119 / 방재실 통보)
           </div>
         </div>
         """,
@@ -1305,12 +1258,10 @@ elif st.session_state.nav == NAV_ITEMS[2]:
     )
 
     em_items = [x for x in ITEMS if x["partId"] == "14"]
-    if "em_selected_id" not in st.session_state or st.session_state.em_selected_id not in [
-        x["id"] for x in em_items
-    ]:
-        st.session_state.em_selected_id = em_items[0]["id"]
+    em_ids = [x["id"] for x in em_items]
+    if "em_selected_id" not in st.session_state or st.session_state.em_selected_id not in em_ids:
+        st.session_state.em_selected_id = em_ids[0]
 
-    # Compact Horizontal Wrapping Emergency Buttons (stays multi-column on mobile too!)
     with st.container(horizontal=True, gap="small"):
         for em in em_items:
             is_sel = st.session_state.em_selected_id == em["id"]
@@ -1329,7 +1280,7 @@ elif st.session_state.nav == NAV_ITEMS[2]:
 # ---------------------------------------------------------------------------
 # VIEW 4: 위험도 등급 가이드 (Risk Matrix from Page 3)
 # ---------------------------------------------------------------------------
-elif st.session_state.nav == NAV_ITEMS[3]:
+elif st.session_state.nav_id == "risk":
     st.markdown("## ⚠️ 위험도 등급 기준 및 행동 요령")
     st.caption("Risk Rating Definitions & Action Guidelines — 세이프티 포켓북 3페이지 표준 기준")
 
@@ -1344,17 +1295,17 @@ elif st.session_state.nav == NAV_ITEMS[3]:
             st.markdown(
                 f"""
                 <div class="risk-guide-card" style="background:{rm['bg']}; border-color:{rm['border']};">
-                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.55rem;">
-                    <span class="risk-pill" style="background:{rm['color']}; font-size:0.82rem; padding:0.25rem 0.75rem;">
+                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+                    <span class="risk-pill" style="background:{rm['color']}; font-size:0.78rem; padding:0.2rem 0.68rem;">
                       {rm['badge']}
                     </span>
-                    <span style="font-weight:900; font-size:1rem; color:{rm['color']};">{rm['label_ko']} ({cnt}개 카드)</span>
+                    <span style="font-weight:900; font-size:0.95rem; color:{rm['color']};">{rm['label_ko']} ({cnt}종)</span>
                   </div>
-                  <div style="font-size:0.92rem; color:#1e293b; font-weight:600; line-height:1.45;">
+                  <div style="font-size:0.88rem; color:#1e293b; font-weight:600; line-height:1.42;">
                     {html.escape(rm['desc'])}
                   </div>
                   <div class="risk-guide-action" style="border-left:4px solid {rm['color']};">
-                    <div style="font-size:0.76rem; color:{rm['color']}; font-weight:800; margin-bottom:0.2rem;">필수 행동요령</div>
+                    <div style="font-size:0.74rem; color:{rm['color']}; font-weight:800; margin-bottom:0.16rem;">필수 행동요령</div>
                     {html.escape(rm['action'])}
                   </div>
                 </div>
@@ -1362,25 +1313,25 @@ elif st.session_state.nav == NAV_ITEMS[3]:
                 unsafe_allow_html=True,
             )
             if st.button(
-                f"{rm['label_ko']} ({cnt}개) 카드만 모아보기 →",
+                f"{rm['label_ko']} ({cnt}개) 카드 모아보기 →",
                 key=f"risk_jump_{rkey}",
                 width="stretch",
             ):
-                st.session_state.nav = NAV_ITEMS[1]
+                st.session_state.nav_id = "pocketbook"
                 st.session_state.selected_part = "ALL"
                 st.session_state.selected_risks = [rkey]
                 st.session_state.search_query = ""
-                st.session_state.view_mode = "카드 목록 보기"
+                st.session_state.view_mode = "슬라이드 상세 보기"
                 st.rerun()
 
 
 # ---------------------------------------------------------------------------
 # VIEW 5: 다운로드 · 제작사양 (Downloads & Spec Guide)
 # ---------------------------------------------------------------------------
-elif st.session_state.nav == NAV_ITEMS[4]:
-    st.markdown("## 📥 자료 다운로드 및 B7 포켓북 제작 사양")
+elif st.session_state.nav_id == "downloads":
+    st.markdown("## 📥 자료 다운로드 및 제작 사양")
 
-    dl_col, spec_col = st.columns([1, 1.15], gap="large")
+    dl_col, spec_col = st.columns([1, 1.15], gap="medium")
 
     with dl_col:
         with st.container(border=True):
@@ -1392,7 +1343,7 @@ elif st.session_state.nav == NAV_ITEMS[4]:
             pdf_bytes_main = load_binary_file(str(PDF_PATH))
             if pdf_bytes_main:
                 size_mb = len(pdf_bytes_main) / (1024 * 1024)
-                st.info(f"파일 구성: 총 136페이지 · B7 가로형 (125×88mm) · 모바일/웹 최적화 ({size_mb:.1f} MB)")
+                st.info(f"총 136p · B7 가로형 (125×88mm) · 모바일 최적화 ({size_mb:.1f} MB)")
                 st.download_button(
                     label="📥 세이프티 포켓북 전체 PDF 다운로드 (136p)",
                     data=pdf_bytes_main,
