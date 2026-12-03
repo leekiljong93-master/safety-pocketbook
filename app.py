@@ -211,11 +211,20 @@ st.markdown(
     background: rgba(15, 23, 42, 0.42);
     border: 1px solid rgba(147, 197, 253, 0.3);
     border-radius: 8px;
-    padding: 0.32rem 0.7rem;
-    font-size: 0.78rem;
-    font-weight: 600;
+    padding: 0.38rem 0.78rem;
     color: #f8fafc;
-    line-height: 1.38;
+    line-height: 1.4;
+  }
+  .hero-slogan-main {
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: #ffffff;
+  }
+  .hero-slogan-sub {
+    font-size: 0.73rem;
+    font-weight: 500;
+    color: #cbd5e1;
+    margin-top: 0.12rem;
   }
 
   /* Ultra-Slim 4-Column KPI Strip (Always 4 cols even on mobile!) */
@@ -561,9 +570,14 @@ st.markdown(
       font-size: 1.25rem;
     }
     .hero-slogan {
-      font-size: 0.71rem;
-      padding: 0.28rem 0.55rem;
+      padding: 0.32rem 0.6rem;
       display: block;
+    }
+    .hero-slogan-main {
+      font-size: 0.78rem;
+    }
+    .hero-slogan-sub {
+      font-size: 0.67rem;
     }
     .kpi-strip {
       gap: 0.35rem;
@@ -805,6 +819,16 @@ def render_hero():
         if ci_b64_local
         else ""
     )
+    slogan_raw = META["slogan"]
+    if "'26년" in slogan_raw:
+        s_main, s_sub = slogan_raw.split("'26년", 1)
+        slogan_html = (
+            f'<div class="hero-slogan-main">🛡️ {html.escape(s_main.strip())}</div>'
+            f'<div class="hero-slogan-sub">\'26년{html.escape(s_sub)}</div>'
+        )
+    else:
+        slogan_html = f'<div class="hero-slogan-main">🛡️ {html.escape(slogan_raw)}</div>'
+
     st.markdown(
         f"""
         <div class="hero-banner">
@@ -816,7 +840,7 @@ def render_hero():
             <span class="hero-kicker">보는 안전, 지키는 안전 :</span>
             <h1 class="hero-title">세이프티 포켓북</h1>
           </div>
-          <div class="hero-slogan">🛡️ {html.escape(META['slogan'])}</div>
+          <div class="hero-slogan">{slogan_html}</div>
         </div>
         """,
         unsafe_allow_html=True,
