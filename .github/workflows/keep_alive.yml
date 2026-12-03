@@ -1,0 +1,33 @@
+name: Daily App Warm-Up (Keep Awake)
+
+on:
+  schedule:
+    # 매일 아침 07:30 KST (UTC 22:30) - 출근 전 자동 깨우기
+    - cron: '30 22 * * *'
+    # 매일 오후 13:30 KST (UTC 04:30) - 오후 현장 점검 대비 유지
+    - cron: '30 4 * * *'
+  workflow_dispatch:
+
+jobs:
+  warmup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Playwright Chromium
+        run: |
+          pip install playwright
+          playwright install chromium
+
+      - name: Run app warm-up check
+        env:
+          APP_URL: ${{ vars.APP_URL }}
+        run: python scripts/wakeup.py
