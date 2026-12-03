@@ -132,19 +132,26 @@ st.markdown(
 <style>
   /* Base typography & spacing */
   .block-container {
-    padding-top: 1.2rem;
-    padding-bottom: 2.5rem;
-    max-width: 1200px;
+    padding-top: 1.1rem;
+    padding-bottom: 2.2rem;
+    max-width: 1160px;
+  }
+  .hero-banner, .kpi-card, .group-header, .part-tile,
+  .pocket-card-header, .pocket-summary-box, .rule-box,
+  .mini-card-title, .mini-card-sum, .risk-guide-card,
+  .spec-item, .emergency-banner, .risk-inline-box {
+    word-break: keep-all;
+    overflow-wrap: break-word;
   }
 
   /* Hero Banner */
   .hero-banner {
     background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
     color: #ffffff;
-    border-radius: 16px;
-    padding: 1.5rem 1.75rem;
-    margin-bottom: 1.2rem;
-    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.16);
+    border-radius: 14px;
+    padding: 1.35rem 1.6rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.14);
     border: 1px solid rgba(255, 255, 255, 0.12);
   }
   .hero-top-row {
@@ -152,19 +159,19 @@ st.markdown(
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-bottom: 0.85rem;
+    gap: 0.5rem;
+    margin-bottom: 0.7rem;
   }
   .hero-ci-pill {
     background: #ffffff;
-    padding: 0.35rem 0.8rem;
+    padding: 0.3rem 0.7rem;
     border-radius: 8px;
     display: inline-flex;
     align-items: center;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
   }
   .hero-ci-pill img {
-    height: 22px;
+    height: 20px;
     width: auto;
     display: block;
   }
@@ -172,79 +179,100 @@ st.markdown(
     background: rgba(255, 255, 255, 0.14);
     border: 1px solid rgba(255, 255, 255, 0.25);
     color: #e0f2fe;
-    font-size: 0.78rem;
+    font-size: 0.75rem;
     font-weight: 700;
-    padding: 0.28rem 0.75rem;
+    padding: 0.22rem 0.65rem;
     border-radius: 999px;
   }
   .hero-kicker {
-    font-size: 0.92rem;
+    font-size: 0.88rem;
     font-weight: 600;
     color: #93c5fd;
-    margin-bottom: 0.15rem;
+    margin-bottom: 0.1rem;
   }
   .hero-title {
-    font-size: 1.85rem;
+    font-size: 1.72rem;
     font-weight: 900;
     letter-spacing: -0.02em;
-    line-height: 1.2;
-    margin: 0 0 0.35rem 0;
+    line-height: 1.22;
+    margin: 0 0 0.3rem 0;
     color: #ffffff;
   }
   .hero-subtitle {
-    font-size: 0.92rem;
+    font-size: 0.88rem;
     color: #dbeafe;
-    margin: 0 0 0.9rem 0;
+    margin: 0 0 0.75rem 0;
+    line-height: 1.4;
   }
   .hero-slogan {
     display: inline-block;
-    background: rgba(15, 23, 42, 0.45);
-    border: 1px solid rgba(147, 197, 253, 0.35);
-    border-radius: 10px;
-    padding: 0.45rem 0.9rem;
-    font-size: 0.84rem;
+    background: rgba(15, 23, 42, 0.42);
+    border: 1px solid rgba(147, 197, 253, 0.32);
+    border-radius: 9px;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.82rem;
     font-weight: 600;
     color: #f8fafc;
+    line-height: 1.4;
+  }
+
+  /* Emergency Banner */
+  .emergency-banner {
+    background: linear-gradient(135deg, #991b1b 0%, #dc2626 100%);
+    color: #ffffff;
+    border-radius: 14px;
+    padding: 1.15rem 1.35rem;
+    margin-bottom: 0.9rem;
+  }
+  .emergency-kicker {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: #fecaca;
+    letter-spacing: 0.03em;
+  }
+  .emergency-title {
+    margin: 0.15rem 0 0.25rem 0;
+    color: #ffffff;
+    font-size: 1.42rem;
+    font-weight: 900;
+    line-height: 1.25;
+  }
+  .emergency-desc {
+    font-size: 0.85rem;
+    color: #fee2e2;
+    line-height: 1.42;
   }
 
   /* KPI Strip */
   .kpi-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.75rem;
-    margin-bottom: 1.25rem;
-  }
-  @media (max-width: 768px) {
-    .kpi-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .hero-title {
-      font-size: 1.45rem;
-    }
+    gap: 0.65rem;
+    margin-bottom: 1.1rem;
   }
   .kpi-card {
     background: #ffffff;
     border: 1px solid #e2e8f0;
-    border-radius: 12px;
-    padding: 0.85rem 1rem;
+    border-radius: 11px;
+    padding: 0.75rem 0.9rem;
     box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
   }
   .kpi-label {
-    font-size: 0.76rem;
+    font-size: 0.74rem;
     font-weight: 700;
     color: #64748b;
-    margin-bottom: 0.2rem;
+    margin-bottom: 0.15rem;
   }
   .kpi-value {
-    font-size: 1.35rem;
+    font-size: 1.28rem;
     font-weight: 900;
     color: #0f172a;
-    line-height: 1.15;
+    line-height: 1.18;
   }
   .kpi-sub {
-    font-size: 0.74rem;
+    font-size: 0.72rem;
     color: #64748b;
-    margin-top: 0.15rem;
+    margin-top: 0.12rem;
   }
 
   /* Group Header */
@@ -253,58 +281,63 @@ st.markdown(
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 0.4rem;
-    padding: 0.65rem 1rem;
+    gap: 0.25rem 0.6rem;
+    padding: 0.6rem 0.9rem;
     border-radius: 10px;
-    margin: 1rem 0 0.65rem 0;
-    border-left: 5px solid #2563eb;
+    margin: 0.9rem 0 0.55rem 0;
+    border-left: 4px solid #2563eb;
   }
   .group-title {
-    font-size: 1.02rem;
+    font-size: 0.98rem;
     font-weight: 800;
     color: #0f172a;
+    line-height: 1.3;
   }
   .group-sub {
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     color: #475569;
+    line-height: 1.35;
   }
 
   /* Part Tile */
   .part-tile {
     background: #ffffff;
     border: 1px solid #e2e8f0;
-    border-radius: 12px;
-    padding: 0.85rem 0.95rem 0.7rem 0.95rem;
-    margin-bottom: 0.35rem;
+    border-radius: 11px;
+    padding: 0.75rem 0.85rem 0.65rem 0.85rem;
+    margin-bottom: 0.3rem;
     box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
-    min-height: 112px;
+    min-height: 104px;
   }
   .part-tile-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 0.35rem;
+    gap: 0.4rem;
+    margin-bottom: 0.3rem;
   }
   .part-num-badge {
-    font-size: 0.74rem;
+    font-size: 0.72rem;
     font-weight: 800;
-    padding: 0.15rem 0.5rem;
+    padding: 0.12rem 0.48rem;
     border-radius: 6px;
+    white-space: nowrap;
   }
   .part-range {
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     font-weight: 700;
     color: #64748b;
+    white-space: nowrap;
   }
   .part-name {
-    font-size: 0.96rem;
+    font-size: 0.94rem;
     font-weight: 800;
     color: #0f172a;
-    margin-bottom: 0.25rem;
-    line-height: 1.3;
+    margin-bottom: 0.2rem;
+    line-height: 1.32;
   }
   .part-desc {
-    font-size: 0.78rem;
+    font-size: 0.77rem;
     color: #64748b;
     line-height: 1.38;
   }
@@ -313,8 +346,8 @@ st.markdown(
   .pocket-card-header {
     background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
     color: #ffffff;
-    border-radius: 14px 14px 0 0;
-    padding: 1rem 1.25rem;
+    border-radius: 13px 13px 0 0;
+    padding: 0.9rem 1.15rem;
     border-bottom: 3px solid #2563eb;
   }
   .pocket-meta-row {
@@ -322,59 +355,83 @@ st.markdown(
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 0.45rem;
+    gap: 0.4rem;
+    margin-bottom: 0.4rem;
   }
   .card-id-pill {
     background: rgba(255, 255, 255, 0.16);
     border: 1px solid rgba(255, 255, 255, 0.28);
     color: #ffffff;
-    font-size: 0.8rem;
+    font-size: 0.76rem;
     font-weight: 800;
-    padding: 0.18rem 0.65rem;
+    padding: 0.15rem 0.58rem;
     border-radius: 6px;
     letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+  .pocket-part-label {
+    font-size: 0.8rem;
+    color: #cbd5e1;
+    font-weight: 700;
   }
   .risk-pill {
     color: #ffffff;
-    font-size: 0.76rem;
+    font-size: 0.72rem;
     font-weight: 800;
-    padding: 0.2rem 0.7rem;
+    padding: 0.16rem 0.62rem;
     border-radius: 999px;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.03em;
     text-transform: uppercase;
+    white-space: nowrap;
   }
   .pocket-title-ko {
-    font-size: 1.35rem;
+    font-size: 1.28rem;
     font-weight: 900;
     color: #ffffff;
     margin: 0;
-    line-height: 1.28;
+    line-height: 1.3;
   }
   .pocket-title-en {
-    font-size: 0.88rem;
+    font-size: 0.84rem;
     font-weight: 600;
     color: #93c5fd;
-    margin-top: 0.15rem;
+    margin-top: 0.12rem;
+    line-height: 1.3;
   }
   .pocket-summary-box {
     background: #eff6ff;
     border-left: 4px solid #2563eb;
     border-radius: 8px;
-    padding: 0.75rem 0.95rem;
-    margin-bottom: 0.85rem;
+    padding: 0.7rem 0.9rem;
+    margin-bottom: 0.75rem;
   }
   .pocket-summary-ko {
-    font-size: 0.98rem;
+    font-size: 0.95rem;
     font-weight: 800;
     color: #1e3a8a;
-    line-height: 1.35;
+    line-height: 1.38;
   }
   .pocket-summary-en {
-    font-size: 0.82rem;
+    font-size: 0.79rem;
     font-weight: 600;
     color: #475569;
-    margin-top: 0.15rem;
+    margin-top: 0.14rem;
+    line-height: 1.35;
+  }
+  .risk-inline-box {
+    border-radius: 10px;
+    padding: 0.62rem 0.78rem;
+    margin-top: 0.5rem;
+  }
+  .risk-inline-title {
+    font-size: 0.76rem;
+    font-weight: 800;
+    margin-bottom: 0.18rem;
+  }
+  .risk-inline-desc {
+    font-size: 0.79rem;
+    color: #1e293b;
+    line-height: 1.42;
   }
 
   /* Rule Item */
@@ -382,20 +439,20 @@ st.markdown(
     background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 10px;
-    padding: 0.7rem 0.9rem;
-    margin-bottom: 0.55rem;
+    padding: 0.65rem 0.85rem;
+    margin-bottom: 0.5rem;
     display: flex;
-    gap: 0.7rem;
+    gap: 0.65rem;
     align-items: flex-start;
     box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
   }
   .rule-num {
     background: #1e3a8a;
     color: #ffffff;
-    font-size: 0.76rem;
+    font-size: 0.74rem;
     font-weight: 800;
-    min-width: 24px;
-    height: 24px;
+    min-width: 23px;
+    height: 23px;
     border-radius: 50%;
     display: inline-flex;
     align-items: center;
@@ -404,16 +461,16 @@ st.markdown(
     flex-shrink: 0;
   }
   .rule-ko {
-    font-size: 0.94rem;
+    font-size: 0.93rem;
     font-weight: 700;
     color: #0f172a;
-    line-height: 1.42;
+    line-height: 1.46;
   }
   .rule-en {
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     color: #64748b;
-    margin-top: 0.18rem;
-    line-height: 1.35;
+    margin-top: 0.16rem;
+    line-height: 1.36;
   }
 
   /* Compact List Card */
@@ -425,42 +482,43 @@ st.markdown(
     margin-bottom: 0.3rem;
   }
   .mini-card-id {
-    font-size: 0.74rem;
+    font-size: 0.72rem;
     font-weight: 800;
     color: #1e3a8a;
     background: #eff6ff;
-    padding: 0.12rem 0.45rem;
+    padding: 0.1rem 0.42rem;
     border-radius: 5px;
   }
   .mini-card-title {
-    font-size: 0.94rem;
+    font-size: 0.92rem;
     font-weight: 800;
     color: #0f172a;
-    line-height: 1.3;
-    margin-bottom: 0.2rem;
+    line-height: 1.32;
+    margin-bottom: 0.18rem;
   }
   .mini-card-sum {
-    font-size: 0.79rem;
+    font-size: 0.78rem;
     color: #64748b;
-    line-height: 1.35;
-    margin-bottom: 0.45rem;
+    line-height: 1.36;
+    margin-bottom: 0.4rem;
   }
 
   /* Risk Guide Cards */
   .risk-guide-card {
-    border-radius: 14px;
-    padding: 1.1rem 1.2rem;
-    margin-bottom: 0.85rem;
+    border-radius: 13px;
+    padding: 1rem 1.1rem;
+    margin-bottom: 0.75rem;
     border: 1.5px solid #e2e8f0;
   }
   .risk-guide-action {
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(255, 255, 255, 0.88);
     border-radius: 8px;
-    padding: 0.65rem 0.85rem;
-    margin-top: 0.65rem;
-    font-size: 0.88rem;
+    padding: 0.6rem 0.8rem;
+    margin-top: 0.6rem;
+    font-size: 0.86rem;
     font-weight: 700;
     color: #0f172a;
+    line-height: 1.42;
   }
 
   /* Spec Box */
@@ -469,27 +527,198 @@ st.markdown(
     border: 1px solid #e2e8f0;
     border-left: 4px solid #2563eb;
     border-radius: 10px;
-    padding: 0.8rem 1rem;
-    margin-bottom: 0.6rem;
+    padding: 0.75rem 0.95rem;
+    margin-bottom: 0.55rem;
   }
   .spec-item strong {
     color: #0f172a;
-    font-size: 0.95rem;
+    font-size: 0.92rem;
   }
   .spec-item div {
     color: #475569;
-    font-size: 0.83rem;
-    margin-top: 0.15rem;
+    font-size: 0.81rem;
+    margin-top: 0.14rem;
+    line-height: 1.4;
   }
 
   /* Footer */
   .app-footer {
-    margin-top: 2rem;
-    padding-top: 1rem;
+    margin-top: 1.8rem;
+    padding-top: 0.9rem;
     border-top: 1px solid #e2e8f0;
     text-align: center;
     color: #64748b;
-    font-size: 0.8rem;
+    font-size: 0.76rem;
+    line-height: 1.45;
+  }
+
+  /* Mobile Typography & Spacing Optimization (<= 768px) */
+  @media (max-width: 768px) {
+    .block-container {
+      padding-top: 0.6rem !important;
+      padding-left: 0.75rem !important;
+      padding-right: 0.75rem !important;
+      padding-bottom: 1.8rem !important;
+    }
+    h2 {
+      font-size: 1.28rem !important;
+      line-height: 1.3 !important;
+    }
+    h3 {
+      font-size: 1.08rem !important;
+      line-height: 1.3 !important;
+    }
+    .hero-banner {
+      padding: 0.95rem 1rem;
+      border-radius: 12px;
+      margin-bottom: 0.8rem;
+    }
+    .hero-top-row {
+      margin-bottom: 0.55rem;
+      gap: 0.4rem;
+    }
+    .hero-ci-pill {
+      padding: 0.22rem 0.55rem;
+    }
+    .hero-ci-pill img {
+      height: 17px;
+    }
+    .hero-version-pill {
+      font-size: 0.68rem;
+      padding: 0.18rem 0.5rem;
+    }
+    .hero-kicker {
+      font-size: 0.78rem;
+    }
+    .hero-title {
+      font-size: 1.34rem;
+      margin-bottom: 0.22rem;
+    }
+    .hero-subtitle {
+      font-size: 0.77rem;
+      margin-bottom: 0.6rem;
+    }
+    .hero-slogan {
+      font-size: 0.73rem;
+      padding: 0.35rem 0.65rem;
+      display: block;
+    }
+    .kpi-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+    }
+    .kpi-card {
+      padding: 0.6rem 0.72rem;
+      border-radius: 10px;
+    }
+    .kpi-label {
+      font-size: 0.69rem;
+    }
+    .kpi-value {
+      font-size: 1.12rem;
+    }
+    .kpi-sub {
+      font-size: 0.67rem;
+    }
+    .group-header {
+      padding: 0.52rem 0.75rem;
+      margin: 0.75rem 0 0.45rem 0;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .group-title {
+      font-size: 0.92rem;
+    }
+    .group-sub {
+      font-size: 0.73rem;
+    }
+    .part-tile {
+      min-height: auto;
+      padding: 0.65rem 0.78rem 0.55rem 0.78rem;
+      margin-bottom: 0.22rem;
+    }
+    .part-name {
+      font-size: 0.9rem;
+    }
+    .part-desc {
+      font-size: 0.74rem;
+    }
+    .pocket-card-header {
+      padding: 0.78rem 0.9rem;
+      border-radius: 11px 11px 0 0;
+    }
+    .card-id-pill {
+      font-size: 0.7rem;
+      padding: 0.12rem 0.48rem;
+    }
+    .pocket-part-label {
+      font-size: 0.73rem;
+    }
+    .risk-pill {
+      font-size: 0.66rem;
+      padding: 0.14rem 0.52rem;
+    }
+    .pocket-title-ko {
+      font-size: 1.12rem;
+    }
+    .pocket-title-en {
+      font-size: 0.76rem;
+    }
+    .pocket-summary-box {
+      padding: 0.6rem 0.75rem;
+      margin-bottom: 0.6rem;
+    }
+    .pocket-summary-ko {
+      font-size: 0.88rem;
+    }
+    .pocket-summary-en {
+      font-size: 0.74rem;
+    }
+    .rule-box {
+      padding: 0.58rem 0.7rem;
+      gap: 0.52rem;
+      margin-bottom: 0.42rem;
+    }
+    .rule-num {
+      min-width: 21px;
+      height: 21px;
+      font-size: 0.7rem;
+    }
+    .rule-ko {
+      font-size: 0.87rem;
+      line-height: 1.44;
+    }
+    .rule-en {
+      font-size: 0.73rem;
+    }
+    .risk-inline-box {
+      padding: 0.55rem 0.7rem;
+    }
+    .risk-inline-title {
+      font-size: 0.72rem;
+    }
+    .risk-inline-desc {
+      font-size: 0.75rem;
+    }
+    .emergency-banner {
+      padding: 0.9rem 1rem;
+      border-radius: 12px;
+      margin-bottom: 0.7rem;
+    }
+    .emergency-title {
+      font-size: 1.15rem;
+    }
+    .emergency-desc {
+      font-size: 0.78rem;
+    }
+    .risk-guide-card {
+      padding: 0.85rem 0.9rem;
+    }
+    .risk-guide-action {
+      font-size: 0.81rem;
+      padding: 0.55rem 0.7rem;
+    }
   }
 </style>
 """,
@@ -648,9 +877,9 @@ def render_card_detail(card: dict, show_tbm_toggle: bool = True, key_prefix: str
         f"""
         <div class="pocket-card-header">
           <div class="pocket-meta-row">
-            <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+            <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;">
               <span class="card-id-pill">No. {html.escape(card['id'])}</span>
-              <span style="font-size:0.82rem; color:#cbd5e1; font-weight:700;">
+              <span class="pocket-part-label">
                 {part['icon']} Part {html.escape(card['partId'])}. {html.escape(part['name'])}
               </span>
             </div>
@@ -664,7 +893,7 @@ def render_card_detail(card: dict, show_tbm_toggle: bool = True, key_prefix: str
     )
 
     with st.container(border=True):
-        col_img, col_txt = st.columns([4, 6], gap="large")
+        col_img, col_txt = st.columns([4, 6], gap="medium")
 
         with col_img:
             if img_path.exists():
@@ -674,12 +903,11 @@ def render_card_detail(card: dict, show_tbm_toggle: bool = True, key_prefix: str
 
             st.markdown(
                 f"""
-                <div style="background:{rmeta['bg']}; border:1px solid {rmeta['border']};
-                            border-radius:10px; padding:0.65rem 0.8rem; margin-top:0.5rem;">
-                  <div style="font-size:0.78rem; font-weight:800; color:{rmeta['color']}; margin-bottom:0.2rem;">
+                <div class="risk-inline-box" style="background:{rmeta['bg']}; border:1px solid {rmeta['border']};">
+                  <div class="risk-inline-title" style="color:{rmeta['color']};">
                     ⚠️ {rmeta['badge']} ({rmeta['label_ko']}) 행동요령
                   </div>
-                  <div style="font-size:0.8rem; color:#1e293b; line-height:1.4;">
+                  <div class="risk-inline-desc">
                     {html.escape(rmeta['action'])}
                   </div>
                 </div>
@@ -941,7 +1169,7 @@ elif st.session_state.nav == NAV_ITEMS[1]:
                 "보기 방식",
                 ["슬라이드 상세 보기", "카드 목록 보기"],
                 index=0 if st.session_state.view_mode == "슬라이드 상세 보기" else 1,
-                horizontal=False,
+                horizontal=True,
             )
             st.session_state.view_mode = view_mode
 
@@ -967,40 +1195,36 @@ elif st.session_state.nav == NAV_ITEMS[1]:
                 st.session_state.selected_card_id = filtered_ids[0]
             curr_idx = filtered_ids.index(st.session_state.selected_card_id)
 
-            # Top Navigation Bar for Flipping Cards
-            n1, n2, n3 = st.columns([1.2, 4.6, 1.2], vertical_alignment="center")
-            with n1:
+            # Card Selector + Always-Horizontal Prev/Next Navigation Bar (Mobile-Friendly)
+            chosen_id = st.selectbox(
+                "카드 바로 선택",
+                filtered_ids,
+                index=curr_idx,
+                format_func=lambda cid: f"[{cid}] {ITEMS_BY_ID[cid]['title_ko']} ({RISK_META[ITEMS_BY_ID[cid]['risk']]['label_ko']})",
+                label_visibility="collapsed",
+            )
+            if chosen_id != st.session_state.selected_card_id:
+                st.session_state.selected_card_id = chosen_id
+                st.rerun()
+
+            with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
                 if st.button(
                     "◀ 이전 카드",
                     disabled=(curr_idx == 0),
-                    width="stretch",
                     key="prev_card_top",
                 ):
                     st.session_state.selected_card_id = filtered_ids[curr_idx - 1]
                     st.rerun()
-            with n2:
-                chosen_id = st.selectbox(
-                    "카드 바로 선택",
-                    filtered_ids,
-                    index=curr_idx,
-                    format_func=lambda cid: f"[{cid}] {ITEMS_BY_ID[cid]['title_ko']} ({RISK_META[ITEMS_BY_ID[cid]['risk']]['label_ko']})",
-                    label_visibility="collapsed",
-                )
-                if chosen_id != st.session_state.selected_card_id:
-                    st.session_state.selected_card_id = chosen_id
-                    st.rerun()
-            with n3:
+                st.caption(f"**{curr_idx + 1} / {len(filtered_ids)}**")
                 if st.button(
                     "다음 카드 ▶",
                     disabled=(curr_idx == len(filtered_ids) - 1),
                     type="primary",
-                    width="stretch",
                     key="next_card_top",
                 ):
                     st.session_state.selected_card_id = filtered_ids[curr_idx + 1]
                     st.rerun()
 
-            st.caption(f"현재 위치: **{curr_idx + 1} / {len(filtered_ids)}**")
             render_card_detail(filtered[curr_idx], show_tbm_toggle=True, key_prefix="reader")
 
         else:
@@ -1069,11 +1293,10 @@ elif st.session_state.nav == NAV_ITEMS[1]:
 elif st.session_state.nav == NAV_ITEMS[2]:
     st.markdown(
         """
-        <div style="background: linear-gradient(135deg, #991b1b 0%, #dc2626 100%);
-                    color:#ffffff; border-radius:14px; padding:1.25rem 1.5rem; margin-bottom:1rem;">
-          <div style="font-size:0.82rem; font-weight:700; color:#fecaca;">EMERGENCY GOLDEN TIME · PART 14</div>
-          <h2 style="margin:0.15rem 0 0.3rem 0; color:#ffffff; font-weight:900;">🚨 비상 대응 / 4분 골든타임 빠른찾기</h2>
-          <div style="font-size:0.88rem; color:#fee2e2;">
+        <div class="emergency-banner">
+          <div class="emergency-kicker">EMERGENCY GOLDEN TIME · PART 14</div>
+          <div class="emergency-title">🚨 비상 대응 / 4분 골든타임 빠른찾기</div>
+          <div class="emergency-desc">
             사고 발생 즉시 상황을 선택하여 응급처치 및 대피 절차를 확인하세요. (긴급신고 119 / 방재실 즉시 통보)
           </div>
         </div>
@@ -1087,21 +1310,18 @@ elif st.session_state.nav == NAV_ITEMS[2]:
     ]:
         st.session_state.em_selected_id = em_items[0]["id"]
 
-    # Quick Tap Emergency Buttons Grid
-    btn_cols = st.columns(5)
-    for idx, em in enumerate(em_items):
-        is_sel = st.session_state.em_selected_id == em["id"]
-        with btn_cols[idx % 5]:
+    # Compact Horizontal Wrapping Emergency Buttons (stays multi-column on mobile too!)
+    with st.container(horizontal=True, gap="small"):
+        for em in em_items:
+            is_sel = st.session_state.em_selected_id == em["id"]
             if st.button(
-                f"{em['id']}\n{em['title_ko']}",
+                f"{em['id']} · {em['title_ko']}",
                 key=f"em_btn_{em['id']}",
                 type="primary" if is_sel else "secondary",
-                width="stretch",
             ):
                 st.session_state.em_selected_id = em["id"]
                 st.rerun()
 
-    st.markdown("")
     selected_em = ITEMS_BY_ID[st.session_state.em_selected_id]
     render_card_detail(selected_em, show_tbm_toggle=False, key_prefix="em")
 
