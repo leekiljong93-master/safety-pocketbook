@@ -1,8 +1,8 @@
-# 🛡️ 보는 안전, 지키는 안전 : 세이프티 포켓북 (Streamlit App)
+# 🛡️ 보는 안전, 지키는 안전 : 세이프티 포켓북
 
 **POSCO TOWER SONGDO · 전 공종 핵심 안전가이드 (15개 공종 / 120개 수칙 / 136p 최종본)**
 
-현장 작업자 및 관리감독자가 스마트폰과 PC에서 즉시 안전수칙, 전용 일러스트, TBM 체크리스트, 4분 골든타임 비상대응 매뉴얼을 조회하고 전체 PDF를 다운로드할 수 있는 Streamlit 웹 앱입니다.
+현장 작업자 및 관리감독자가 스마트폰과 PC에서 즉시 안전수칙, 전용 일러스트, TBM 체크리스트, 4분 골든타임 비상대응 매뉴얼을 조회하고 전체 PDF를 다운로드할 수 있는 웹 앱입니다.
 
 ---
 
@@ -21,7 +21,7 @@
 
 ```bash
 pip install -r requirements.txt
-streamlit run streamlit_app.py
+streamlit run app.py
 ```
 
 ---
@@ -34,4 +34,4 @@ streamlit run streamlit_app.py
    git remote add origin https://github.com/<본인아이디>/<저장소이름>.git
    git push -u origin main
    ```
-3. [Streamlit Community Cloud](https://share.streamlit.io) 접속 → **Create app** → GitHub 저장소 선택 → Main file path에 `streamlit_app.py` 입력 → **Deploy!** 클릭.
+3. [Streamlit Community Cloud](https://share.streamlit.io) 접속 → **Create app** → GitHub 저장소 선택 → Main file path에 `app.py` 입력 → **Deploy!** 클릭.
